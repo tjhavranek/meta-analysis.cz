@@ -34,7 +34,7 @@ Záznam celé přednášky najdete na [meta-analysis.cz/komentare/gymnazium](/ko
 
 *ZŠ Litomyšl, Zámecká, 1. prosince 2026. Tomáš Havránek.*
 
-Zdroj: https://meta-analysis.cz/komentare/zamecka-bronz-bez-porazky/
+Zdroj: https://www.1zslitomysl.cz/skolni-uspechy/
 
 V úterý 1. 12. se nejlepší školní florbalové týmy okresu utkaly v ČEPS Cupu ve Svitavách. Ráno jsme se rozehráli přátelským zápasem s pozdějším vítězem turnaje, ZŠ T. G. Masaryka Litomyšl, a vyhráli 1:0. Ve skupině jsme pak porazili Opatov 8:0, Lubnou 7:1 a Staré Město 3:0.
 

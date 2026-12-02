@@ -7,7 +7,6 @@ date_precision: "month"
 headline: "Umělá inteligence mladým práci nesebere"
 byline: "Tomáš Havránek"
 source: "draft"
-forthcoming: "Zasláno 20. listopadu 2026 do prosincové Lilie, měsíčníku města Litomyšle; číslo zatím nevyšlo."
 word_count: "401"
 related: "litomysl-ai-za-me-udela-vetsinu-prace | litomysl-proc-vsechny-ctyri-deti-na-gymnazium"
 ---
