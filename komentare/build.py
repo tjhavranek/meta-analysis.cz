@@ -32,6 +32,8 @@ Frontmatter
     updated                YYYY-MM-DD, the author's last revision of a text already published
                            here; becomes dateModified (the publication date stays)
     body_note              rendered as an editorial note above the text
+    forthcoming            sent to the outlet, not out yet: this sentence replaces
+                           "Poprvé vyšlo …"; remove it and add `url` once published
     description            meta and JSON-LD description; wins over the perex there
     mirror                slug of a second copy at /notes/<slug>/ (English research
                            writing is published in both places); points rel=canonical
@@ -1406,6 +1408,10 @@ def write_item(a):
                    f'{cs_date(a["date"], a.get("date_precision"), lang)} '
                    f'{where}; datum je tedy zamýšlené, nikoli datum otištění. ')
                   + f'{esc(a["unpublished"])}')
+    elif a.get("forthcoming"):
+        # Sent to the outlet and not out yet: "Poprvé vyšlo" would be premature. The
+        # field says where it went; it is dropped, and `url` added, once it appears.
+        prov = esc(a["forthcoming"])
     elif is_speech_transcript:
         date = cs_date(a["date"], a.get("date_precision"), lang)
         prov = ((f'Delivered on {date}. Venue: {esc(a["outlet"])}.' if en

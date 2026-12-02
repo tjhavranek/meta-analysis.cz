@@ -2,7 +2,7 @@
 
 > Publicistika Tomáše Havránka a Zuzany Havránkové: komentáře pro celostátní média, sloupky pro litomyšlskou Lilii, rozhovory, stanoviska poradce bankovní rady ČNB a kratší příspěvky ze sítí. Texty jsou zde archivovány v plném znění s odkazem na původní vydání.
 
-Publicistika: 250 položek a 29 kratších příspěvků ze sítí (279 záznamů celkem), 2009–2026. Plné znění každého textu je na uvedené adrese; zdrojový Markdown položek je v /komentare/src/ (příspěvky ze sítí zdrojový soubor nemají). Licence: CC BY 4.0, jako vše na meta-analysis.cz; u převzatých textů uveďte i původní vydání.
+Publicistika: 252 položek a 29 kratších příspěvků ze sítí (281 záznamů celkem), 2009–2026. Plné znění každého textu je na uvedené adrese; zdrojový Markdown položek je v /komentare/src/ (příspěvky ze sítí zdrojový soubor nemají). Licence: CC BY 4.0, jako vše na meta-analysis.cz; u převzatých textů uveďte i původní vydání.
 
 ## Celostátní komentáře
 
@@ -107,6 +107,8 @@ Komentáře a sloupky pro celostátní média — měnová politika, inflace, ve
 
 Především sloupky pro Lilii, měsíčník města Litomyšle — doprava, zeleň, školství, sport a další místní témata. Několik textů vyšlo jinde v Litomyšli: na webu ZŠ Zámecká a v participativním rozpočtu města.
 
+- [Umělá inteligence mladým práci nesebere](https://meta-analysis.cz/komentare/litomysl-ai-mladym-praci-nesebere/) — Lilie (autorská verze, ne otištěné znění), prosinec 2026
+- [Florbalisté prvního stupně vezou z okresního kola bronz bez porážky](https://meta-analysis.cz/komentare/zamecka-bronz-bez-porazky/) — ZŠ Litomyšl, Zámecká, 1. prosince 2026
 - [Proč chceme mít všechny čtyři děti na litomyšlském gymnáziu](https://meta-analysis.cz/komentare/litomysl-proc-vsechny-ctyri-deti-na-gymnazium/) — meta-analysis.cz, 1. října 2026. Komentář Tomáše Havránka (1. 10. 2026, aktualizováno 26. 11. 2026) o Gymnáziu Aloise Jiráska v Litomyšli (glit.cz) z pohledu rodiče a absolventa; nahoře záznam jeho přednášky pro studenty školy o umělé inteligenci z 19. 11. 2026 (YouTube, české a anglické titulky) a odkaz na jeho rozhovor pro školní podcast GLITCAST (5. díl, říjen 2026); fakta se zdroji: přijímačky 2026 (83 uchazečů na 30 míst v primě, 107 na 30 míst v prvním ročníku), maturita 2026 (42 % maturantů školy volilo matematiku, o čtvrtinu víc než na gymnáziích v ČR), úspěšnost přijetí na VŠ 100 % (2024) a 95 % (2025) podle výročních zpráv, dny otevřených dveří 27. 11. 2026 a 20. 1. 2027, přihlášky od 1. do 22. 2. 2027. Markdown: https://meta-analysis.cz/komentare/src/2026-10-01_litomysl-proc-vsechny-ctyri-deti-na-gymnazium.md
 - [Florbal v Litomyšli pro děti už od čtyř let. Začít se dá kdykoli](https://meta-analysis.cz/komentare/litomysl-florbal-od-ctyr-let/) — Lilie, říjen 2026
 - [Poděkování za péči o růže u fary](https://meta-analysis.cz/komentare/litomysl-ruze-u-fary/) — Lilie, červenec 2026

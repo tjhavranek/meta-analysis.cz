@@ -2,15 +2,15 @@
  "name": "Komentáře — Tomáš Havránek, Zuzana Havránková",
  "url": "https://meta-analysis.cz/komentare/data/",
  "license": "https://creativecommons.org/licenses/by/4.0/",
- "newest_record": "2026-11-23",
- "temporal_coverage": "2009-08-18/2026-11-23",
+ "newest_record": "2026-12-01",
+ "temporal_coverage": "2009-08-18/2026-12-01",
  "records": {
-  "total": 279,
+  "total": 281,
   "by_text_status": {
+   "author_manuscript": 24,
+   "published_full_text": 219,
    "machine_transcript": 23,
-   "published_full_text": 218,
    "correspondence": 9,
-   "author_manuscript": 23,
    "unpublished_manuscript": 2,
    "publisher_transcript": 1,
    "link_only": 1,
@@ -18,7 +18,7 @@
   },
   "by_section": {
    "Celostátní komentáře": 94,
-   "Litomyšlské sloupky": 66,
+   "Litomyšlské sloupky": 68,
    "Rozhovory": 55,
    "In English": 35,
    "Posts (ze sítí)": 29
@@ -45,28 +45,28 @@
  "files": {
   "corpus.jsonl": {
    "url": "https://meta-analysis.cz/komentare/corpus.jsonl",
-   "bytes": 2436791,
-   "sha256": "262108a53d5d1d8a2c75f8ebe121214a74da92836daddf80453b2c57cda75c81"
+   "bytes": 2442200,
+   "sha256": "d310e7d4e83b95a6113e027259cea4c8d49e07a34c67ff2780557e80d48dffc4"
   },
   "index.json": {
    "url": "https://meta-analysis.cz/komentare/index.json",
-   "bytes": 2460165,
-   "sha256": "647eeaacf428728d170510f4b577ef3e1bab2de822ef9cb123ed28baf4386f17"
+   "bytes": 2465742,
+   "sha256": "6ea8b0badac5baaf8e37f6e7051cf49f451c24a67f0c144fdecdc29a7252760b"
   },
   "all.md": {
    "url": "https://meta-analysis.cz/komentare/all.md",
-   "bytes": 2192102,
-   "sha256": "dacfe021b8b0f78d8d6eb45638b1b4224eb8cd38f76cc35853ff2ddbc66382bb"
+   "bytes": 2196348,
+   "sha256": "620e606a7f9e23f7f2cd41c8309466f53bc0d39da0e8c5a46b922dc3d69bb5a7"
   },
   "llms.txt": {
    "url": "https://meta-analysis.cz/komentare/llms.txt",
-   "bytes": 57255,
-   "sha256": "cbd36378125f21a4cef0df91912bd93350830a7e70cbed5f0b62c5178bf2b754"
+   "bytes": 57629,
+   "sha256": "c05cde7623b83d2b746f1a54e622486c2debf685b1a2fb7edc055a07b8fa3e52"
   },
   "feed.xml": {
    "url": "https://meta-analysis.cz/komentare/feed.xml",
-   "bytes": 2409052,
-   "sha256": "809be7e854da65b1d402705e991337fcd1fb1b59cd8718189cbe412eb5a691f4"
+   "bytes": 2413949,
+   "sha256": "46be59b8286fb07625df37970635166a30b4dbf04606d46492e85d2e22c02ed8"
   }
  },
  "generated_from": [
