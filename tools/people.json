@@ -1,6 +1,6 @@
 {
  "_about": "Canonical shared facts about the two maintainers (awards, roles, paper statuses). Enter new shared facts HERE first; tomashavranek.cz and irsova.com follow via api/v1/people.json (tools/build_people_api.py). Seeded 11 Oct 2026 from the personal sites' facts.json, whose sources were checked on 7-8 Oct 2026.",
- "updated": "2026-10-22",
+ "updated": "2026-12-03",
  "people": {
   "tomas": {
    "awards": [
@@ -514,6 +514,10 @@
   "cpi_housing": {
    "status": "published",
    "status_venue": "Czech National Bank Research and Policy Notes 1/2017; also BIS Papers No 94 (2017)"
+  },
+  "ai-productivity": {
+   "status": "working_paper",
+   "status_venue": "PNAS"
   }
  },
  "titles": {
