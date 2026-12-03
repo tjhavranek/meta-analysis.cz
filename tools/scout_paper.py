@@ -66,7 +66,7 @@ def pages_of(pdf):
     return 0
 
 
-def scout(project, papers):
+def scout(project, papers, page_range=None):
     # The TRANSCRIPT's source, not the hosted PDF. A page may serve the published article
     # while its HTML follows the working paper it was transcribed from -- taxrev and
     # transmission do, and the two editions differ in substance: the published transmission
@@ -79,12 +79,14 @@ def scout(project, papers):
     if not pdf:
         return {"project": project, "error": "no PDF"}
     n = pages_of(pdf)
-    text = subprocess.run([_poppler.tool("pdftotext"), pdf, "-"], capture_output=True, text=True,
+    first, last = page_range or (1, n)
+    bounds = ["-f", str(first), "-l", str(last)] if page_range else []
+    text = subprocess.run([_poppler.tool("pdftotext"), *bounds, pdf, "-"], capture_output=True, text=True,
                           encoding="utf-8", errors="replace").stdout or ""
     per_page = text.split("\f")
 
     tables, figures, eqpages, back_page = {}, {}, [], None
-    for i, page in enumerate(per_page, 1):
+    for i, page in enumerate(per_page, first):
         for kind, num in CAPTION.findall(page):
             key = num
             if kind.replace(" ", "").upper().startswith("T"):

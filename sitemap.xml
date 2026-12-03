@@ -73,6 +73,7 @@
   <url><loc>https://meta-analysis.cz/trust/</loc><lastmod>2026-10-12</lastmod></url>
   <url><loc>https://meta-analysis.cz/water/</loc><lastmod>2026-10-12</lastmod></url>
   <url><loc>https://meta-analysis.cz/activism/paper/</loc><lastmod>2026-10-12</lastmod></url>
+  <url><loc>https://meta-analysis.cz/ai-productivity/paper/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://meta-analysis.cz/alphas/paper/</loc><lastmod>2026-11-11</lastmod></url>
   <url><loc>https://meta-analysis.cz/armington/paper/</loc><lastmod>2026-10-12</lastmod></url>
   <url><loc>https://meta-analysis.cz/beauty/paper/</loc><lastmod>2026-10-12</lastmod></url>
@@ -328,7 +329,7 @@
   <url><loc>https://meta-analysis.cz/chemnitz/</loc><lastmod>2026-10-12</lastmod></url>
   <url><loc>https://meta-analysis.cz/chemnitz/slides/</loc><lastmod>2026-10-12</lastmod></url>
   <url><loc>https://meta-analysis.cz/datasets/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://meta-analysis.cz/impact/</loc><lastmod>2026-10-18</lastmod></url>
+  <url><loc>https://meta-analysis.cz/impact/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://meta-analysis.cz/komentare/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://meta-analysis.cz/komentare/babis-stamiliardy-cnb-nezavislost/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://meta-analysis.cz/komentare/celostatni/</loc><lastmod>2026-11-28</lastmod></url>
@@ -618,7 +619,7 @@
   <url><loc>https://meta-analysis.cz/notes/maer-model-averaging/</loc><lastmod>2026-10-12</lastmod></url>
   <url><loc>https://meta-analysis.cz/notes/maer-new-challenges/</loc><lastmod>2026-10-12</lastmod></url>
   <url><loc>https://meta-analysis.cz/notes/maer-ottawa-colloquium/</loc><lastmod>2026-10-12</lastmod></url>
-  <url><loc>https://meta-analysis.cz/notes/maer-rebuilding-meta-analysis-cz/</loc><lastmod>2026-10-12</lastmod></url>
+  <url><loc>https://meta-analysis.cz/notes/maer-rebuilding-meta-analysis-cz/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://meta-analysis.cz/notes/maer-reporting-guidelines/</loc><lastmod>2026-10-12</lastmod></url>
   <url><loc>https://meta-analysis.cz/notes/maer-spurious-precision/</loc><lastmod>2026-10-12</lastmod></url>
   <url><loc>https://meta-analysis.cz/notes/maer-stress-testing/</loc><lastmod>2026-10-12</lastmod></url>
@@ -641,7 +642,7 @@
   <url><loc>https://meta-analysis.cz/replications/plaza-florido2021/</loc><lastmod>2026-11-05</lastmod></url>
   <url><loc>https://meta-analysis.cz/replications/tsai2026/</loc><lastmod>2026-11-05</lastmod></url>
   <url><loc>https://meta-analysis.cz/results/</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://meta-analysis.cz/search/</loc><lastmod>2026-10-12</lastmod></url>
+  <url><loc>https://meta-analysis.cz/search/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://meta-analysis.cz/teaching/</loc><lastmod>2026-10-12</lastmod></url>
   <url><loc>https://meta-analysis.cz/teaching/christchurch-2025/</loc><lastmod>2026-10-12</lastmod></url>
   <url><loc>https://meta-analysis.cz/teaching/christchurch-2025/slides/</loc><lastmod>2026-10-12</lastmod></url>
@@ -661,7 +662,7 @@
   <url><loc>https://meta-analysis.cz/teaching/stockholm-2025/</loc><lastmod>2026-10-12</lastmod></url>
   <url><loc>https://meta-analysis.cz/teaching/stockholm-2025/slides/</loc><lastmod>2026-10-12</lastmod></url>
   <url><loc>https://meta-analysis.cz/api/v1/datasets.json</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://meta-analysis.cz/api/v1/papers.json</loc><lastmod>2026-11-16</lastmod></url>
+  <url><loc>https://meta-analysis.cz/api/v1/papers.json</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://meta-analysis.cz/api/v1/search-index.json</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://meta-analysis.cz/api/v1/datapackage.json</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://meta-analysis.cz/api/v1/croissant.json</loc><lastmod>2026-11-16</lastmod></url>

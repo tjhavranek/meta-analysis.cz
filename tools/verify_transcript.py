@@ -46,6 +46,10 @@ FURNITURE = re.compile(
 
 
 def normalise(text):
+    # A bibliography URL can wrap inside the three-letter www label. Restore that
+    # label before tokenizing it, just as a wrapped word below is rejoined.
+    text = re.sub(r"(https?://)(w{1,2})[^\S\n]*\n[^\S\n]*(w{1,2})\.",
+                  lambda m: m[1] + "www." if len(m[2] + m[3]) == 3 else m[0], text)
     text = unicodedata.normalize("NFKC", text)
     text = (text.replace("’", "'").replace("‘", "'")
                 .replace("“", '"').replace("”", '"')
@@ -144,7 +148,7 @@ def joined_runs(tokens, upto=3):
     return out
 
 
-def pdf_counts(pdf):
+def pdf_counts(pdf, first=None, last=None):
     """How many times the PDF contains each word, taking the best of both extractions.
 
     Layout-preserving extraction is what the draft is built from, because it is the only
@@ -157,9 +161,10 @@ def pdf_counts(pdf):
     Counts are the element-wise maximum rather than the sum, so a word stays as frequent as
     the paper actually prints it, and a word in neither extraction is still invented."""
     from collections import Counter
-    lay_tokens = words(pdf_prose(pdf))
+    lay_tokens = words(pdf_prose(pdf, first, last))
+    bounds = (["-f", str(first)] if first else []) + (["-l", str(last)] if last else [])
     plain_tokens = words(normalise(subprocess.run(
-        [_poppler.tool("pdftotext"), pdf, "-"], capture_output=True, text=True, check=True,
+        [_poppler.tool("pdftotext"), *bounds, pdf, "-"], capture_output=True, text=True, check=True,
         encoding="utf-8", errors="replace").stdout))
     # A third reading, in content-stream order. Both modes above read a two-column page
     # geometrically, and on a two-column REFERENCE list they interleave the columns: an entry
@@ -169,7 +174,7 @@ def pdf_counts(pdf):
     # transcript of a two-column accepted manuscript is accused of inventing its own
     # bibliography.
     raw_tokens = words(normalise(subprocess.run(
-        [_poppler.tool("pdftotext"), "-raw", pdf, "-"], capture_output=True, text=True, check=True,
+        [_poppler.tool("pdftotext"), *bounds, "-raw", pdf, "-"], capture_output=True, text=True, check=True,
         encoding="utf-8", errors="replace").stdout))
     layout, plain, raw = Counter(lay_tokens), Counter(plain_tokens), Counter(raw_tokens)
     best = Counter()
@@ -273,12 +278,12 @@ def multiset_check_strict(a, b):
             gained[w] = need
     return lost, gained
 
-def report(project, pdf, transcript_path, context=6, quiet=False):
+def report(project, pdf, transcript_path, context=6, quiet=False, pages=()):
     src = open(transcript_path, encoding="utf-8").read()
-    a = words(pdf_prose(pdf))
+    a = words(pdf_prose(pdf, *pages))
     b = words(transcript_prose(src))
 
-    lost, gained = multiset_check(pdf_counts(pdf), b)
+    lost, gained = multiset_check(pdf_counts(pdf, *pages), b)
     if not quiet:
         interesting_lost = {w: c for w, c in lost.items() if re.search(r"[a-z]{3}", w)}
         interesting_gained = {w: c for w, c in gained.items() if re.search(r"[a-z]{3}", w)}
@@ -333,9 +338,10 @@ def main(argv):
     from build_paper_page import transcript_pdf_path
     pdf = transcript_pdf_path(project, papers[project])
     transcript = os.path.join(ROOT, "tools", "transcripts", "%s.md" % project)
-    problems, ratio = report(project, pdf, transcript, quiet=quiet)
+    pages = papers[project].get("transcript_pages", ())
+    problems, ratio = report(project, pdf, transcript, quiet=quiet, pages=pages)
     b = words(transcript_prose(open(transcript, encoding="utf-8").read()))
-    lost, gained = multiset_check(pdf_counts(pdf), b)
+    lost, gained = multiset_check(pdf_counts(pdf, *pages), b)
     invented = sum(c for w, c in gained.items() if re.search(r"[a-z]{3}", w))
     if invented:
         print("\n%s: %d prose word(s) appear in the transcript but not in the PDF"

@@ -775,6 +775,8 @@ class Builder:
             for item in self._endnotes:
                 self.w(item)
             self.w("</ol>")
+        if self.meta.get("transcript_end_note"):
+            self.w("<p>%s</p>" % inline(self.meta["transcript_end_note"], self.refs_numbered))
         page = rejoin_hyphens("\n".join(self.out))
         if self._matched_refs:
             return page.replace(REF_NOTE_SLOT, REF_NOTE)
@@ -860,8 +862,8 @@ class Builder:
             """colspan for each cell of a short header row, spread over the real width."""
             if len(cells) == n or len(cells) < 2:
                 return [1] * len(cells)
-            each = (n - 1) // (len(cells) - 1)
-            return [1] + [each] * (len(cells) - 1)
+            each, remainder = divmod(n - 1, len(cells) - 1)
+            return [1] + [each] * (len(cells) - 2) + [each + remainder]
         self.w('<div class="table-scroll">')
         cont = bool(caption and len(caption) > 2 and caption[2])
         self.w('<table%s>' % (' class="continued"' if cont else ""))

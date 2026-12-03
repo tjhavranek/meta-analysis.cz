@@ -50,9 +50,10 @@ def _load_counts(d):
     return c
 
 
-def cached_pdf_counts(pdf):
+def cached_pdf_counts(pdf, pages=()):
     # pdf_counts hangs a `joined` set on its Counter, which pickling a Counter would drop.
-    return cached("counts", pdf, lambda: pdf_counts(pdf), SOURCES,
+    kind = "counts" + "".join("-%d" % p for p in pages)
+    return cached(kind, pdf, lambda: pdf_counts(pdf, *pages), SOURCES,
                   lambda c: {"counts": dict(c), "joined": sorted(getattr(c, "joined", ()))},
                   _load_counts)
 
@@ -85,10 +86,13 @@ def check(project):
     src = open(tr_path, encoding="utf-8").read() if have_transcript else None
     pdf = transcript_pdf_path(project, PAPERS[project])
     pdfs = transcript_pdf_paths(project, PAPERS[project])
+    # A full-text edition can carry the main article from a PDF that also binds
+    # its cover and appendices. Check prose and exhibits on the same printed pages.
+    pages = PAPERS[project].get("transcript_pages", ())
 
     # -- nothing invented
     if have_transcript:
-      a = cached_pdf_counts(pdfs[0])
+      a = cached_pdf_counts(pdfs[0], pages)
       for _extra in pdfs[1:]:
           more = cached_pdf_counts(_extra)
           merged = a | more               # a word in either hosted PDF is not invented
@@ -143,7 +147,8 @@ def check(project):
       # -- the tables and figures the paper has, the page has
       # scout does not stop when pdfinfo or pdftotext fails; it returns an empty census, which
       # must not be stored, or one failed reading would pass every later local run.
-      sc = cached("scout-" + project, pdf, lambda: scout(project, PAPERS), SOURCES,
+      kind = "scout-" + project + "".join("-%d" % p for p in pages)
+      sc = cached(kind, pdf, lambda: scout(project, PAPERS, pages), SOURCES,
                   keep=lambda r: bool(r.get("pages") and r.get("words")))
       want_t = set(sc.get("tables", {}))
       want_f = set(sc.get("figures", {}))
