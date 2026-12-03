@@ -358,16 +358,20 @@
   "meta_keywords": "generative AI, research productivity, reproducibility, robustness, peer review",
   "menu_links": [
    {
-    "label": "Public preprint",
-    "href": "https://hdl.handle.net/10419/344893"
+    "label": "Paper",
+    "href": "ai-productivity.pdf"
    },
    {
-    "label": "PDF at EconStor",
-    "href": "https://www.econstor.eu/bitstream/10419/344893/1/I4R-DP349.pdf"
+    "label": "I4R DP 349",
+    "href": "https://hdl.handle.net/10419/344893"
    },
    {
     "label": "IDEAS/RePEc",
     "href": "https://ideas.repec.org/p/zbw/i4rdps/349.html"
+   },
+   {
+    "label": "Institute for Replication",
+    "href": "https://i4replication.org/"
    }
   ],
   "version": "working_paper",
@@ -375,8 +379,7 @@
    "institution": "Institute for Replication",
    "number": 349,
    "year": 2026
-  },
-  "article_license": "https://www.econstor.eu/dspace/Nutzungsbedingungen"
+  }
  },
  {
   "project": "alphas",
