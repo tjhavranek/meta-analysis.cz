@@ -4,7 +4,7 @@ Publicistika Tomáše Havránka a Zuzany Havránkové: komentáře pro celostát
 
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Volně kopírovat, šířit, upravovat a dále používat k jakémukoli účelu, včetně komerčního využití a trénování modelů strojového učení, pokud uvedete meta-analysis.cz.
 
-Tento soubor obsahuje text všech položek, u nichž archiv text drží (251 z celkem 252), u naprosté většiny v plném znění; výjimkou jsou položky označené v index.json jako publisher_excerpt (2), kde je uložena jen volně dostupná ukázka, a author_manuscript (24), kde jde o autorskou verzi, která se může lišit od otištěné. Část položek je audio a video. Tam, kde archiv má přepis, je text v tomto souboru a položka nese status machine_transcript (23), tedy strojový přepis nahrávky, nebo publisher_transcript (1), tedy přepis vydaný samotnou stanicí. Zbylé audio a video (1) vede archiv pouze odkazem a v tomto souboru nejsou; jejich metadata najdete v index.json a corpus.jsonl. Samostatně jsou vedeny kratší příspěvky ze sociálních sítí (29), psané převážně anglicky. Mají vlastní stránku https://meta-analysis.cz/komentare/posts/ a v index.json i corpus.jsonl jsou označeny jako genre=social_post.
+Tento soubor obsahuje text všech položek, u nichž archiv text drží (251 z celkem 252), u naprosté většiny v plném znění; výjimkou jsou položky označené v index.json jako publisher_excerpt (2), kde je uložena jen volně dostupná ukázka, a author_manuscript (23), kde jde o autorskou verzi, která se může lišit od otištěné. Část položek je audio a video. Tam, kde archiv má přepis, je text v tomto souboru a položka nese status machine_transcript (23), tedy strojový přepis nahrávky, nebo publisher_transcript (1), tedy přepis vydaný samotnou stanicí. Zbylé audio a video (1) vede archiv pouze odkazem a v tomto souboru nejsou; jejich metadata najdete v index.json a corpus.jsonl. Samostatně jsou vedeny kratší příspěvky ze sociálních sítí (29), psané převážně anglicky. Mají vlastní stránku https://meta-analysis.cz/komentare/posts/ a v index.json i corpus.jsonl jsou označeny jako genre=social_post.
 
 ---
 
@@ -12,7 +12,7 @@ Tento soubor obsahuje text všech položek, u nichž archiv text drží (251 z c
 
 *Lilie, prosinec 2026. Tomáš Havránek.*
 
-Zdroj: https://meta-analysis.cz/komentare/litomysl-ai-mladym-praci-nesebere/
+Zdroj: https://www.litomysl.cz/soubor/17962970099707601_lilie_2026_12.pdf
 
 Na litomyšlském gymnáziu jsem při přednášce 19. listopadu dal studentům hádanku. Americké sčítání lidu z roku 1950 rozlišovalo skoro tři sta povolání. Kolik z nich od té doby zrušila automatizace? Někdo tipoval 10, zaslechl jsem i 40. Podle studie ekonoma Bessena to bylo povolání jediné, obsluha výtahu. V některých hotelech vám přitom dodnes někdo zmáčkne tlačítko a pomůže s kufrem.
 
@@ -34,9 +34,9 @@ Záznam celé přednášky najdete na [meta-analysis.cz/komentare/gymnazium](/ko
 
 *ZŠ Litomyšl, Zámecká, 1. prosince 2026. Tomáš Havránek.*
 
-Zdroj: https://www.1zslitomysl.cz/skolni-uspechy/
+Zdroj: https://www.1zslitomysl.cz/skolni-uspechy/#uspechy_398
 
-V úterý 1. 12. se nejlepší školní florbalové týmy okresu utkaly v ČEPS Cupu ve Svitavách. Ráno jsme se rozehráli přátelským zápasem s pozdějším vítězem turnaje, ZŠ T. G. Masaryka Litomyšl, a vyhráli 1:0. Ve skupině jsme pak porazili Opatov 8:0, Lubnou 7:1 a Staré Město 3:0.
+V úterý 1. 12. se nejlepší školní florbalové týmy okresu utkaly v ČEPS Cupu ve Svitavách. Ráno jsme se rozehráli přátelským zápasem s pozdějším vítězem turnaje, ZŠ Litomyšl T. G. Masaryka, a vyhráli 1:0. Ve skupině jsme pak porazili Opatov 8:0, Lubnou 7:1 a Staré Město 3:0.
 
 Vrcholem dne byla odveta s TGM, účastníkem republikového finále z minulé sezóny. Krásný, vyrovnaný a bojovný zápas jsme zachránili tři vteřiny před koncem, kdy Pavel Kotlár ujel obraně a vyrovnal na 3:3. Jako jediní jsme tak vítězi turnaje sebrali body. Po výhře 6:1 nad Křenovem jsme zůstali bez porážky, TGM nás ale předstihla díky lepšímu skóre, a místo do finále jsme šli rovnou do boje o bronz. V něm jsme díky hattricku našeho kapitána porazili Jaroměřice 3:1.
 

@@ -2,11 +2,11 @@
 category: "litomysl"
 outlet: "Lilie"
 issue: "2026/12"
+url: "https://www.litomysl.cz/soubor/17962970099707601_lilie_2026_12.pdf"
 date: "2026-12-01"
 date_precision: "month"
 headline: "Umělá inteligence mladým práci nesebere"
 byline: "Tomáš Havránek"
-source: "draft"
 word_count: "401"
 related: "litomysl-ai-za-me-udela-vetsinu-prace | litomysl-proc-vsechny-ctyri-deti-na-gymnazium"
 ---
