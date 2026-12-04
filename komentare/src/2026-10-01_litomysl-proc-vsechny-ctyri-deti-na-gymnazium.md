@@ -2,12 +2,12 @@
 category: "litomysl"
 outlet: "meta-analysis.cz"
 date: "2026-10-01"
-updated: "2026-11-26"
+updated: "2026-12-04"
 headline: "Proč chceme mít všechny čtyři děti na litomyšlském gymnáziu"
 byline: "Tomáš Havránek"
-word_count: "1255"
+word_count: "1245"
 title_tag: "Proč chceme mít všechny čtyři děti na Gymnáziu Aloise Jiráska v Litomyšli"
-description: "Zkušenost rodiče a absolventa: fakta o Gymnáziu Aloise Jiráska v Litomyšli, přijímačky 2027, dny otevřených dveří."
+description: "Zkušenost rodiče a absolventa: fakta o Gymnáziu Aloise Jiráska v Litomyšli, přijímačky 2027, den otevřených dveří."
 og_image: "2026-10-01_litomysl-gymnazium-foto.jpg"
 og_image_alt: "Budova Gymnázia Aloise Jiráska v Litomyšli"
 og_image_creator: "Tadeáš Bednarz"
@@ -24,7 +24,7 @@ youtube_description: "Přednáška pro studenty Gymnázia Aloise Jiráska v Lito
 youtube_heading: "Záznam přednášky o umělé inteligenci (19. 11. 2026)"
 youtube_lead: "Přednáška pro studenty litomyšlského gymnázia: „Umělá inteligence za mě udělá většinu práce. Mám se bát o místo?“ Video má české a anglické titulky, kapitoly a zdroje jsou v popisu na YouTube. Celý [český přepis přednášky](/komentare/litomysl-ai-za-me-udela-vetsinu-prace/) je na samostatné stránce."
 youtube_anchor: "zaznam-prednasky"
-llms_summary: "Komentář Tomáše Havránka (1. 10. 2026, aktualizováno 26. 11. 2026) o Gymnáziu Aloise Jiráska v Litomyšli (glit.cz) z pohledu rodiče a absolventa; nahoře záznam jeho přednášky pro studenty školy o umělé inteligenci z 19. 11. 2026 (YouTube, české a anglické titulky) a odkaz na jeho rozhovor pro školní podcast GLITCAST (5. díl, říjen 2026); fakta se zdroji: přijímačky 2026 (83 uchazečů na 30 míst v primě, 107 na 30 míst v prvním ročníku), maturita 2026 (42 % maturantů školy volilo matematiku, o čtvrtinu víc než na gymnáziích v ČR), úspěšnost přijetí na VŠ 100 % (2024) a 95 % (2025) podle výročních zpráv, dny otevřených dveří 27. 11. 2026 a 20. 1. 2027, přihlášky od 1. do 22. 2. 2027."
+llms_summary: "Komentář Tomáše Havránka (1. 10. 2026, aktualizováno 4. 12. 2026) o Gymnáziu Aloise Jiráska v Litomyšli (glit.cz) z pohledu rodiče a absolventa; nahoře záznam jeho přednášky pro studenty školy o umělé inteligenci z 19. 11. 2026 (YouTube, české a anglické titulky) a odkaz na jeho rozhovor pro školní podcast GLITCAST (5. díl, říjen 2026); fakta se zdroji: přijímačky 2026 (83 uchazečů na 30 míst v primě, 107 na 30 míst v prvním ročníku), maturita 2026 (42 % maturantů školy volilo matematiku, o čtvrtinu víc než na gymnáziích v ČR), úspěšnost přijetí na VŠ 100 % (2024) a 95 % (2025) podle výročních zpráv, den otevřených dveří 20. 1. 2027, přihlášky od 1. do 22. 2. 2027."
 ---
 
 # Proč chceme mít všechny čtyři děti na litomyšlském gymnáziu
@@ -55,7 +55,7 @@ Studentům chci ukazovat, co všechno se dá v různých oborech dokázat, že 
 
 Přednáška „Umělá inteligence za mě udělá většinu práce. Mám se bát o místo?“ proběhla ve čtvrtek 19. listopadu 2026 na gymnáziu a její [záznam](#zaznam-prednasky) je nahoře. Mluvil jsem v ní i o tom, co dnes stojí za to studovat. Už v říjnu vyšel díl školního podcastu GLITCAST, v němž se mnou dva studenti mluvili o Erasmu, čtení a o tom, co má škola učit v době umělé inteligence. [Záznam i přepis rozhovoru](/komentare/litomysl-glitcast-skola-a-umela-inteligence/) jsou na samostatné stránce.
 
-Pro zájemce o osmileté i čtyřleté studium jsou dny otevřených dveří v pátek 27. listopadu a ve středu 20. ledna. Je však potřeba se na ně předem [zaregistrovat](https://www.glit.cz/pro-uchazece/#den-otevrenych-dveri).
+Pro zájemce o osmileté i čtyřleté studium je den otevřených dveří ve středu 20. ledna. Je však potřeba se na něj předem [zaregistrovat](https://www.glit.cz/pro-uchazece/#den-otevrenych-dveri).
 
 *Tomáš Havránek je profesor ekonomie na Univerzitě Karlově, výzkumník (research affiliate) Meta-Research Innovation Center na Stanfordově univerzitě a Centre for Economic Policy Research v Londýně. Litomyšlské gymnázium sám absolvoval. Další jeho komentáře a litomyšlské sloupky najdete na [meta-analysis.cz/komentare](https://meta-analysis.cz/komentare/).*
 
@@ -74,4 +74,4 @@ Pro zájemce o osmileté i čtyřleté studium jsou dny otevřených dveří v
 - Mobily na nižším gymnáziu podle [školního řádu, čl. 5.4](https://www.glit.cz/wp-content/uploads/2026/09/SM-03-Skolni-rad-od-1.-zari-2026-nove.pdf): od ledna 2026 vypnuté v tašce i o přestávkách, od září 2026 po celou dobu v areálu školy. Výjimky jen v nutných případech.
 - Ve školním roce 2024/25 působila na škole americká jazyková asistentka z Fulbrightova programu. Výměny vedou do Francie (Erasmus+), Německa a na Tchaj-wan (partnerství přes 16 let) a někteří studenti tráví semestr nebo rok v zahraničí ([výroční zpráva 2024/25](https://www.glit.cz/wp-content/uploads/2026/02/Vyrocni_zprava_2024_2025_komplet.pdf)).
 - Studenti chodí na vědecké workshopy do firmy Contipro a v mezinárodním programu GLOBE, který zaštiťuje NASA, sbírají data o přírodě.
-- Dny otevřených dveří: pátek 27. 11. 2026 a středa 20. 1. 2027, prohlídky v 10, 13, 14, 15 a 16 hodin, [nutná registrace](https://www.glit.cz/pro-uchazece/#den-otevrenych-dveri). Přihlášky na střední školy se podávají od 1. do 22. února 2027.
+- Den otevřených dveří: středa 20. 1. 2027, prohlídky v 10, 13, 14, 15 a 16 hodin, [nutná registrace](https://www.glit.cz/pro-uchazece/#den-otevrenych-dveri). Přihlášky na střední školy se podávají od 1. do 22. února 2027.
