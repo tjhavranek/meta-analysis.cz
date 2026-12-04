@@ -3,7 +3,7 @@
  "name": "meta-analysis.cz people feed",
  "description": "Shared facts about Tomas Havranek and Zuzana Irsova, the maintainers of meta-analysis.cz: publications with their status, awards, roles, and the site's counts. meta-analysis.cz is the source; their personal sites follow.",
  "license": "https://creativecommons.org/licenses/by/4.0/",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "statuses": {
   "published": "in print or online with a DOI",
   "forthcoming": "accepted; status_venue names the journal",
