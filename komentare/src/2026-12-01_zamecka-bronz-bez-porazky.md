@@ -9,7 +9,7 @@ headline: "Florbalisté prvního stupně vezou z okresního kola bronz bez porá
 byline: "Tomáš Havránek"
 genre: "report"
 word_count: "161"
-body_note: "Krátká zpráva o turnaji, kterou autor napsal jako trenér a poslal vedení školy; škola ji zveřejnila v rubrice Školní úspěchy, kde se příspěvky neuvádějí s podpisem. Autorství doloženo e-mailem řediteli školy z 1. 12. 2026. Přepsáno ze stránky školy, jména hráčů ponechána tak, jak je škola zveřejnila. Fotografie je z autorova e-mailu."
+body_note: "Krátká zpráva o turnaji, kterou autor napsal jako trenér a poslal vedení školy; škola ji zveřejnila v rubrice Školní úspěchy, kde se příspěvky neuvádějí s podpisem. Autorství doloženo e-mailem řediteli školy z 1. 12. 2026. Přepsáno ze stránky školy, jména hráčů ponechána tak, jak je škola zveřejnila."
 images: "2026-12-01_zamecka-bronz-bez-porazky.jpg"
 image_alt: "Šest dětí z florbalového týmu ZŠ Zámecká v neonově žlutých dresech se po turnaji raduje u zdi tělocvičny; jeden z nich je v brankářské výstroji."
 ---
