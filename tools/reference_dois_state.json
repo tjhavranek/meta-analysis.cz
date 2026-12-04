@@ -474,17 +474,6 @@
 "2016"
 ]
 },
-"034a4201a889191e": {
-"doi": "10.1016/j.labeco.2022.102153",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Hamermesh, D. S. & Leigh, A. K. \"Beauty too rich for use\": Billionaires' assets and attractiveness. Labour Economics 76, 102153 (2022).",
-"title": "\u201cBeauty too rich for use\u201d: Billionaires\u2019 assets and attractiveness",
-"why": "all three checks passed",
-"years": [
-"2022"
-]
-},
 "034c17eecd4200dd": {
 "doi": null,
 "project": "finance_growth",
@@ -1017,6 +1006,18 @@
 "2004"
 ]
 },
+"06115bb689c164b3": {
+"doi": "10.1093/jeea/jvx028",
+"overlap": 1.0,
+"project": "beauty",
+"text": "Card, D., Kluve, J. & Weber, A. What works? A meta analysis of recent active labor market program evaluations. Journal of the European Economic Association 16, 894\u2013931 (2018).",
+"title": "What Works? A Meta Analysis of Recent Active Labor Market Program Evaluations",
+"why": "unique existing DOI matched by title, year and first author",
+"years": [
+"2017",
+"2018"
+]
+},
 "063cb565b5d0d04b": {
 "doi": null,
 "project": "competition",
@@ -1284,17 +1285,6 @@
 "2016"
 ]
 },
-"0798aab70d40e207": {
-"doi": "10.1257/aer.20210121",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Kranz, S. & Putz, P. Methods Matter: p-Hacking and Publication Bias in Causal Analysis in Economics: Comment. American Economic Review 112, 3124\u20133136 (2022).",
-"title": "Methods Matter: p-Hacking and Publication Bias in Causal Analysis in Economics: Comment",
-"why": "all three checks passed",
-"years": [
-"2022"
-]
-},
 "07a2bf86635d0d26": {
 "doi": "10.1214/10-imscoll611",
 "overlap": 1.0,
@@ -1425,17 +1415,6 @@
 "why": "all three checks passed",
 "years": [
 "1985"
-]
-},
-"084646163fa65c6a": {
-"doi": "10.3982/ecta18709",
-"overlap": 1.0,
-"project": "beauty",
-"text": "DellaVigna, S. & Linos, E. RCTs to Scale: Comprehensive Evidence From Two Nudge Units. Econometrica 90, 81\u2013116 (2022).",
-"title": "RCTs to Scale: Comprehensive Evidence From Two Nudge Units",
-"why": "all three checks passed",
-"years": [
-"2022"
 ]
 },
 "085806dedf128ca1": {
@@ -1678,17 +1657,6 @@
 "why": "all three checks passed",
 "years": [
 "1976"
-]
-},
-"09c00f087bc2f275": {
-"doi": "10.1111/j.1468-0084.2010.00619.x",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Cipriani, G. P. & Zago, A. Productivity or Discrimination? Beauty and the Exams. Oxford Bulletin of Economics and Statistics 73, 428\u2013447 (2011).",
-"title": "Productivity or Discrimination? Beauty and the Exams*",
-"why": "all three checks passed",
-"years": [
-"2011"
 ]
 },
 "09efcd581381198c": {
@@ -1986,17 +1954,6 @@
 "why": "all three checks passed",
 "years": [
 "2012"
-]
-},
-"0bd335834d890372": {
-"doi": "10.1111/j.1467-6435.2008.00395.x",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Tao, H.-L. Attractive Physical Appearance vs. Good Academic Characteristics: Which Generates More Earnings? Kyklos 61, 114\u2013133 (2008).",
-"title": "Attractive Physical Appearance vs. Good Academic Characteristics: Which Generates More Earnings?",
-"why": "all three checks passed",
-"years": [
-"2008"
 ]
 },
 "0beffb17ba37568c": {
@@ -3248,17 +3205,6 @@
 "2025"
 ]
 },
-"13fe20e34f7dfae7": {
-"doi": "10.1287/isre.2021.0559",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Malik, N., Singh, P. & Srinivasan, K. When Does Beauty Pay? A Large-Scale Image Based Appearance Analysis on Career Transitions. Information Systems Research 35, 1507\u20132085 (2024).",
-"title": "When Does Beauty Pay? A Large-Scale Image-Based Appearance Analysis on Career Transitions",
-"why": "all three checks passed",
-"years": [
-"2024"
-]
-},
 "1402ef3dadcfaa63": {
 "doi": "10.1002/jae.952",
 "overlap": 1.0,
@@ -3472,6 +3418,17 @@
 "2000"
 ]
 },
+"1538c15d1b06ef70": {
+"doi": "10.1111/joes.12363",
+"overlap": 1.0,
+"project": "beauty",
+"text": "Havranek, T. et al. Reporting guidelines for meta-analysis in economics. Journal of Economic Surveys 34, 469\u2013475 (2020).",
+"title": "REPORTING GUIDELINES FOR META\u2010ANALYSIS IN ECONOMICS",
+"why": "unique existing DOI matched by title, year and first author",
+"years": [
+"2020"
+]
+},
 "153bf7c8426f1c1c": {
 "doi": "10.1016/j.jpubeco.2021.104422",
 "overlap": 1.0,
@@ -3566,6 +3523,17 @@
 "project": "substitution",
 "text": "Carroll, C.D., 2001. Death to the log-linearized consumption Euler equation! (and very poor health to the second-order approximation). Adv. Macroecon. 1, 6.",
 "why": "check 1 failed (overlap 1.00, year False, author True)"
+},
+"15b63c2d6f8ce8ec": {
+"doi": "10.1016/j.jeconom.2022.12.009",
+"overlap": 1.0,
+"project": "beauty",
+"text": "Keane, M. & Neal, T. Instrument strength in IV estimation and inference: a guide to theory and practice. Journal of Econometrics 235, 1625\u20131653 (2023).",
+"title": "Instrument strength in IV estimation and inference: A guide to theory and practice",
+"why": "unique existing DOI matched by title, year and first author",
+"years": [
+"2023"
+]
 },
 "15c2f7039f640cb0": {
 "doi": null,
@@ -3981,17 +3949,6 @@
 "project": "eis",
 "text": "Havranek, Tomas, Roman Horvath, Zuzana Irsova, and Marek Rusnak (2015). \u201cCross-Country Heterogeneity in Intertemporal Substitution.\u201d Journal of International Economics, forthcoming.",
 "why": "check 1 failed (overlap 1.00, year False, author True)"
-},
-"181131f064f189c9": {
-"doi": "10.1093/ej/ueab038",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Neisser, C. The Elasticity of Taxable Income: A Meta-Regression Analysis. Economic Journal 131, 3365\u20133391 (2021).",
-"title": "The Elasticity of Taxable Income: A Meta-Regression Analysis",
-"why": "all three checks passed",
-"years": [
-"2021"
-]
 },
 "1833ab43e760e2ca": {
 "doi": null,
@@ -4532,6 +4489,17 @@
 "2013"
 ]
 },
+"1b7c7bec5fe06bc1": {
+"doi": "10.1162/rest_a_01227",
+"overlap": 1.0,
+"project": "beauty",
+"text": "Havranek, T., Irsova, Z., Laslopova, L. & Zeynalova, O. Publication and attenuation biases in measuring skill substitution. Review of Economics and Statistics 106, 1187\u20131200 (2024).",
+"title": "Publication and Attenuation Biases in Measuring Skill Substitution",
+"why": "unique existing DOI matched by title, year and first author",
+"years": [
+"2024"
+]
+},
 "1b8a689996debd85": {
 "doi": "10.2308/accr-50195",
 "overlap": 1.0,
@@ -4553,12 +4521,6 @@
 "years": [
 "2006"
 ]
-},
-"1b9028a19bbeb393": {
-"doi": null,
-"project": "beauty",
-"text": "Roodman, D., MacKinnon, J. G., Nielsen, M. O. & Webb, M. D. Fast and wild: Bootstrap inference in Stata using boottest. Queen's Economics Department Working Paper 1406, Department of Economics, Queen's University, Canada: Kingston (2018).",
-"why": "check 1 failed (overlap 1.00, year False, author True)"
 },
 "1b946958ec28e5cf": {
 "doi": "10.1016/j.worlddev.2006.04.001",
@@ -4711,6 +4673,17 @@
 "why": "all three checks passed",
 "years": [
 "2007"
+]
+},
+"1c2bfbfa82604a9c": {
+"doi": "10.1002/jae.1057",
+"overlap": 1.0,
+"project": "beauty",
+"text": "Ley, E. & Steel, M. F. J. On the effect of prior assumptions in Bayesian model averaging with applications to growth regression. Journal of Applied Econometrics 24, 651\u2013674 (2009).",
+"title": "On the effect of prior assumptions in Bayesian model averaging with applications to growth regression",
+"why": "unique existing DOI matched by title, year and first author",
+"years": [
+"2009"
 ]
 },
 "1c57b5dedcf02024": {
@@ -5018,17 +4991,6 @@
 "2008"
 ]
 },
-"1e4ca9299fe4aaba": {
-"doi": "10.1053/comp.2001.24575",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Mathews, C. A. & Reus, V. I. Assortative mating in the affective disorders: A systematic review and meta-analysis. Comprehensive Psychiatry 42, 257\u2013262 (2001).",
-"title": "Assortative mating in the affective disorders: A systematic review and meta-analysis",
-"why": "all three checks passed",
-"years": [
-"2001"
-]
-},
 "1e5634543dafdf95": {
 "doi": "10.2139/ssrn.3902997",
 "overlap": 1.0,
@@ -5138,17 +5100,6 @@
 "why": "all three checks passed",
 "years": [
 "2011"
-]
-},
-"1eec0e99ac4ebaf3": {
-"doi": "10.1002/jrsm.1352",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Bom, P. R. D. & Rachinger, H. A kinked meta-regression model for publication bias correction. Research Synthesis Methods 10, 497\u2013514 (2019).",
-"title": "A kinked meta\u2010regression model for publication bias correction",
-"why": "all three checks passed",
-"years": [
-"2019"
 ]
 },
 "1ef241ff842188bc": {
@@ -5303,12 +5254,6 @@
 "years": [
 "2013"
 ]
-},
-"209ec7093e62e1f5": {
-"doi": null,
-"project": "beauty",
-"text": "Bartos, F. & Schimmack, U. Z-curve plot: A visual diagnostic for publication bias in meta-analysis. Preprint arXiv:2509.07171, arXiv, arXiv.org (2025).",
-"why": "check 1 failed (overlap 0.10, year False, author False)"
 },
 "20a74e137571fda5": {
 "doi": null,
@@ -5696,18 +5641,6 @@
 "2010"
 ]
 },
-"23208c19e15a78ff": {
-"doi": "10.1093/jeea/jvx028",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Card, D., Kluve, J. & Weber, A. What Works? A Meta Analysis of Recent Active Labor Market Program Evaluations. Journal of the European Economic Association 16, 894\u2013931 (2018).",
-"title": "What Works? A Meta Analysis of Recent Active Labor Market Program Evaluations",
-"why": "all three checks passed",
-"years": [
-"2017",
-"2018"
-]
-},
 "232474d58fc80884": {
 "doi": null,
 "project": "substitution",
@@ -5766,17 +5699,6 @@
 "2023"
 ]
 },
-"23c1985fd1ef12e7": {
-"doi": "10.1162/rest_a_00435",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Scholz, J. K. & Sicinski, K. Facial Attractiveness and Lifetime Earnings: Evidence from a Cohort Study. The Review of Economics and Statistics 97, 14\u201328 (2015).",
-"title": "Facial Attractiveness and Lifetime Earnings: Evidence from a Cohort Study",
-"why": "all three checks passed",
-"years": [
-"2015"
-]
-},
 "23c49df918fe2a12": {
 "doi": "10.1093/rfs/hhq139",
 "overlap": 1.0,
@@ -5822,17 +5744,6 @@
 "2009"
 ]
 },
-"23eec53cd3680da3": {
-"doi": "10.1007/s11615-005-0273-2",
-"overlap": 0.867,
-"project": "beauty",
-"text": "Klein, M. & Rosar, U. Physische Attraktivitat und Wahlerfolg: Eine Empirische Analyse am Beispiel der Wahlkreiskandidaten bei der Bundestagswahl 2002. Politische Vierteljahresheft 46, 266\u2013290 (2005).",
-"title": "Physische Attraktivit\u00e4t und Wahlerfolg. Eine empirische Analyse am Beispiel der Wahlkreiskandidaten bei der Bundestagswahl 2002",
-"why": "all three checks passed",
-"years": [
-"2005"
-]
-},
 "23f3bfd730182f36": {
 "doi": "10.1596/0-8213-4146-4",
 "overlap": 1.0,
@@ -5876,17 +5787,6 @@
 "years": [
 "2013",
 "2014"
-]
-},
-"2424835e90670623": {
-"doi": "10.1561/100.00008024",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Gerber, A. & Malhotra, N. Do Statistical Reporting Standards Affect What Is Published? Publication Bias in Two Leading Political Science Journals. Quarterly Journal of Political Science 3, 313\u2013326 (2008).",
-"title": "Do Statistical Reporting Standards Affect What Is Published? Publication Bias in Two Leading Political Science Journals",
-"why": "all three checks passed",
-"years": [
-"2008"
 ]
 },
 "2438fdfb03be47d9": {
@@ -6620,6 +6520,17 @@
 "2012"
 ]
 },
+"2812a7de00a6c8ea": {
+"doi": "10.1162/rest_a_00435",
+"overlap": 1.0,
+"project": "beauty",
+"text": "Scholz, J. K. & Sicinski, K. Facial attractiveness and lifetime earnings: evidence from a cohort study. Review of Economics and Statistics 97, 14\u201328 (2015).",
+"title": "Facial Attractiveness and Lifetime Earnings: Evidence from a Cohort Study",
+"why": "unique existing DOI matched by title, year and first author",
+"years": [
+"2015"
+]
+},
 "2816b55fdab387ec": {
 "doi": "10.1111/joes.12068",
 "overlap": 1.0,
@@ -6726,18 +6637,6 @@
 "why": "all three checks passed",
 "years": [
 "2000"
-]
-},
-"28d6ded8ce4b86ee": {
-"doi": "10.1111/1475-4932.12091",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Borland, J. & Leigh, A. Unpacking the Beauty Premium: What Channels Does It Operate Through, and Has It Changed Over Time? The Economic Record 90, 17\u201332 (2014).",
-"title": "Unpacking the Beauty Premium: What Channels Does It Operate Through, and Has It Changed Over Time?",
-"why": "all three checks passed",
-"years": [
-"2013",
-"2014"
 ]
 },
 "28dcb6bf11312637": {
@@ -6886,17 +6785,6 @@
 "project": "alphas",
 "text": "Agarwal, V., Bakshi, G., Huij, J., 2009a. Do higher-moment equity risks explain hedge fund returns? Robert H. Smith School Research Paper No. RHS, 06\u2013153.",
 "why": "check 1 failed (overlap 1.00, year False, author True)"
-},
-"29a24c662afd81ca": {
-"doi": "10.1016/s0927-5371(02)00014-3",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Hamermesh, D. S., Meng, X. & Zhang, J. Dress for success\u2013does primping pay? Labour Economics 9, 361\u2013373 (2002).",
-"title": "Dress for success\u2014does primping pay?",
-"why": "all three checks passed",
-"years": [
-"2002"
-]
 },
 "29c13f534a20acc6": {
 "doi": "10.3828/jtep.2002.36.1.1",
@@ -7190,17 +7078,6 @@
 "2012"
 ]
 },
-"2bb25243cb86a4c2": {
-"doi": "10.1016/j.ssresearch.2015.12.009",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Wolbring, T. & Riordan, P. How beauty works. Theoretical mechanisms and two empirical applications on students' evaluation of teaching. Social Science Research 57, 253\u2013272 (2016).",
-"title": "How beauty works. Theoretical mechanisms and two empirical applications on students' evaluation of teaching",
-"why": "all three checks passed",
-"years": [
-"2016"
-]
-},
 "2bb5085e6e56d3df": {
 "doi": null,
 "project": "hedge",
@@ -7245,17 +7122,6 @@
 "why": "all three checks passed",
 "years": [
 "1993"
-]
-},
-"2be546b5bfc23fc3": {
-"doi": "10.1515/1935-1682.3059",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Islam, A. & Smyth, R. The Economic Returns to Good Looks and Risky Sex in the Bangladesh Commercial Sex Market. The B.E. Journal of Economic Analysis & Policy 12, 1\u201325 (2012).",
-"title": "The Economic Returns to Good Looks and Risky Sex in the Bangladesh Commercial Sex Market",
-"why": "all three checks passed",
-"years": [
-"2012"
 ]
 },
 "2c07479e015a3545": {
@@ -7893,17 +7759,6 @@
 "why": "all three checks passed",
 "years": [
 "1961"
-]
-},
-"301d4896e82af017": {
-"doi": "10.5465/annals.2018.0134",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Nault, K. A., Pitesa, M. & Thau, S. The Attractiveness Advantage At Work: A Cross-Disciplinary Integrative Review. Academy of Management Annals 14, 1103\u20131139 (2020).",
-"title": "The Attractiveness Advantage At Work: A Cross-Disciplinary Integrative Review",
-"why": "all three checks passed",
-"years": [
-"2020"
 ]
 },
 "302a5f923d1df81b": {
@@ -8711,17 +8566,6 @@
 "text": "Horvath, R., & Zeynalov, A. (2014). The natural resource curse in post-Soviet countries: The role of institutions and trade policies. In IOS working papers 341. Institute for East and Southeast European Studies.",
 "why": "check 1 failed (overlap 0.69, year False, author False)"
 },
-"34d2fb58907c5662": {
-"doi": "10.1007/s11129-010-9088-6",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Hitsch, G., Hortacsu, A. & Ariely, D. What makes you click? Mate preferences in online dating. Quantitative Marketing and Economics 8, 393\u2013427 (2010).",
-"title": "What makes you click?\u2014Mate preferences in online dating",
-"why": "all three checks passed",
-"years": [
-"2010"
-]
-},
 "34d80c9fbc1c0542": {
 "doi": "10.1016/j.jebo.2009.01.005",
 "overlap": 1.0,
@@ -8783,12 +8627,6 @@
 "years": [
 "1989"
 ]
-},
-"355e5e83917ff198": {
-"doi": null,
-"project": "beauty",
-"text": "Gu, T. & Ji, Y. Beauty premium in China's labor market: Is discrimination the main reason? China Economic Review 57, 101335 (2019).",
-"why": "check 1 failed (overlap 1.00, year True, author False)"
 },
 "3564c526b13d4376": {
 "doi": "10.1016/j.jhealeco.2020.102317",
@@ -8918,12 +8756,6 @@
 "years": [
 "2017"
 ]
-},
-"36735952b70cadb9": {
-"doi": null,
-"project": "beauty",
-"text": "Sachsida, A., Dornelles, A. C. & Mesquita, C. W. Beauty and the Labor Market \u2013 Study one Specific Occupation. Working paper, Mestrado em Economia de Empresas, Catholic University of Bras\u00edlia, Brazil: Brasilia (2003).",
-"why": "check 1 failed (overlap 1.00, year False, author True)"
 },
 "3676aa795095bdc3": {
 "doi": null,
@@ -9186,17 +9018,6 @@
 "project": "dst",
 "text": "ADEME (2010). \u201cImpact of the clock change (in French: Impact du changement d\u2019heure).\u201d Impact study prepared by Energies Demain for ADEME, Agence de l\u2019environnement et de la maitrise de l\u2019energie.",
 "why": "check 1 failed (overlap 0.17, year False, author False)"
-},
-"383ad1a8ac8335f2": {
-"doi": "10.1111/j.1467-6419.2009.00593.x",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Stanley, T. & Doucouliagos, H. Picture This: A Simple Graph That Reveals Much Ado About Research. Journal of Economic Surveys 24, 170\u2013191 (2010).",
-"title": "PICTURE THIS: A SIMPLE GRAPH THAT REVEALS MUCH ADO ABOUT RESEARCH",
-"why": "all three checks passed",
-"years": [
-"2010"
-]
 },
 "384e3667ab9d4a60": {
 "doi": "10.3386/w5398",
@@ -9616,17 +9437,6 @@
 "text": "Zebrowitz, L. A. Reading Faces: Window to the Soul? (Westview Press, Boulder, CO, 1997).",
 "why": "check 1 failed (overlap 1.00, year False, author True)"
 },
-"3aed893ebf236071": {
-"doi": "10.1016/j.econedurev.2004.07.013",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Hamermesh, D. S. & Parker, A. Beauty in the classroom: Instructors' pulchritude and putative pedagogical productivity. Economics of Education Review 24, 369\u2013376 (2005).",
-"title": "Beauty in the classroom: instructors\u2019 pulchritude and putative pedagogical productivity",
-"why": "all three checks passed",
-"years": [
-"2005"
-]
-},
 "3b05c5e395e5398b": {
 "doi": "10.2298/pan1202157j",
 "overlap": 1.0,
@@ -9636,17 +9446,6 @@
 "why": "all three checks passed",
 "years": [
 "2012"
-]
-},
-"3b1568b327478f53": {
-"doi": "10.31234/osf.io/6c3kj_v2",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Mulder, J. & van Aert, R. C. M. Bayes factor hypothesis testing in meta-analyses: Practical advantages and methodological considerations (2025). Research Synthesis Methods, forthcoming.",
-"title": "Bayes Factor Hypothesis Testing in Meta-Analyses: Practical Advantages and Methodological Considerations",
-"why": "all three checks passed",
-"years": [
-"2025"
 ]
 },
 "3b3b3553bce16394": {
@@ -10268,18 +10067,6 @@
 "1995"
 ]
 },
-"3ed5a5cd11cc5b51": {
-"doi": "10.1111/j.1468-0084.2007.00487.x",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Stanley, T. D. Meta-Regression Methods for Detecting and Estimating Empirical Effects in the Presence of Publication Selection. Oxford Bulletin of Economics and Statistics 70, 103\u2013127 (2008).",
-"title": "Meta\u2010Regression Methods for Detecting and Estimating Empirical Effects in the Presence of Publication Selection*",
-"why": "all three checks passed",
-"years": [
-"2007",
-"2008"
-]
-},
 "3edf13182b2afd73": {
 "doi": null,
 "project": "armington",
@@ -10796,12 +10583,6 @@
 "2021"
 ]
 },
-"42b42316c2b55e1f": {
-"doi": null,
-"project": "beauty",
-"text": "Anyzova, P. & Mateju, P. Beauty still matters: The role of attractiveness in labour market outcomes. International Sociology 33, 269\u2013291 (2018).",
-"why": "check 1 failed (overlap 1.00, year True, author False)"
-},
 "42b7db15a4c2037d": {
 "doi": "10.1002/jrsm.1211",
 "overlap": 1.0,
@@ -10823,17 +10604,6 @@
 "why": "all three checks passed",
 "years": [
 "2009"
-]
-},
-"42bfd3ee7c541df1": {
-"doi": "10.1037/0033-2909.110.1.109",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Eagly, A. H., Ashmore, R. D., Makhijani, M. G. & Longo, L. C. What is beautiful is good, but. . . : A meta-analytic review of research on the physical attractiveness stereotype. Psychological Bulletin 110, 109\u2013128 (1991).",
-"title": "What is beautiful is good, but\u2026: A meta-analytic review of research on the physical attractiveness stereotype.",
-"why": "all three checks passed",
-"years": [
-"1991"
 ]
 },
 "42ccb74795822227": {
@@ -10960,12 +10730,6 @@
 "2002"
 ]
 },
-"43b6a64c0f8c3342": {
-"doi": null,
-"project": "beauty",
-"text": "Furukawa, C. Publication bias under aggregation frictions: Theory, evidence, and a new correction method. Working paper, Massachusetts Institute of Technology, USA: Cambridge, MA (2020).",
-"why": "check 1 failed (overlap 1.00, year False, author True)"
-},
 "43f0815eb25dda41": {
 "doi": "10.1111/joes.12131",
 "overlap": 1.0,
@@ -11056,17 +10820,6 @@
 "project": "reforms",
 "text": "Borenstein, M., Rothstein, H. R., Hedges, L. V. and Higgins, J. P. (2009). Introduction to Meta-Analysis, London: Wiley.",
 "title": "Introduction to Meta\u2010Analysis",
-"why": "all three checks passed",
-"years": [
-"2009"
-]
-},
-"44a70d12bc003cdb": {
-"doi": "10.5089/9781451873498.001",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Feldkircher, M. & Zeugner, S. Benchmark priors revisited: On adaptive shrinkage and the supermodel effect in Bayesian Model Averaging. IMF Working Papers 09/202/2009, International Monetary Fund, USA: Washington DC (2009).",
-"title": "Benchmark Priors Revisited",
 "why": "all three checks passed",
 "years": [
 "2009"
@@ -11405,17 +11158,6 @@
 "why": "all three checks passed",
 "years": [
 "2008"
-]
-},
-"471d0ae01080b2ed": {
-"doi": "10.1016/j.joep.2015.04.002",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Parrett, M. Beauty and the feast: Examining the effect of beauty on earnings using restaurant tipping data. Journal of Economic Psychology 49, 34\u201346 (2015).",
-"title": "Beauty and the feast: Examining the effect of beauty on earnings using restaurant tipping data",
-"why": "all three checks passed",
-"years": [
-"2015"
 ]
 },
 "473bd34b5df9d1ba": {
@@ -12022,17 +11764,6 @@
 "2012"
 ]
 },
-"4b82ae3da4e887fa": {
-"doi": "10.1016/j.econlet.2011.02.018",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Berri, D. J., Simmons, R., Van Gilder, J. & O'Neill, L. What does it mean to find the face of the franchise? Physical attractiveness and the evaluation of athletic performance. Economics Letters 111, 200\u2013202 (2011).",
-"title": "What does it mean to find the face of the franchise? Physical attractiveness and the evaluation of athletic performance",
-"why": "all three checks passed",
-"years": [
-"2011"
-]
-},
 "4b88d10de1bb9df7": {
 "doi": "10.1016/s0304-3932(98)00023-3",
 "overlap": 1.0,
@@ -12515,17 +12246,6 @@
 "text": "Havranek, T. (2015): \u201cMeasuring intertemporal substitution: The importance of method choices and selective reporting.\u201d Journal of the European Economic Association (forthcoming).",
 "why": "check 1 failed (overlap 1.00, year True, author False)"
 },
-"4e4296f37955a6fa": {
-"doi": "10.1016/j.ehb.2016.01.003",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Oreffice, S. & Quintana-Domeque, C. Beauty, body size and wages: Evidence from a unique data set. Economics & Human Biology 22, 24\u201334 (2016).",
-"title": "Beauty, body size and wages: Evidence from a unique data set",
-"why": "all three checks passed",
-"years": [
-"2016"
-]
-},
 "4e47b3f277618493": {
 "doi": "10.3982/ecta18583",
 "overlap": 0.75,
@@ -12690,17 +12410,6 @@
 "2009"
 ]
 },
-"4f4f3e7cc2a0445d": {
-"doi": "10.1016/j.jebo.2023.05.011",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Hamermesh, D., Gordon, R. & Crosnoe, R. O Youth and Beauty: Children's Looks and Children's Cognitive Development. Journal of Economic Behavior & Organization 212, 275\u2013289 (2023).",
-"title": "\u201cO Youth and Beauty:\u201d Children's looks and children's cognitive development",
-"why": "all three checks passed",
-"years": [
-"2023"
-]
-},
 "4f598436ad237f87": {
 "doi": "10.1086/261959",
 "overlap": 1.0,
@@ -12773,6 +12482,17 @@
 "project": "dst",
 "text": "Danish Government Report (1974). \u201cBetaenkning over forslag til lov om anvendelse af sommertid.\u201d Government report (betaenkning afgivet af erhvervsudvalget d. 27.3.1974), Danmarks regeringer (med dansk statsminister Poul Hartling).",
 "why": "check 1 failed (overlap 0.17, year False, author True)"
+},
+"4f91451bac0e4feb": {
+"doi": "10.1257/jel.20191385",
+"overlap": 1.0,
+"project": "beauty",
+"text": "Steel, M. F. J. Model averaging and its use in economics. Journal of Economic Literature 58, 644\u2013719 (2020).",
+"title": "Model Averaging and Its Use in Economics",
+"why": "unique existing DOI matched by title, year and first author",
+"years": [
+"2020"
+]
 },
 "4fc4b2d290e0b489": {
 "doi": null,
@@ -12927,6 +12647,17 @@
 "text": "Berger, A. N., & Udell, G. F. (1998). The economics of small business finance: The roles of private equity and debt markets in the financial growth cycle. Journal of Banking & Finance, 22(6\u20138), 613\u2013673.",
 "why": "check 1 failed (overlap 1.00, year True, author False)"
 },
+"506b8a2acd3e78f1": {
+"doi": "10.1093/ej/ueaa011",
+"overlap": 1.0,
+"project": "beauty",
+"text": "Blanco-Perez, C. & Brodeur, A. Publication bias and editorial statement on negative findings. Economic Journal 130, 1226\u20131247 (2020).",
+"title": "Publication Bias and Editorial Statement on Negative Findings",
+"why": "unique existing DOI matched by title, year and first author",
+"years": [
+"2020"
+]
+},
 "508c54d170fb4668": {
 "doi": null,
 "project": "education",
@@ -12938,12 +12669,6 @@
 "project": "fdi",
 "text": "Vacek, P. (2007): \u201cProductivity Spillovers from Foreign Direct Investment: Industry-Level Analysis. In Essays on International Productivity Spillovers.\u201d Ph.D. thesis, Cornell University.",
 "why": "check 1 failed (overlap 0.43, year False, author False)"
-},
-"50ab15e70041eb6b": {
-"doi": null,
-"project": "beauty",
-"text": "Irsova, Z., Bom, P. R. D., Havranek, T. & Rachinger, H. Spurious Precision in Meta-Analysis of Observational Research. Nature Communications 16, 8454 (2025).",
-"why": "check 2 failed (the runner-up is equally plausible)"
 },
 "50c67f610fede030": {
 "doi": "10.1080/01621459.1995.10476572",
@@ -13318,17 +13043,6 @@
 "project": "substitution",
 "text": "Doppelhofer, G., Weeks, M., 2011. Robust growth determinants. CESifo Working Paper Series 3354. CESifo Group, Munich.",
 "why": "check 2 failed (the runner-up is equally plausible)"
-},
-"5363c2966814b3ac": {
-"doi": "10.2139/ssrn.1107307",
-"overlap": 0.8,
-"project": "beauty",
-"text": "Ravina, E. Love & Loans: The Effect of Beauty and Personal Characteristics in Credit Markets. working paper, (previous versions of the working paper from 2008, New York University), Northwestern University, United States (2019).",
-"title": "Love &amp;amp; Loans The Effect of Race, Beauty and Personal Characteristics in Credit Markets 1",
-"why": "all three checks passed",
-"years": [
-"2008"
-]
 },
 "53692a905486d5be": {
 "doi": "10.1093/rfs/hhq009",
@@ -14003,17 +13717,6 @@
 "2020"
 ]
 },
-"575a7d42f6ae96b2": {
-"doi": "10.1111/kykl.12090",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Bakkenbull, L.-B. & Kiefer, S. Are Attractive Female Tennis Players More Successful? An Empirical Analysis. Kyklos 68, 443\u2013458 (2015).",
-"title": "Are Attractive Female Tennis Players More Successful? An Empirical Analysis",
-"why": "all three checks passed",
-"years": [
-"2015"
-]
-},
 "577247fa6c9cc190": {
 "doi": "10.1162/rest_a_01227",
 "overlap": 1.0,
@@ -14205,6 +13908,17 @@
 "2018"
 ]
 },
+"582eb1443e429672": {
+"doi": "10.1016/j.euroecorev.2013.09.005",
+"overlap": 1.0,
+"project": "beauty",
+"text": "Hamermesh, D. S. & Abrevaya, J. Beauty is the promise of happiness? European Economic Review 64, 351\u2013368 (2013).",
+"title": "Beauty is the promise of happiness?",
+"why": "unique existing DOI matched by title, year and first author",
+"years": [
+"2013"
+]
+},
 "58507f825712a9d0": {
 "doi": "10.1111/j.1468-0262.2006.00707.x",
 "overlap": 1.0,
@@ -14364,17 +14078,6 @@
 "2022"
 ]
 },
-"590bb3ac8629475c": {
-"doi": "10.1016/j.labeco.2009.01.001",
-"overlap": 1.0,
-"project": "beauty",
-"text": "French, M. T., Robins, P. K., Homer, J. F. & Tapsell, L. M. Effects of physical attractiveness, personality, and grooming on academic performance in high school. Labour Economics 16, 373\u2013382 (2009).",
-"title": "Effects of physical attractiveness, personality, and grooming on academic performance in high school",
-"why": "all three checks passed",
-"years": [
-"2009"
-]
-},
 "591778a34b875991": {
 "doi": "10.1057/palgrave.ces.8100005",
 "overlap": 1.0,
@@ -14436,6 +14139,18 @@
 "project": "alphas",
 "text": "Agarwal, V., Bakshi, G., Huij, J., 2009a. Do higher-moment equity risks explain hedge fund returns? Robert H. Smith School Research Paper No. RHS , 06\u2013153.",
 "why": "check 1 failed (overlap 1.00, year False, author True)"
+},
+"59bf96b52cdd78a9": {
+"doi": "10.1093/ej/ueaa115",
+"overlap": 1.0,
+"project": "beauty",
+"text": "Imai, T., Rutter, T. A. & Camerer, C. F. Meta-analysis of present-bias estimation using convex time budgets. Economic Journal 131, 1788\u20131814 (2021).",
+"title": "Meta-Analysis of Present-Bias Estimation using Convex Time Budgets",
+"why": "unique existing DOI matched by title, year and first author",
+"years": [
+"2020",
+"2021"
+]
 },
 "59ef4944df66f4b7": {
 "doi": "10.1016/j.iref.2017.01.001",
@@ -14641,12 +14356,6 @@
 "years": [
 "2004"
 ]
-},
-"5b55e35abbbc82c1": {
-"doi": null,
-"project": "beauty",
-"text": "Bartos, F., Maier, M. & Wagenmakers, E.-J. Robust Bayesian multilevel meta-analysis: Adjusting for publication bias in the presence of dependent effect sizes. Preprint, PsyArXiv, PsyArXiv.org (2025).",
-"why": "check 2 failed (the runner-up is equally plausible)"
 },
 "5b739f3625b538ec": {
 "doi": "10.1111/1468-0297.00098",
@@ -14926,18 +14635,6 @@
 "why": "all three checks passed",
 "years": [
 "2008"
-]
-},
-"5cedac733b32f1fa": {
-"doi": "10.1111/ecin.12152",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Deryugina, T. & Shurchkov, O. Does Beauty Matter In Undergraduate Education? Economic Inquiry 53, 940\u2013961 (2015).",
-"title": "DOES BEAUTY MATTER IN UNDERGRADUATE EDUCATION?",
-"why": "all three checks passed",
-"years": [
-"2014",
-"2015"
 ]
 },
 "5cfd1055b56677b9": {
@@ -15308,17 +15005,6 @@
 "project": "conventional_wisdom",
 "text": "Knoblach, M., & St\u00f6ckl, F. (2020). What determines the elasticity of substitution between capital and labor? A literature review. Journal of Economic Surveys, 34(4), 847\u2013875.",
 "title": "WHAT DETERMINES THE ELASTICITY OF SUBSTITUTION BETWEEN CAPITAL AND LABOR? A LITERATURE REVIEW",
-"why": "all three checks passed",
-"years": [
-"2020"
-]
-},
-"5f578df5bbe6aad8": {
-"doi": "10.1057/s41599-020-00608-6",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Bi, W., Chan, H. & Torgler, B. \"Beauty\" premium for social scientists but \"unattractiveness\" premium for natural scientists in the public speaking market. Humanities and Social Sciences Communications 7, 1\u20139 (2020).",
-"title": "\u201cBeauty\u201d premium for social scientists but \u201cunattractiveness\u201d premium for natural scientists in the public speaking market",
 "why": "all three checks passed",
 "years": [
 "2020"
@@ -15722,12 +15408,6 @@
 "2006"
 ]
 },
-"622e1c3e0be2a4ea": {
-"doi": null,
-"project": "beauty",
-"text": "Bakkenbull, L.-B. The Impact of Attractiveness on Athletic Performance of Tennis Players. International Journal of Social Science Studies 5, 12\u201320 (2017).",
-"why": "check 1 failed (overlap 1.00, year True, author False)"
-},
 "623769fb17aa14ee": {
 "doi": null,
 "project": "bma",
@@ -15867,18 +15547,6 @@
 "project": "resource_curse",
 "text": "Havranek, T., & Irsova, Z. (in press). Do borders really slash trade? A meta-analysis. IMF Economic Review (in press).",
 "why": "check 1 failed (overlap 1.00, year False, author True)"
-},
-"63863d9c69d859d8": {
-"doi": "10.1111/j.0006-341x.2000.00455.x",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Duval, S. & Tweedie, R. Trim and fill: A simple funnel-plot\u2013based method of testing and adjusting for publication bias in meta-analysis. Biometrics 56, 455\u2013463 (2000).",
-"title": "Trim and Fill: A Simple Funnel\u2010Plot\u2013Based Method of Testing and Adjusting for Publication Bias in Meta\u2010Analysis",
-"why": "all three checks passed",
-"years": [
-"2000",
-"2004"
-]
 },
 "638af0503e6f029c": {
 "doi": "10.1016/j.worlddev.2012.10.007",
@@ -16134,18 +15802,6 @@
 "2002"
 ]
 },
-"653aa2fef3d8a67d": {
-"doi": "10.1093/ej/ueaa115",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Imai, T., Rutter, T. A. & Camerer, C. F. Meta-Analysis of Present-Bias Estimation Using Convex Time Budgets. Economic Journal 131, 1788\u20131814 (2021).",
-"title": "Meta-Analysis of Present-Bias Estimation using Convex Time Budgets",
-"why": "all three checks passed",
-"years": [
-"2020",
-"2021"
-]
-},
 "654cc5f97fb4c33b": {
 "doi": "10.2307/1884513",
 "overlap": 1.0,
@@ -16286,17 +15942,6 @@
 "2006"
 ]
 },
-"65fcead710950ab1": {
-"doi": "10.1214/10-imscoll611",
-"overlap": 1.0,
-"project": "beauty",
-"text": "George, E. I. Dilution priors: Compensating for model space redundancy. In IMS Collections Borrowing Strength: Theory Powering Applications \u2013 A Festschrift for Lawrence D. Brown, vol. 6, 158\u2013165 (Institute of Mathematical Statistics, 2010).",
-"title": "Dilution priors: Compensating for model space redundancy",
-"why": "all three checks passed",
-"years": [
-"2010"
-]
-},
 "65ff8476047ed7b4": {
 "doi": "10.3982/ecta18583",
 "overlap": 0.75,
@@ -16391,17 +16036,6 @@
 "project": "sigma",
 "text": "Eisner, R., 1969. Tax policy and investment behavior: comment. American Economic Review 59 (3), 379\u2013388.",
 "why": "check 1 failed (overlap 0.36, year False, author True)"
-},
-"668bad30c478872b": {
-"doi": "10.1016/j.jeconom.2022.12.009",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Keane, M. & Neal, T. Instrument strength in IV estimation and inference: A guide to theory and practice. Journal of Econometrics 235, 1625\u20131653 (2023).",
-"title": "Instrument strength in IV estimation and inference: A guide to theory and practice",
-"why": "all three checks passed",
-"years": [
-"2023"
-]
 },
 "66908817bd4315ed": {
 "doi": "10.1108/eb013700",
@@ -16605,17 +16239,6 @@
 "project": "substitution",
 "text": "Wang, M., Rieger, M.O., Hens, T., 2011. How time preferences differ: evidence from 45 countries. Discussion Papers 2011/18. Department of Finance and Management Science, Norwegian School of Economics.",
 "why": "check 1 failed (overlap 0.88, year False, author True)"
-},
-"67adf9c3c50f9f64": {
-"doi": "10.1080/13504851.2011.587758",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Pfeifer, C. Physical attractiveness, employment and earnings. Applied Economics Letters 19, 505\u2013510 (2012).",
-"title": "Physical attractiveness, employment and earnings",
-"why": "all three checks passed",
-"years": [
-"2012"
-]
 },
 "67c35b9b220e1dae": {
 "doi": "10.1111/1468-0351.00050",
@@ -17437,17 +17060,6 @@
 "1995"
 ]
 },
-"6ca6cea6c4a218e6": {
-"doi": "10.1080/09603107.2011.627211",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Salter, S. P., Mixon, F. G. & King, E. W. Broker beauty and boon: a study of physical attractiveness and its effect on real estate brokers' income and productivity. Applied Financial Economics 22, 811\u2013825 (2012).",
-"title": "Broker beauty and boon: a study of physical attractiveness and its effect on real estate brokers\u2019 income and productivity",
-"why": "all three checks passed",
-"years": [
-"2012"
-]
-},
 "6cac6c26149504a3": {
 "doi": "10.1080/00220388.2012.685721",
 "overlap": 1.0,
@@ -17497,18 +17109,6 @@
 "why": "all three checks passed",
 "years": [
 "2009"
-]
-},
-"6cdf323cf1903fdc": {
-"doi": "10.1111/1468-0084.0620s1771",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Harper, B. Beauty, Stature and the Labour Market: A British Cohort Study. Oxford Bulletin of Economics and Statistics 62, 771\u2013800 (2000).",
-"title": "Beauty, Stature and the Labour Market: A British Cohort Study",
-"why": "all three checks passed",
-"years": [
-"2000",
-"2008"
 ]
 },
 "6cecb3e60ac0048f": {
@@ -17598,17 +17198,6 @@
 "why": "all three checks passed",
 "years": [
 "2025"
-]
-},
-"6d44f866749df501": {
-"doi": "10.1086/209886",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Biddle, J. E. & Hamermesh, D. S. Beauty, Productivity, and Discrimination: Lawyers' Looks and Lucre. Journal of Labor Economics 16, 172\u2013201 (1998).",
-"title": "Beauty, Productivity, and Discrimination: Lawyers' Looks and Lucre",
-"why": "all three checks passed",
-"years": [
-"1998"
 ]
 },
 "6d46998b8f313230": {
@@ -17733,17 +17322,6 @@
 "2017"
 ]
 },
-"6e03a4a07d0900f0": {
-"doi": "10.1086/691698",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Hernandez-Julian, R. & Peters, C. Student Appearance and Academic Performance. Journal of Human Capital 11, 247\u2013262 (2017).",
-"title": "Student Appearance and Academic Performance",
-"why": "all three checks passed",
-"years": [
-"2017"
-]
-},
 "6e09133f76d65f38": {
 "doi": null,
 "project": "water",
@@ -17832,12 +17410,6 @@
 "years": [
 "1990"
 ]
-},
-"6ee95265b0b1a91e": {
-"doi": null,
-"project": "beauty",
-"text": "Romi, T. Beauty effect on economy: A truth hidden in our subconscious. SSRN Working Paper 5032346 (2024).",
-"why": "check 1 failed (overlap 1.00, year False, author True)"
 },
 "6eea161f26e0ea55": {
 "doi": "10.1016/j.red.2023.10.001",
@@ -17995,17 +17567,6 @@
 "years": [
 "2021",
 "2022"
-]
-},
-"701f7022dea87d8f": {
-"doi": "10.1162/rest.2009.11757",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Mocan, N. & Tekin, E. Ugly Criminals. The Review of Economics and Statistics 92, 15\u201330 (2010).",
-"title": "Ugly Criminals",
-"why": "all three checks passed",
-"years": [
-"2010"
 ]
 },
 "7037407bf2e05da3": {
@@ -18278,6 +17839,17 @@
 "2015"
 ]
 },
+"721599edb98123a9": {
+"doi": "10.1002/jrsm.1703",
+"overlap": 1.0,
+"project": "beauty",
+"text": "Barto\u0161, F. et al. Footprint of publication selection bias on meta-analyses in medicine, environmental sciences, psychology, and economics. Research Synthesis Methods 15, 500\u2013511 (2024).",
+"title": "Footprint of publication selection bias on meta\u2010analyses in medicine, environmental sciences, psychology, and economics",
+"why": "unique existing DOI matched by title, year and first author",
+"years": [
+"2024"
+]
+},
 "7226c594d08b3330": {
 "doi": "10.1016/j.jfineco.2016.11.004",
 "overlap": 1.0,
@@ -18400,12 +17972,6 @@
 "2016"
 ]
 },
-"72e618e04541085d": {
-"doi": null,
-"project": "beauty",
-"text": "Hakim, C. Beauty, intelligence and height: the black holes of sociology. Sociologica 7, 1\u201340 (2013).",
-"why": "check 1 failed (overlap 0.17, year True, author False)"
-},
 "72fb067fa853ac20": {
 "doi": "10.1080/00220388.2014.895815",
 "overlap": 1.0,
@@ -18461,17 +18027,6 @@
 "project": "substitution",
 "text": "Attanasio, O.P., Browning, M., 1995. Consumption over the life cycle and over the business cycle. Am. Econ. Rev. 85 (5), 1118\u20131137.",
 "why": "check 1 failed (overlap 1.00, year False, author True)"
-},
-"7372f7b429a813dc": {
-"doi": "10.1162/rest_a_00792",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Stinebrickner, R., Stinebrickner, T. & Sullivan, P. Beauty, Job Tasks, and Wages: A New Conclusion about Employer Taste-Based Discrimination. The Review of Economics and Statistics 101, 602\u2013615 (2019).",
-"title": "Beauty, Job Tasks, and Wages: A New Conclusion about Employer Taste-Based Discrimination",
-"why": "all three checks passed",
-"years": [
-"2019"
-]
 },
 "737e793977dc75e2": {
 "doi": "10.1016/s0140-9883(03)00002-1",
@@ -18549,17 +18104,6 @@
 "why": "all three checks passed",
 "years": [
 "2015"
-]
-},
-"740ab40e5d3439de": {
-"doi": "10.1016/j.euroecorev.2013.09.005",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Hamermesh, D. & Abrevaya, J. Beauty is the promise of happiness? European Economic Review 64, 351\u2013368 (2013).",
-"title": "Beauty is the promise of happiness?",
-"why": "all three checks passed",
-"years": [
-"2013"
 ]
 },
 "7411c35c91907af8": {
@@ -18788,12 +18332,6 @@
 "2021"
 ]
 },
-"760a884e0694e0e3": {
-"doi": null,
-"project": "beauty",
-"text": "Card, D. & Krueger, A. B. Time-series minimum-wage studies: A meta-analysis. American Economic Review 85, 238\u2013243 (1995).",
-"why": "check 1 failed (overlap 0.44, year False, author False)"
-},
 "760f8a3c9bb2e59c": {
 "doi": "10.1002/jrsm.5",
 "overlap": 1.0,
@@ -18988,17 +18526,6 @@
 "why": "all three checks passed",
 "years": [
 "2023"
-]
-},
-"76cdef6e94c61400": {
-"doi": "10.1111/ecoj.12461",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Ioannidis, J. P., Stanley, T. D. & Doucouliagos, H. The Power of Bias in Economics Research. Economic Journal 127, F236\u2013F265 (2017).",
-"title": "The Power of Bias in Economics Research",
-"why": "all three checks passed",
-"years": [
-"2017"
 ]
 },
 "76d01fe575f2d606": {
@@ -19489,18 +19016,6 @@
 "why": "all three checks passed",
 "years": [
 "1989"
-]
-},
-"79ed2481e334c75c": {
-"doi": "10.1007/s10869-017-9489-6",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Kanazawa, S. & Still, M. Is There Really a Beauty Premium or an Ugliness Penalty on Earnings? Journal of Business and Psychology 33, 249\u2013262 (2018).",
-"title": "Is There Really a Beauty Premium or an Ugliness Penalty on Earnings?",
-"why": "all three checks passed",
-"years": [
-"2017",
-"2018"
 ]
 },
 "7a111cb2440b2d02": {
@@ -20301,12 +19816,6 @@
 "2007"
 ]
 },
-"7f0687f27afdb7d8": {
-"doi": null,
-"project": "beauty",
-"text": "Halford, J. & Hsu, H.-C. CEO attractiveness and firm value. The Financial Review 55, 529\u2013556 (2020).",
-"why": "check 1 failed (overlap 0.62, year True, author True)"
-},
 "7f169d89197d8251": {
 "doi": "10.1093/jeea/jvx055",
 "overlap": 1.0,
@@ -20488,17 +19997,6 @@
 "2005"
 ]
 },
-"80597142c800071e": {
-"doi": "10.2139/ssrn.1413899",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Edlund, L., Engelberg, J. & Parsons, C. The wages of sin. Discussion paper 0809-16, Department of Economics, Columbia University, USA: New York (2009).",
-"title": "The Wages of Sin",
-"why": "all three checks passed",
-"years": [
-"2009"
-]
-},
 "8060632a30e89df4": {
 "doi": null,
 "project": "beauty",
@@ -20669,23 +20167,6 @@
 "2011"
 ]
 },
-"81f5674dd63c960c": {
-"doi": "10.1086/715141",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Monk, E., Esposito, M. & Lee, H. Beholding Inequality: Race, Gender, and Returns to Physical Attractiveness in the United States. American Journal of Sociology 127, 194\u2013241 (2021).",
-"title": "Beholding Inequality: Race, Gender, and Returns to Physical Attractiveness in the United States",
-"why": "all three checks passed",
-"years": [
-"2021"
-]
-},
-"821bc3af5cc6c309": {
-"doi": null,
-"project": "beauty",
-"text": "Havranek, T. et al. Reporting Guidelines for Meta-Analysis in Economics. Journal of Economic Surveys 34, 469\u2013475 (2020).",
-"why": "check 1 failed (overlap 1.00, year True, author False)"
-},
 "827ea3e70e42ad58": {
 "doi": "10.1016/j.jebo.2014.02.017",
 "overlap": 1.0,
@@ -20695,17 +20176,6 @@
 "why": "all three checks passed",
 "years": [
 "2014"
-]
-},
-"82b73905235a3822": {
-"doi": "10.1002/jae.1057",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Ley, E. & Steel, M. F. On the Effect of Prior Assumptions in Bayesian Model Averaging with Applications to Growth Regression. Journal of Applied Econometrics 24, 651\u2013674 (2009).",
-"title": "On the effect of prior assumptions in Bayesian model averaging with applications to growth regression",
-"why": "all three checks passed",
-"years": [
-"2009"
 ]
 },
 "82ba475b5ccede2b": {
@@ -20803,18 +20273,6 @@
 "text": "Maio, P. F. 2018. \"Does Inflation Explain Equity Risk Premia?\" Working Paper. Hanken School of Economics.",
 "why": "check 1 failed (overlap 1.00, year False, author True)"
 },
-"8361a1e84ebf795c": {
-"doi": "10.1016/j.smr.2019.04.004",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Dietl, H., Ozdemir, A. & Rendall, A. The role of facial attractiveness in tennis TV-viewership. Sport Management Review 23, 521\u2013535 (2020).",
-"title": "The role of facial attractiveness in tennis TV-viewership",
-"why": "all three checks passed",
-"years": [
-"2019",
-"2020"
-]
-},
 "83959354590da853": {
 "doi": "10.1002/jae.1147",
 "overlap": 1.0,
@@ -20895,12 +20353,6 @@
 "1999",
 "2002"
 ]
-},
-"842a4134c3272424": {
-"doi": null,
-"project": "beauty",
-"text": "Bartos, F. et al. Footprint of publication selection bias on meta-analyses in medicine, environmental sciences, psychology, and economics. Research Synthesis Methods 15, 500\u2013511 (2024).",
-"why": "check 1 failed (overlap 1.00, year True, author False)"
 },
 "843edefffadaca8a": {
 "doi": "10.1080/00220389908422585",
@@ -21228,18 +20680,6 @@
 "text": "Furukawa, Chishio, \"Publication Bias under Aggregation Frictions: Theory, Evidence, and a New Correction Method,\" MIT working paper (2020).",
 "why": "check 1 failed (overlap 1.00, year False, author True)"
 },
-"863bddf2d167c0e8": {
-"doi": "10.1002/jrsm.1594",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Bartos, F., Maier, M., Wagenmakers, E.-J., Doucouliagos, H. & Stanley, T. D. Robust Bayesian meta-analysis: Model-averaging across complementary publication bias adjustment methods. Research Synthesis Methods 14, 99\u2013116 (2023).",
-"title": "Robust Bayesian meta\u2010analysis: Model\u2010averaging across complementary publication bias adjustment methods",
-"why": "all three checks passed",
-"years": [
-"2022",
-"2023"
-]
-},
 "86409577d79b3dfe": {
 "doi": "10.1257/jep.15.3.131",
 "overlap": 1.0,
@@ -21506,17 +20946,6 @@
 "1996"
 ]
 },
-"878cdb3b5298c10a": {
-"doi": "10.3982/ecta18583",
-"overlap": 0.75,
-"project": "beauty",
-"text": "Elliott, G., Kudrin, N. & Wuthrich, K. Detecting p-hacking. Econometrica 90, 887\u2013906 (2022).",
-"title": "Detecting \n            <i>p</i>\u2010Hacking",
-"why": "all three checks passed",
-"years": [
-"2022"
-]
-},
 "8798d481118bc423": {
 "doi": "10.1111/j.1468-0084.2007.00487.x",
 "overlap": 1.0,
@@ -21602,23 +21031,6 @@
 "project": "frisch",
 "text": "Stefansson, A., 2020. Labor supply response to a tax holiday: the take-home from a large and salient shock. Working paper. Uppsala University.",
 "why": "check 1 failed (overlap 0.44, year False, author False)"
-},
-"885a4e1642afb9b1": {
-"doi": null,
-"project": "beauty",
-"text": "Walcutt, B., Patterson, L. & Seo, S. Beauty Premium and Grade Point Average: A Study of Business Students at a Korean University. Business Studies Journal 3, 51\u201368 (2011).",
-"why": "check 1 failed (overlap 0.11, year False, author True)"
-},
-"886ff2a57e672671": {
-"doi": "10.1016/j.econlet.2022.110782",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Mehic, A. Student beauty and grades under in-person and remote teaching. Economics Letters 219, 110782 (2022).",
-"title": "Student beauty and grades under in-person and remote teaching",
-"why": "all three checks passed",
-"years": [
-"2022"
-]
 },
 "887dadb56ea339f2": {
 "doi": null,
@@ -22015,18 +21427,6 @@
 "2001"
 ]
 },
-"8af6d71d9e65cc3c": {
-"doi": "10.1111/coep.12009",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Ahn, S. C. & Lee, Y. H. Beauty And Productivity: The Case Of The Ladies Professional Golf Association. Contemporary Economic Policy 32, 155\u2013168 (2014).",
-"title": "BEAUTY AND PRODUCTIVITY: THE CASE OF THE LADIES PROFESSIONAL GOLF ASSOCIATION",
-"why": "all three checks passed",
-"years": [
-"2013",
-"2014"
-]
-},
 "8aff714ce030972d": {
 "doi": "10.1002/jrsm.1467",
 "overlap": 1.0,
@@ -22070,6 +21470,18 @@
 "why": "all three checks passed",
 "years": [
 "1992"
+]
+},
+"8b588867fc0ec257": {
+"doi": "10.1111/j.1468-0084.2007.00487.x",
+"overlap": 1.0,
+"project": "beauty",
+"text": "Stanley, T. D. Meta-regression methods for detecting and estimating empirical effects in the presence of publication selection. Oxford Bulletin of Economics and Statistics 70, 103\u2013127 (2008).",
+"title": "Meta\u2010Regression Methods for Detecting and Estimating Empirical Effects in the Presence of Publication Selection*",
+"why": "unique existing DOI matched by title, year and first author",
+"years": [
+"2007",
+"2008"
 ]
 },
 "8b5cc4d200d7f425": {
@@ -22339,6 +21751,18 @@
 "2013"
 ]
 },
+"8d187524064c7526": {
+"doi": "10.1002/jrsm.1594",
+"overlap": 1.0,
+"project": "beauty",
+"text": "Barto\u0161, F., Maier, M., Wagenmakers, E.-J., Doucouliagos, H. & Stanley, T. D. Robust Bayesian meta-analysis: model-averaging across complementary publication bias adjustment methods. Research Synthesis Methods 14, 99\u2013116 (2023).",
+"title": "Robust Bayesian meta\u2010analysis: Model\u2010averaging across complementary publication bias adjustment methods",
+"why": "unique existing DOI matched by title, year and first author",
+"years": [
+"2022",
+"2023"
+]
+},
 "8d38eb6507f23c93": {
 "doi": "10.1016/j.red.2019.05.004",
 "overlap": 1.0,
@@ -22381,17 +21805,6 @@
 "why": "all three checks passed",
 "years": [
 "2016"
-]
-},
-"8d72f38a12c2576b": {
-"doi": "10.1016/j.jeconbus.2022.106095",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Ahmed, S., Ranta, M., Vahamaa, E. & Vahamaa, S. Facial attractiveness and CEO compensation: Evidence from the banking industry. Journal of Economics and Business 123, 106095 (2023).",
-"title": "Facial attractiveness and CEO compensation: Evidence from the banking industry",
-"why": "all three checks passed",
-"years": [
-"2023"
 ]
 },
 "8d7ac95ceeef5ade": {
@@ -22722,18 +22135,6 @@
 "text": "World Bank. (2025b). The Worldwide Governance Indicators: Revised methodology for measuring governance using perception data. World Bank Group. Washington, DC.",
 "why": "check 1 failed (overlap 0.67, year False, author False)"
 },
-"8fb0a22363b57563": {
-"doi": "10.1017/s0022109022000461",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Cook, D. O. & Mobbs, S. CEO Selection and Executive Appearance. Journal of Financial and Quantitative Analysis 58, 1582\u20131611 (2023).",
-"title": "CEO Selection and Executive Appearance",
-"why": "all three checks passed",
-"years": [
-"2022",
-"2023"
-]
-},
 "8fc09d5e1823b715": {
 "doi": "10.2307/3146672",
 "overlap": 0.929,
@@ -22834,12 +22235,6 @@
 "years": [
 "2010"
 ]
-},
-"90af89fecaaf32a1": {
-"doi": null,
-"project": "beauty",
-"text": "Clark, C. & Walker, D. Does adolescent attractiveness matter? Academic performance, college attendance, and criminal & delinquent behavior. Southern Business and Economic Journal 32, 57\u201378 (2009).",
-"why": "check 1 failed (overlap 0.43, year False, author False)"
 },
 "90bc56bfe8d38ca3": {
 "doi": "10.1111/j.1468-0475.2008.00455.x",
@@ -23304,17 +22699,6 @@
 "2013"
 ]
 },
-"935807093866564d": {
-"doi": "10.1146/annurev-economics-080218-025643",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Andrews, I., Stock, J. H. & Sun, L. Weak Instruments in Instrumental Variables Regression: Theory and Practice. Annual Review of Economics 11, 727\u2013753 (2019).",
-"title": "Weak Instruments in Instrumental Variables Regression: Theory and Practice",
-"why": "all three checks passed",
-"years": [
-"2019"
-]
-},
 "93625834924d1cbc": {
 "doi": "10.1016/j.jdeveco.2022.102893",
 "overlap": 1.0,
@@ -23414,17 +22798,6 @@
 "why": "all three checks passed",
 "years": [
 "2013"
-]
-},
-"93f66ed4ba7b59ed": {
-"doi": "10.1016/j.econmod.2019.12.014",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Peng, L., Wang, X. & Ying, S. The heterogeneity of beauty premium in China: Evidence from CFPS. Economic Modelling 90, 386\u2013396 (2020).",
-"title": "The heterogeneity of beauty premium in China: Evidence from CFPS",
-"why": "all three checks passed",
-"years": [
-"2020"
 ]
 },
 "94132dccc34b6bc1": {
@@ -23664,17 +23037,6 @@
 "2010"
 ]
 },
-"956a52069c16cd7a": {
-"doi": "10.1086/667940",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Lee, S. & Ryu, K. Plastic Surgery: Investment in Human Capital or Consumption? Journal of Human Capital 6, 224\u2013250 (2012).",
-"title": "Plastic Surgery: Investment in Human Capital or Consumption?",
-"why": "all three checks passed",
-"years": [
-"2012"
-]
-},
 "9585670220d25ea5": {
 "doi": "10.1016/j.respol.2019.103866",
 "overlap": 0.944,
@@ -23888,6 +23250,17 @@
 "years": [
 "2012",
 "2013"
+]
+},
+"96cd46227a0f2e1f": {
+"doi": "10.1136/bmj.315.7109.629",
+"overlap": 1.0,
+"project": "beauty",
+"text": "Egger, M., Davey Smith, G., Schneider, M. & Minder, C. Bias in meta-analysis detected by a simple, graphical test. BMJ 315, 629\u2013634 (1997).",
+"title": "Bias in meta-analysis detected by a simple, graphical test",
+"why": "unique existing DOI matched by title, year and first author",
+"years": [
+"1997"
 ]
 },
 "96d8acb7eea4ca8c": {
@@ -25403,17 +24776,6 @@
 "2003"
 ]
 },
-"a0879c8630044804": {
-"doi": "10.1136/bmj.315.7109.629",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Egger, M., Smith, G. D., Schneider, M. & Minder, C. Bias in meta-analysis detected by a simple, graphical test. BMJ 315, 629\u2013634 (1997).",
-"title": "Bias in meta-analysis detected by a simple, graphical test",
-"why": "all three checks passed",
-"years": [
-"1997"
-]
-},
 "a090c9bb54708b9c": {
 "doi": "10.1111/j.1467-6419.2011.00706.x",
 "overlap": 1.0,
@@ -25570,18 +24932,6 @@
 "why": "all three checks passed",
 "years": [
 "2013"
-]
-},
-"a174561a8178aa38": {
-"doi": "10.1177/0148558x221115115",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Liu, Y., Lu, H. & Veenstra, K. Beauty and Accounting Academic Career. Journal of Accounting, Auditing & Finance 39, 1121\u20131138 (2024).",
-"title": "Beauty and Accounting Academic Career",
-"why": "all three checks passed",
-"years": [
-"2022",
-"2024"
 ]
 },
 "a17c303e6365ec66": {
@@ -25964,12 +25314,6 @@
 "2019"
 ]
 },
-"a468a083e6acf6ef": {
-"doi": null,
-"project": "beauty",
-"text": "Sen, A., Voia, M. & Woolley, F. Hot or Not: How appearance affects earnings and productivity in academia. Carleton Economic Papers 10-07, Carleton University, Canada: Ottawa (2010).",
-"why": "check 1 failed (overlap 0.12, year False, author False)"
-},
 "a46f8099221bc0cb": {
 "doi": "10.3386/w20063",
 "overlap": 1.0,
@@ -26237,17 +25581,6 @@
 "2014"
 ]
 },
-"a6553821d2090c66": {
-"doi": "10.1257/000282806776157515",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Mobius, M. M. & Rosenblat, T. S. Why Beauty Matters. American Economic Review 96, 222\u2013235 (2006).",
-"title": "Why Beauty Matters",
-"why": "all three checks passed",
-"years": [
-"2006"
-]
-},
 "a660959a048ebfb4": {
 "doi": null,
 "project": "hedge",
@@ -26457,12 +25790,6 @@
 "years": [
 "2022"
 ]
-},
-"a722cc87ba3b2deb": {
-"doi": null,
-"project": "beauty",
-"text": "Fidrmuc, J. & Paphawasit, B. Beautiful minds: Physical attractiveness and research productivity in economics. Conference paper, IZA Institute of Labor Economics, Russia: Moscow (2018).",
-"why": "check 1 failed (overlap 0.30, year False, author False)"
 },
 "a724de4b9938f489": {
 "doi": "10.1186/s12915-017-0357-7",
@@ -26854,17 +26181,6 @@
 "text": "Sims, E. (2013). Growth or the gap? which measure of economic activity should be targeted in interest rate rules? (Working Paper). University of Notre Dame, NBER, and ifo.",
 "why": "check 1 failed (overlap 0.26, year False, author False)"
 },
-"a9aaa12b85217483": {
-"doi": "10.1016/j.econlet.2009.09.006",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Fletcher, J. M. Beauty vs. brains: Early labor market outcomes of high school graduates. Economics Letters 105, 321\u2013325 (2009).",
-"title": "Beauty vs. brains: Early labor market outcomes of high school graduates",
-"why": "all three checks passed",
-"years": [
-"2009"
-]
-},
 "a9e77a477c93f364": {
 "doi": "10.18637/jss.v068.i04",
 "overlap": 0.867,
@@ -27062,18 +26378,6 @@
 "2007"
 ]
 },
-"ab72f5a0fb42b2c1": {
-"doi": "10.1002/hrm.22036",
-"overlap": 0.923,
-"project": "beauty",
-"text": "Li, M., Triana, M., Byun, S. & Chapa, O. Pay for beauty? A contingent perspective of CEO facial attractiveness on CEO compensation. Human Resource Management 60, 843\u2013862 (2021).",
-"title": "Pay for beauty? A contingent perspective of <scp>CEO</scp> facial attractiveness on <scp>CEO</scp> compensation",
-"why": "all three checks passed",
-"years": [
-"2020",
-"2021"
-]
-},
 "ab7ebff6089b4ffd": {
 "doi": "10.2139/ssrn.981688",
 "overlap": 1.0,
@@ -27265,6 +26569,17 @@
 "2024"
 ]
 },
+"ac9b4f31b6bb1ccc": {
+"doi": "10.1053/comp.2001.24575",
+"overlap": 1.0,
+"project": "beauty",
+"text": "Mathews, C. A. & Reus, V. I. Assortative mating in the affective disorders: a systematic review and meta-analysis. Comprehensive Psychiatry 42, 257\u2013262 (2001).",
+"title": "Assortative mating in the affective disorders: A systematic review and meta-analysis",
+"why": "unique existing DOI matched by title, year and first author",
+"years": [
+"2001"
+]
+},
 "aca78308aed414ee": {
 "doi": "10.1111/j.1468-0084.2011.00648.x",
 "overlap": 1.0,
@@ -27336,17 +26651,6 @@
 "why": "all three checks passed",
 "years": [
 "1999"
-]
-},
-"ad362e5ec257d41f": {
-"doi": "10.1007/s11142-020-09542-z",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Li, C., Lin, A.-P., Lu, H. & Veenstra, K. J. Gender and beauty in the financial analyst profession: Evidence from the United States and China. Review of Accounting Studies 25, 1230\u20131262 (2020).",
-"title": "Gender and beauty in the financial analyst profession: evidence from the United States and China",
-"why": "all three checks passed",
-"years": [
-"2020"
 ]
 },
 "ad4bccf4eecb4ea3": {
@@ -27471,6 +26775,17 @@
 "2021"
 ]
 },
+"ae2175d408826637": {
+"doi": "10.1257/jel.20221698",
+"overlap": 1.0,
+"project": "beauty",
+"text": "Brown, A. L., Imai, T., Vieider, F. M. & Camerer, C. F. Meta-analysis of empirical estimates of loss aversion. Journal of Economic Literature 62, 485\u2013516 (2024).",
+"title": "Meta-analysis of Empirical Estimates of Loss Aversion",
+"why": "unique existing DOI matched by title, year and first author",
+"years": [
+"2024"
+]
+},
 "ae37649ed8c296d0": {
 "doi": "10.1371/journal.pmed.0050201",
 "overlap": 1.0,
@@ -27520,12 +26835,6 @@
 "project": "water",
 "text": "Ito, Koichiro. 2013. \u201cHow Do Consumers Respond to Nonlinear Pricing? Evidence from Household Water Demand.\u201d Working paper. Stanford, CA: Stanford University.",
 "why": "check 1 failed (overlap 0.62, year False, author True)"
-},
-"ae931bef542c8245": {
-"doi": null,
-"project": "beauty",
-"text": "Lahdevuori, S. CEO appearance, compensation, and firm performance - Evidence from Sweden. Master thesis, School of Business, Aalto University, Finland: Espoo (2013).",
-"why": "check 1 failed (overlap 0.11, year False, author False)"
 },
 "ae9b2df9859677e5": {
 "doi": "10.1257/aer.99.4.1384",
@@ -27577,6 +26886,17 @@
 "years": [
 "2011",
 "2012"
+]
+},
+"aed09eb7dfa676ce": {
+"doi": "10.1016/j.jebo.2023.05.011",
+"overlap": 1.0,
+"project": "beauty",
+"text": "Hamermesh, D. S., Gordon, R. A. & Crosnoe, R. \u201cO Youth and Beauty:\u201d children\u2019s looks and children\u2019s cognitive development. Journal of Economic Behavior & Organization 212, 275\u2013289 (2023).",
+"title": "\u201cO Youth and Beauty:\u201d Children's looks and children's cognitive development",
+"why": "unique existing DOI matched by title, year and first author",
+"years": [
+"2023"
 ]
 },
 "aedac00258b3182f": {
@@ -27885,17 +27205,6 @@
 "project": "correlations",
 "text": "Hunter JE, Schmidt FL. Methods of Meta-Analysis: Correcting Error and Bias in Research Findings. Sage; 1990.",
 "why": "check 1 failed (overlap 1.00, year False, author True)"
-},
-"b17399c5b56978ba": {
-"doi": "10.1257/jel.20221698",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Brown, A. L., Imai, T., Vieider, F. & Camerer, C. Meta-Analysis of Empirical Estimates of Loss-Aversion. Journal of Economic Literature 62, 485\u2013516 (2024).",
-"title": "Meta-analysis of Empirical Estimates of Loss Aversion",
-"why": "all three checks passed",
-"years": [
-"2024"
-]
 },
 "b1a79921862c6699": {
 "doi": null,
@@ -28550,17 +27859,6 @@
 "2003"
 ]
 },
-"b5e1d1166b5df2f5": {
-"doi": "10.1016/j.jvb.2019.01.007",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Dossinger, K., Wanberg, C., Choi, Y. & Leslie, L. The beauty premium: The role of organizational sponsorship in the relationship between physical attractiveness and early career salaries. Journal of Vocational Behavior 112, 109\u2013121 (2019).",
-"title": "The beauty premium: The role of organizational sponsorship in the relationship between physical attractiveness and early career salaries",
-"why": "all three checks passed",
-"years": [
-"2019"
-]
-},
 "b5e54a4b3080dc3c": {
 "doi": "10.1111/ecoj.12461",
 "overlap": 1.0,
@@ -28774,28 +28072,6 @@
 "project": "inflation",
 "text": "Sidrauski, M. (1967). Rational choice and patterns of growth in a monetary economy. American Economic Review, 57(2), 534\u2013544.",
 "why": "check 1 failed (overlap 1.00, year False, author True)"
-},
-"b7458fce2011745c": {
-"doi": "10.1162/rest_a_01227",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Havranek, T., Irsova, Z., Laslopova, L. & Zeynalova, O. Publication and Attenuation Biases in Measuring Skill Substitution. The Review of Economics and Statistics 106, 1187\u20131200 (2024).",
-"title": "Publication and Attenuation Biases in Measuring Skill Substitution",
-"why": "all three checks passed",
-"years": [
-"2024"
-]
-},
-"b74c6e9c31d14cc8": {
-"doi": "10.1086/429700",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Gertler, P., Shah, M. & Bertozzi, S. M. Risky Business: The Market for Unprotected Commercial Sex. Journal of Political Economy 113, 518\u2013550 (2005).",
-"title": "Risky Business: The Market for Unprotected Commercial Sex",
-"why": "all three checks passed",
-"years": [
-"2005"
-]
 },
 "b754453c8270dcc0": {
 "doi": "10.1016/j.enpol.2010.03.076",
@@ -30232,6 +29508,17 @@
 "2010"
 ]
 },
+"bffdad615672f08c": {
+"doi": "10.5465/annals.2018.0134",
+"overlap": 1.0,
+"project": "beauty",
+"text": "Nault, K. A., Pitesa, M. & Thau, S. The attractiveness advantage at work: a cross-disciplinary integrative review. Academy of Management Annals 14, 1103\u20131139 (2020).",
+"title": "The Attractiveness Advantage At Work: A Cross-Disciplinary Integrative Review",
+"why": "unique existing DOI matched by title, year and first author",
+"years": [
+"2020"
+]
+},
 "c03e769ed344245e": {
 "doi": "10.1080/00220485.2019.1654957",
 "overlap": 1.0,
@@ -30767,12 +30054,6 @@
 "1979"
 ]
 },
-"c3533b2df5d54601": {
-"doi": null,
-"project": "beauty",
-"text": "Kraft, P. The role of beauty in the labor market: Attractive compensation, or compensation for being attractive? Evidence from German CEOs. Dissertation chapter 3, Center for Economic Research and Graduate Education\u2013Economics Institute (CERGE-EI), Prague, Czech Republic (2012b).",
-"why": "check 1 failed (overlap 0.91, year False, author False)"
-},
 "c36a53fb21625916": {
 "doi": "10.1111/j.1467-8683.2010.00797.x",
 "overlap": 1.0,
@@ -30782,17 +30063,6 @@
 "why": "all three checks passed",
 "years": [
 "2010"
-]
-},
-"c36a7b417833bb58": {
-"doi": "10.1016/j.joep.2008.07.008",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Leigh, A. & Susilo, T. Is voting skin-deep? Estimating the effect of candidate ballot photographs on election outcomes. Journal of Economic Psychology 30, 61\u201370 (2009).",
-"title": "Is voting skin-deep? Estimating the effect of candidate ballot photographs on election outcomes",
-"why": "all three checks passed",
-"years": [
-"2009"
 ]
 },
 "c36bccdd651557ae": {
@@ -30954,17 +30224,6 @@
 "why": "all three checks passed",
 "years": [
 "2012"
-]
-},
-"c4ab77d32a03094e": {
-"doi": "10.1257/jel.20191385",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Steel, M. F. J. Model Averaging and its Use in Economics. Journal of Economic Literature 58, 644\u2013719 (2020).",
-"title": "Model Averaging and Its Use in Economics",
-"why": "all three checks passed",
-"years": [
-"2020"
 ]
 },
 "c4bdbb144832d6e0": {
@@ -31240,12 +30499,6 @@
 "project": "house_prices",
 "text": "Furukawa, C. 2021. Publication bias under aggregation frictions: Theory, evidence, and a new correction method. Working paper, MIT.",
 "why": "check 1 failed (overlap 1.00, year False, author True)"
-},
-"c63afab4e4905f8f": {
-"doi": null,
-"project": "beauty",
-"text": "Kraft, P. The role of beauty in the labor market: The signaling effect of beauty. Dissertation chapter 2, Center for Economic Research and Graduate Education\u2013Economics Institute (CERGE-EI), Czech Republic: Prague (2012a).",
-"why": "check 1 failed (overlap 0.91, year False, author False)"
 },
 "c64791fecb0bd742": {
 "doi": "10.1057/s41308-016-0001-5",
@@ -31618,6 +30871,17 @@
 "1997"
 ]
 },
+"c892fe749762265a": {
+"doi": "10.1177/0146167202282009",
+"overlap": 1.0,
+"project": "beauty",
+"text": "Zebrowitz, L. A., Hall, J. A., Murphy, N. A. & Rhodes, G. Looking smart and looking good: facial cues to intelligence and their origins. Personality and Social Psychology Bulletin 28, 238\u2013249 (2002).",
+"title": "Looking Smart and Looking Good: Facial Cues to Intelligence and their Origins",
+"why": "unique existing DOI matched by title, year and first author",
+"years": [
+"2002"
+]
+},
 "c8d439892bc8d083": {
 "doi": "10.1002/jrsm.1512",
 "overlap": 1.0,
@@ -31644,17 +30908,6 @@
 "why": "all three checks passed",
 "years": [
 "2009"
-]
-},
-"c904e3a21077f69d": {
-"doi": "10.1016/s0304-4076(00)00076-2",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Fernandez, C., Ley, E. & Steel, M. F. J. Benchmark priors for Bayesian Model Averaging. Journal of Econometrics 100, 381\u2013427 (2001).",
-"title": "Benchmark priors for Bayesian model averaging",
-"why": "all three checks passed",
-"years": [
-"2001"
 ]
 },
 "c915ea958bcf3dbe": {
@@ -32647,17 +31900,6 @@
 "2019"
 ]
 },
-"d014c6e560b9c263": {
-"doi": "10.1093/ej/ueaa011",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Blanco-Perez, C. & Brodeur, A. Publication Bias and Editorial Statement on Negative Findings. Economic Journal 130, 1226\u20131247 (2020).",
-"title": "Publication Bias and Editorial Statement on Negative Findings",
-"why": "all three checks passed",
-"years": [
-"2020"
-]
-},
 "d0204545305258d6": {
 "doi": "10.1016/j.jbankfin.2011.05.009",
 "overlap": 1.0,
@@ -32954,12 +32196,6 @@
 "2009"
 ]
 },
-"d1d64a84c0c13ded": {
-"doi": null,
-"project": "beauty",
-"text": "Bartos, F., Maier, M., Stanley, T. D. & Wagenmakers, E.-J. Robust Bayesian meta-regression: Model-averaged moderation analysis in the presence of publication bias. Psychological Methods forthcoming (2025).",
-"why": "check 2 failed (the runner-up is equally plausible)"
-},
 "d1d9d8be399c0589": {
 "doi": "10.1136/bmj.315.7109.629",
 "overlap": 1.0,
@@ -33021,17 +32257,6 @@
 "project": "inflation",
 "text": "Fasolo, A. M. (2014). The Ramsey steady state under optimal monetary and fiscal policy for small open economies (Working Paper Series No. 357). Banco Central do Brasil.",
 "why": "check 1 failed (overlap 0.54, year False, author False)"
-},
-"d2391b49cd921a9f": {
-"doi": "10.1177/0146167202282009",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Zebrowitz, L. A., Hall, J. A., Murphy, N. A. & Rhodes, G. Looking smart and looking good: Facial cues to intelligence and their origins. Personality and Social Psychology Bulletin 28, 238\u2013249 (2002).",
-"title": "Looking Smart and Looking Good: Facial Cues to Intelligence and their Origins",
-"why": "all three checks passed",
-"years": [
-"2002"
-]
 },
 "d23d81fe29586aaa": {
 "doi": "10.1111/obes.12240",
@@ -33134,12 +32359,6 @@
 "years": [
 "2007"
 ]
-},
-"d3522085adbe05c3": {
-"doi": null,
-"project": "beauty",
-"text": "Schnusenberg, O. & Froehlich, C. Hot and easy in Florida: The case of economics professors. Research in Higher Education Journal 10, 10628 (2011).",
-"why": "check 1 failed (overlap 1.00, year False, author True)"
 },
 "d37323f33ca94289": {
 "doi": null,
@@ -33446,12 +32665,6 @@
 "years": [
 "2008"
 ]
-},
-"d513d1c12dacc47e": {
-"doi": null,
-"project": "beauty",
-"text": "Hamermesh, D. S. & Biddle, J. E. Beauty and the Labor Market. American Economic Review 84, 1174\u20131194 (1994).",
-"why": "check 1 failed (overlap 1.00, year False, author True)"
 },
 "d553a1f81b0b3042": {
 "doi": "10.1257/aer.99.1.243",
@@ -33841,6 +33054,18 @@
 "2014"
 ]
 },
+"d7ff3fe273c339af": {
+"doi": "10.1017/s0140525x00023992",
+"overlap": 1.0,
+"project": "beauty",
+"text": "Buss, D. M. Sex differences in human mate preferences: evolutionary hypotheses tested in 37 cultures. Behavioral and Brain Sciences 12, 1\u201314 (1989).",
+"title": "Sex differences in human mate preferences: Evolutionary hypotheses tested in 37 cultures",
+"why": "unique existing DOI matched by title, year and first author",
+"years": [
+"1989",
+"2010"
+]
+},
 "d807eb15a87e77c1": {
 "doi": null,
 "project": "substitution",
@@ -34098,17 +33323,6 @@
 "why": "all three checks passed",
 "years": [
 "1992"
-]
-},
-"d91de95091787b82": {
-"doi": "10.1016/j.econedurev.2020.102019",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Jobu Babin, J., Hussey, A., Nikolsko-Rzhevskyy, A. & Taylor, D. A. Beauty Premiums Among Academics. Economics of Education Review 78, 102019 (2020).",
-"title": "Beauty Premiums Among Academics",
-"why": "all three checks passed",
-"years": [
-"2020"
 ]
 },
 "d923dd6fa2b47146": {
@@ -34940,24 +34154,6 @@
 "why": "all three checks passed",
 "years": [
 "2006"
-]
-},
-"ded420957a8a27a3": {
-"doi": null,
-"project": "beauty",
-"text": "Liu, X. Three Essays on Labor Economics. Physical Attractiveness and Earnings: Evidence from a Longitudinal Survey. Dissertation chapter 1, Department of Economics, The University of Arizona, pp. 16\u201351, Arizona: Tucson (2015).",
-"why": "check 1 failed (overlap 0.12, year False, author False)"
-},
-"ded4d30e2b0ee0ff": {
-"doi": "10.1017/s0140525x00023992",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Buss, D. M. Sex differences in human mate preferences: Evolutionary hypotheses tested in 37 cultures. Behavioral and Brain Sciences 12, 1\u201314 (1989).",
-"title": "Sex differences in human mate preferences: Evolutionary hypotheses tested in 37 cultures",
-"why": "all three checks passed",
-"years": [
-"1989",
-"2010"
 ]
 },
 "def07474ec526789": {
@@ -35896,6 +35092,17 @@
 "2005"
 ]
 },
+"e4d96c82c44fbb15": {
+"doi": "10.1214/10-imscoll611",
+"overlap": 1.0,
+"project": "beauty",
+"text": "George, E. I. Dilution priors: compensating for model space redundancy. In IMS Collections Borrowing Strength: Theory Powering Applications \u2013 A Festschrift for Lawrence D. Brown, vol. 6, 158\u2013165 (Institute of Mathematical Statistics, 2010).",
+"title": "Dilution priors: Compensating for model space redundancy",
+"why": "unique existing DOI matched by title, year and first author",
+"years": [
+"2010"
+]
+},
 "e4df7cc1ba7f78f3": {
 "doi": "10.2307/2234070",
 "overlap": 1.0,
@@ -35963,17 +35170,6 @@
 "2011"
 ]
 },
-"e5507b030acfad58": {
-"doi": "10.1037/met0000405",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Maier, M., Bartos, F. & Wagenmakers, E.-J. Robust Bayesian meta-analysis: Addressing publication bias with model-averaging. Psychological Methods 28, 107\u2013122 (2023).",
-"title": "Robust Bayesian meta-analysis: Addressing publication bias with model-averaging.",
-"why": "all three checks passed",
-"years": [
-"2023"
-]
-},
 "e578a9606660c883": {
 "doi": "10.1162/003355397555253",
 "overlap": 1.0,
@@ -36005,6 +35201,17 @@
 "why": "all three checks passed",
 "years": [
 "2009"
+]
+},
+"e5a4ea86e0294f3f": {
+"doi": "10.1037/0033-2909.110.1.109",
+"overlap": 1.0,
+"project": "beauty",
+"text": "Eagly, A. H., Ashmore, R. D., Makhijani, M. G. & Longo, L. C. What is beautiful is good, but...: a meta-analytic review of research on the physical attractiveness stereotype. Psychological Bulletin 110, 109\u2013128 (1991).",
+"title": "What is beautiful is good, but\u2026: A meta-analytic review of research on the physical attractiveness stereotype.",
+"why": "unique existing DOI matched by title, year and first author",
+"years": [
+"1991"
 ]
 },
 "e5bfc793b9adbc74": {
@@ -36284,17 +35491,6 @@
 "2013"
 ]
 },
-"e7259d37e109b716": {
-"doi": "10.1515/1935-1682.3203",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Arunachalam, R. & Shah, M. The Prostitute's Allure: The Return to Beauty in Commercial Sex Work. The B.E. Journal of Economic Analysis & Policy 12, 1\u201327 (2012).",
-"title": "The Prostitute's Allure: The Return to Beauty in Commercial Sex Work",
-"why": "all three checks passed",
-"years": [
-"2012"
-]
-},
 "e727717ce2aa944c": {
 "doi": "10.1002/jrsm.1211",
 "overlap": 1.0,
@@ -36333,17 +35529,6 @@
 "why": "all three checks passed",
 "years": [
 "2004"
-]
-},
-"e733a76cf2797ceb": {
-"doi": "10.1111/obes.12289",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Vivalt, E. Specification Searching and Significance Inflation Across Time, Methods and Disciplines. Oxford Bulletin of Economics and Statistics 81, 797\u2013816 (2019).",
-"title": "Specification Searching and Significance Inflation Across Time, Methods and Disciplines",
-"why": "all three checks passed",
-"years": [
-"2019"
 ]
 },
 "e752a0729ed91189": {
@@ -36389,17 +35574,6 @@
 "why": "all three checks passed",
 "years": [
 "1980"
-]
-},
-"e78c1b788a637fab": {
-"doi": "10.1016/j.ehb.2020.100889",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Dilmaghani, M. Beauty perks: Physical appearance, earnings, and fringe benefits. Economics and Human Biology 38, 100889 (2020).",
-"title": "Beauty perks: Physical appearance, earnings, and fringe benefits",
-"why": "all three checks passed",
-"years": [
-"2020"
 ]
 },
 "e792fe073d1ac105": {
@@ -36474,17 +35648,6 @@
 "years": [
 "2020",
 "2021"
-]
-},
-"e816eb04f542bcba": {
-"doi": "10.2307/2392343",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Ross, J. & Ferris, K. R. Interpersonal Attraction and Organizational Outcomes: A Field Examination. Administrative Science Quarterly 26, 617\u2013632 (1981).",
-"title": "Interpersonal Attraction and Organizational Outcomes: A Field Examination",
-"why": "all three checks passed",
-"years": [
-"1981"
 ]
 },
 "e83eb914c04f2b83": {
@@ -36581,6 +35744,17 @@
 "why": "all three checks passed",
 "years": [
 "2010"
+]
+},
+"e8c785a1a0982320": {
+"doi": "10.1257/000282806776157515",
+"overlap": 1.0,
+"project": "beauty",
+"text": "Mobius, M. M. & Rosenblat, T. S. Why beauty matters. American Economic Review 96, 222\u2013235 (2006).",
+"title": "Why Beauty Matters",
+"why": "unique existing DOI matched by title, year and first author",
+"years": [
+"2006"
 ]
 },
 "e8c87e53af51c488": {
@@ -37049,6 +36223,17 @@
 "2016"
 ]
 },
+"ec1145312c3c3341": {
+"doi": "10.1111/obes.12289",
+"overlap": 1.0,
+"project": "beauty",
+"text": "Vivalt, E. Specification searching and significance inflation across time, methods and disciplines. Oxford Bulletin of Economics and Statistics 81, 797\u2013816 (2019).",
+"title": "Specification Searching and Significance Inflation Across Time, Methods and Disciplines",
+"why": "unique existing DOI matched by title, year and first author",
+"years": [
+"2019"
+]
+},
 "ec2b1a0dbcc70139": {
 "doi": "10.1016/j.euroecorev.2017.03.009",
 "overlap": 1.0,
@@ -37093,17 +36278,6 @@
 "project": "sigma",
 "text": "de La Grandville, O., 1989. In quest of the Slutsky diamond. American Economic Review 79 (3), 468\u2013481.",
 "why": "check 1 failed (overlap 0.27, year False, author True)"
-},
-"ec7585465242557a": {
-"doi": "10.1515/bejeap-2012-0041",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Ponzo, M. & Scoppa, V. Professors' Beauty, Ability, and Teaching Evaluations in Italy. The B.E. Journal of Economic Analysis & Policy 13, 811\u2013835 (2013).",
-"title": "Professors\u2019 Beauty, Ability, and Teaching Evaluations in Italy",
-"why": "all three checks passed",
-"years": [
-"2013"
-]
 },
 "ec81cb5fefb4b6ce": {
 "doi": "10.1080/00220485.2019.1654957",
@@ -37225,6 +36399,18 @@
 "years": [
 "1999",
 "2002"
+]
+},
+"ed1acba074380c32": {
+"doi": "10.1111/1468-0084.0620s1771",
+"overlap": 1.0,
+"project": "beauty",
+"text": "Harper, B. Beauty, stature and the labour market: a British cohort study. Oxford Bulletin of Economics and Statistics 62, 771\u2013800 (2000).",
+"title": "Beauty, Stature and the Labour Market: A British Cohort Study",
+"why": "unique existing DOI matched by title, year and first author",
+"years": [
+"2000",
+"2008"
 ]
 },
 "ed204d71d7de13b4": {
@@ -37711,6 +36897,18 @@
 "why": "all three checks passed",
 "years": [
 "2009"
+]
+},
+"ef8b88794cef225c": {
+"doi": "10.1111/ecin.12152",
+"overlap": 1.0,
+"project": "beauty",
+"text": "Deryugina, T. & Shurchkov, O. Does beauty matter in undergraduate education? Economic Inquiry 53, 940\u2013961 (2015).",
+"title": "DOES BEAUTY MATTER IN UNDERGRADUATE EDUCATION?",
+"why": "unique existing DOI matched by title, year and first author",
+"years": [
+"2014",
+"2015"
 ]
 },
 "efa98731d2c7641c": {
@@ -38394,6 +37592,17 @@
 "2007"
 ]
 },
+"f401f6c910462047": {
+"doi": "10.1016/s0304-4076(00)00076-2",
+"overlap": 1.0,
+"project": "beauty",
+"text": "Fernandez, C., Ley, E. & Steel, M. F. J. Benchmark priors for Bayesian model averaging. Journal of Econometrics 100, 381\u2013427 (2001).",
+"title": "Benchmark priors for Bayesian model averaging",
+"why": "unique existing DOI matched by title, year and first author",
+"years": [
+"2001"
+]
+},
 "f403647dfd3e84f4": {
 "doi": "10.1068/a39206",
 "overlap": 1.0,
@@ -38567,17 +37776,6 @@
 "2014"
 ]
 },
-"f51f384cb1f86846": {
-"doi": "10.1111/j.1467-6435.2009.00452.x",
-"overlap": 1.0,
-"project": "beauty",
-"text": "King, A. & Leigh, A. Beautiful Politicians. Kyklos 62, 579\u2013593 (2009).",
-"title": "Beautiful Politicians",
-"why": "all three checks passed",
-"years": [
-"2009"
-]
-},
 "f5283827b0dccc6e": {
 "doi": "10.2307/2297877",
 "overlap": 1.0,
@@ -38631,17 +37829,6 @@
 "why": "all three checks passed",
 "years": [
 "2013"
-]
-},
-"f582b5a0a530048d": {
-"doi": "10.1002/jrsm.1701",
-"overlap": 0.917,
-"project": "beauty",
-"text": "Mathur, M. B. P-hacking in meta-analyses: A formalization and new meta-analytic methods. Research Synthesis Methods 15, 483\u2013499 (2024).",
-"title": "<i>P</i>\n                    \u2010hacking in meta\u2010analyses: A formalization and new meta\u2010analytic methods",
-"why": "all three checks passed",
-"years": [
-"2024"
 ]
 },
 "f5cc8c07174fffba": {
@@ -38733,6 +37920,17 @@
 "2008"
 ]
 },
+"f658fff8f810aadd": {
+"doi": "10.1111/j.1467-6419.2009.00593.x",
+"overlap": 1.0,
+"project": "beauty",
+"text": "Stanley, T. D. & Doucouliagos, H. Picture this: a simple graph that reveals much ado about research. Journal of Economic Surveys 24, 170\u2013191 (2010).",
+"title": "PICTURE THIS: A SIMPLE GRAPH THAT REVEALS MUCH ADO ABOUT RESEARCH",
+"why": "unique existing DOI matched by title, year and first author",
+"years": [
+"2010"
+]
+},
 "f65f8168279ac2c0": {
 "doi": null,
 "project": "sigma",
@@ -38776,6 +37974,17 @@
 "why": "all three checks passed",
 "years": [
 "1987"
+]
+},
+"f67ef1a4df92d9e4": {
+"doi": "10.1111/ecoj.12461",
+"overlap": 1.0,
+"project": "beauty",
+"text": "Ioannidis, J. P. A., Stanley, T. D. & Doucouliagos, H. The power of bias in economics research. Economic Journal 127, F236\u2013F265 (2017).",
+"title": "The Power of Bias in Economics Research",
+"why": "unique existing DOI matched by title, year and first author",
+"years": [
+"2017"
 ]
 },
 "f681baa33cde7ac0": {
@@ -39253,6 +38462,17 @@
 "why": "all three checks passed",
 "years": [
 "2023"
+]
+},
+"f974aeb1954e2804": {
+"doi": "10.1162/rest_a_00792",
+"overlap": 1.0,
+"project": "beauty",
+"text": "Stinebrickner, R., Stinebrickner, T. & Sullivan, P. Beauty, job tasks, and wages: a new conclusion about employer taste-based discrimination. Review of Economics and Statistics 101, 602\u2013615 (2019).",
+"title": "Beauty, Job Tasks, and Wages: A New Conclusion about Employer Taste-Based Discrimination",
+"why": "unique existing DOI matched by title, year and first author",
+"years": [
+"2019"
 ]
 },
 "f97ec053f54396db": {
@@ -39811,6 +39031,17 @@
 "text": "Havr\u00e1nek, T., Irsova, Z., Laslopova, L., & Zeynalova, O. (2022). Publication and attenuation biases in measuring skill substitution. Review of Economics and Statistics, 1\u201337.",
 "why": "check 1 failed (overlap 1.00, year False, author True)"
 },
+"fccdc0348d9b26ce": {
+"doi": "10.1093/ej/ueab038",
+"overlap": 1.0,
+"project": "beauty",
+"text": "Neisser, C. The elasticity of taxable income: a meta-regression analysis. Economic Journal 131, 3365\u20133391 (2021).",
+"title": "The Elasticity of Taxable Income: A Meta-Regression Analysis",
+"why": "unique existing DOI matched by title, year and first author",
+"years": [
+"2021"
+]
+},
 "fcda35c27b93d4b9": {
 "doi": "10.1016/j.euroecorev.2021.103714",
 "overlap": 1.0,
@@ -39831,17 +39062,6 @@
 "why": "all three checks passed",
 "years": [
 "1996"
-]
-},
-"fcf5c1116105b4ca": {
-"doi": "10.1016/j.jpubeco.2009.11.002",
-"overlap": 1.0,
-"project": "beauty",
-"text": "Berggren, N., Jordahl, H. & Poutvaara, P. The looks of a winner: Beauty and electoral success. Journal of Public Economics 94, 8\u201315 (2010).",
-"title": "The looks of a winner: Beauty and electoral success",
-"why": "all three checks passed",
-"years": [
-"2010"
 ]
 },
 "fd101b4b656bf788": {
@@ -39881,6 +39101,17 @@
 "why": "all three checks passed",
 "years": [
 "2007"
+]
+},
+"fd4530787fe91ac7": {
+"doi": "10.1037/met0000405",
+"overlap": 1.0,
+"project": "beauty",
+"text": "Maier, M., Barto\u0161, F. & Wagenmakers, E.-J. Robust Bayesian meta-analysis: addressing publication bias with model-averaging. Psychological Methods 28, 107\u2013122 (2023).",
+"title": "Robust Bayesian meta-analysis: Addressing publication bias with model-averaging.",
+"why": "unique existing DOI matched by title, year and first author",
+"years": [
+"2023"
 ]
 },
 "fd48cb7d682c7e5a": {

@@ -1,5 +1,5 @@
 {
- "n_rows": 52879,
+ "n_rows": 54678,
  "n_datasets": 43,
  "columns": [
   "dataset",
@@ -92,7 +92,7 @@
   },
   "beauty": {
    "included": true,
-   "n": 1159,
+   "n": 2958,
    "effect": "premium",
    "se": "se_premium",
    "se_is_derived": false,
@@ -100,7 +100,7 @@
    "n_obs_from_log": false,
    "units": "percent",
    "direction_note": null,
-   "n_studies": 67,
+   "n_studies": 192,
    "moderators": 13
   },
   "bma": {

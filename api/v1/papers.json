@@ -766,7 +766,7 @@
   {
    "project": "beauty",
    "document_type": "paper",
-   "version": "record",
+   "version": "working_paper",
    "version_note": null,
    "published_as": null,
    "title": "Meta-Analysis of Field Studies on Beauty and Professional Success",
@@ -774,16 +774,17 @@
     "Zuzana Irsova",
     "Tomas Havranek",
     "Kseniya Bortnikova",
+    "Martina Luskova",
     "Frantisek Bartos"
    ],
-   "year": 2025,
+   "year": 2026,
    "journal": null,
    "doi": null,
    "publisher_url": null,
    "full_text_url": "https://meta-analysis.cz/beauty/paper/",
    "project_url": "https://meta-analysis.cz/beauty/",
-   "pdf_url": "https://meta-analysis.cz/beauty/beauty.pdf",
-   "abstract": "Common wisdom suggests that beauty helps in the labor market. We show that two factors combine to explain away most of the mean beauty premium reported in the literature. First, correcting for publication bias reduces the premium by at least a third. Second, controlling for cognitive ability renders the premium small (mean = 1.1%; 95% CrI = -0.8%, 3.0%) for all occupations except sex workers, where appearance is a direct input. The beauty premium is similar for earnings and productivity, a fact inconsistent with discrimination based on employer tastes for beauty. We find little evidence of attenuation bias that could offset publication and omitted-variable biases. To obtain these results we collect 1,159 estimates of the beauty premium in 67 studies and codify 35 aspects that reflect estimation context. We employ recently developed techniques to account for publication bias and model uncertainty.",
+   "pdf_url": "https://meta-analysis.cz/beauty/beauty_2026.pdf",
+   "abstract": "Common wisdom suggests that beauty helps in the labor market. Following a registered protocol, we collect 2,958 estimates from 192 field studies. The reported beauty premium of about 5% per standard deviation of beauty falls to about 4% after correction for publication bias and other small-study effects. The corrected mean correlation is 0.08 (95% credible interval 0.06 to 0.10). The beauty premium is similar for earnings and productivity, which weighs against discrimination based on employer tastes for beauty. With a control for measured cognitive ability, the occupation-weighted premium is 1.7% (95% confidence interval −1.0 to 4.4). A Bayesian model with the same control gives no clear evidence for or against a remaining premium. For sex workers, whose appearance is a direct input, the premium remains large. Elsewhere, the beauty premium is much smaller than the literature suggests once publication bias and measured ability are accounted for.",
    "sections": [
     {
      "level": 2,
@@ -817,31 +818,6 @@
     },
     {
      "level": 2,
-     "title": "Data Availability",
-     "anchor": "sec-data-availability"
-    },
-    {
-     "level": 2,
-     "title": "Code Availability",
-     "anchor": "sec-code-availability"
-    },
-    {
-     "level": 2,
-     "title": "Acknowledgments",
-     "anchor": "sec-acknowledgments"
-    },
-    {
-     "level": 2,
-     "title": "Author Contributions Statement",
-     "anchor": "sec-author-contributions-statement"
-    },
-    {
-     "level": 2,
-     "title": "Competing Interests Statement",
-     "anchor": "sec-competing-interests-statement"
-    },
-    {
-     "level": 2,
      "title": "4. Methods",
      "anchor": "sec-4"
     },
@@ -861,23 +837,53 @@
      "anchor": "sec-4-3"
     },
     {
+     "level": 3,
+     "title": "4.4. Use of AI Tools",
+     "anchor": "sec-4-4"
+    },
+    {
+     "level": 2,
+     "title": "Data Availability",
+     "anchor": "sec-data-availability"
+    },
+    {
+     "level": 2,
+     "title": "Code Availability",
+     "anchor": "sec-code-availability"
+    },
+    {
+     "level": 2,
+     "title": "Acknowledgments",
+     "anchor": "sec-acknowledgments"
+    },
+    {
+     "level": 2,
+     "title": "Funding Statement",
+     "anchor": "sec-funding-statement"
+    },
+    {
+     "level": 2,
+     "title": "Author Contributions Statement",
+     "anchor": "sec-author-contributions-statement"
+    },
+    {
+     "level": 2,
+     "title": "Competing Interests Statement",
+     "anchor": "sec-competing-interests-statement"
+    },
+    {
      "level": 2,
      "title": "5. Tables and Figures",
      "anchor": "sec-5"
     },
     {
      "level": 2,
-     "title": "REFERENCES",
+     "title": "References",
      "anchor": "sec-references"
-    },
-    {
-     "level": 2,
-     "title": "Supplementary Information (for Online Publication)",
-     "anchor": "sec-supplementary-information-for-online-publication"
     }
    ],
-   "headline_question": "How large is the beauty premium in earnings?",
-   "headline": "1.1% (95% CrI -0.8% to 3.0%)",
+   "headline_question": "How large is the beauty premium in earnings and productivity?",
+   "headline": "1.7% (95% CI −1.0% to 4.4%)",
    "headline_url": "https://meta-analysis.cz/results/#beauty",
    "data": {
     "parquet": "https://meta-analysis.cz/data/v1/beauty/beauty.parquet",

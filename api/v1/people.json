@@ -13,7 +13,7 @@
  "counts": {
   "papers": 75,
   "datasets": 47,
-  "estimates": 58484
+  "estimates": 60283
  },
  "counts_definitions": {
   "papers": "papers in full on meta-analysis.cz (api/v1/papers.json paper_count)",
@@ -462,6 +462,26 @@
      "status": "published",
      "status_venue": null,
      "url": "https://meta-analysis.cz/guai/"
+    },
+    {
+     "id": "beauty",
+     "authors": [
+      "Zuzana Irsova",
+      "Tomas Havranek",
+      "Kseniya Bortnikova",
+      "Martina Luskova",
+      "Frantisek Bartos"
+     ],
+     "title": "Meta-Analysis of Field Studies on Beauty and Professional Success",
+     "year": 2026,
+     "journal": null,
+     "volume": null,
+     "issue": null,
+     "pages": null,
+     "doi": null,
+     "status": "working_paper",
+     "status_venue": null,
+     "url": "https://meta-analysis.cz/beauty/"
     },
     {
      "id": "inflation",
@@ -1097,25 +1117,6 @@
      "status": "rr",
      "status_venue": "Sports Medicine",
      "url": "https://meta-analysis.cz/exercise/"
-    },
-    {
-     "id": "beauty",
-     "authors": [
-      "Zuzana Irsova",
-      "Tomas Havranek",
-      "Kseniya Bortnikova",
-      "Frantisek Bartos"
-     ],
-     "title": "Meta-Analysis of Field Studies on Beauty and Professional Success",
-     "year": 2025,
-     "journal": null,
-     "volume": null,
-     "issue": null,
-     "pages": null,
-     "doi": null,
-     "status": "rr",
-     "status_venue": "Nature Human Behaviour",
-     "url": "https://meta-analysis.cz/beauty/"
     },
     {
      "id": "correlations",
@@ -2577,6 +2578,26 @@
      "url": "https://meta-analysis.cz/guai/"
     },
     {
+     "id": "beauty",
+     "authors": [
+      "Zuzana Irsova",
+      "Tomas Havranek",
+      "Kseniya Bortnikova",
+      "Martina Luskova",
+      "Frantisek Bartos"
+     ],
+     "title": "Meta-Analysis of Field Studies on Beauty and Professional Success",
+     "year": 2026,
+     "journal": null,
+     "volume": null,
+     "issue": null,
+     "pages": null,
+     "doi": null,
+     "status": "working_paper",
+     "status_venue": null,
+     "url": "https://meta-analysis.cz/beauty/"
+    },
+    {
      "id": "inflation",
      "authors": [
       "Matej Opatrny",
@@ -3210,25 +3231,6 @@
      "status": "rr",
      "status_venue": "Sports Medicine",
      "url": "https://meta-analysis.cz/exercise/"
-    },
-    {
-     "id": "beauty",
-     "authors": [
-      "Zuzana Irsova",
-      "Tomas Havranek",
-      "Kseniya Bortnikova",
-      "Frantisek Bartos"
-     ],
-     "title": "Meta-Analysis of Field Studies on Beauty and Professional Success",
-     "year": 2025,
-     "journal": null,
-     "volume": null,
-     "issue": null,
-     "pages": null,
-     "doi": null,
-     "status": "rr",
-     "status_venue": "Nature Human Behaviour",
-     "url": "https://meta-analysis.cz/beauty/"
     },
     {
      "id": "risk",

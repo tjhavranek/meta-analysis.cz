@@ -48,13 +48,13 @@
  "@type": "sc:Dataset",
  "conformsTo": "http://mlcommons.org/croissant/1.0",
  "name": "meta-analysis-cz",
- "version": "2.1.0",
- "description": "Estimate-level data from meta-analyses in economics and the social sciences. 47 datasets containing 67,685 converted source rows and 58,484 harmonisable estimates after each paper's reproducible filters, each with the hand-coded study and design characteristics collected for the original paper. LICENCE: everything here is CC BY 4.0, including the underlying research data. Free to use, adapt, and redistribute, including commercially and as training data for machine-learning models. Credit is the only condition: cite the collection and the paper whose dataset you used.",
+ "version": "2.2.0",
+ "description": "Estimate-level data from meta-analyses in economics and the social sciences. 47 datasets containing 69,484 converted source rows and 60,283 harmonisable estimates after each paper's reproducible filters, each with the hand-coded study and design characteristics collected for the original paper. LICENCE: everything here is CC BY 4.0, including the underlying research data. Free to use, adapt, and redistribute, including commercially and as training data for machine-learning models. Credit is the only condition: cite the collection and the paper whose dataset you used.",
  "url": "https://meta-analysis.cz",
  "license": "https://creativecommons.org/licenses/by/4.0/",
  "citeAs": "Havranek, T. and Z. Irsova (2026). meta-analysis.cz: harmonised estimate-level data from meta-analyses in economics. Zenodo. https://doi.org/10.5281/zenodo.21773678",
  "datePublished": "2026-08-04",
- "dateModified": "2026-09-25",
+ "dateModified": "2026-12-04",
  "keywords": [
   "meta-analysis",
   "publication bias",
@@ -106,8 +106,8 @@
    "name": "beauty.parquet",
    "contentUrl": "https://meta-analysis.cz/data/v1/beauty/beauty.parquet",
    "encodingFormat": "application/vnd.apache.parquet",
-   "sha256": "7a3182ff79f0a836bd30a7b4f70c50e05353934cccf67a6c1285e58472c3ee5f",
-   "contentSize": "99976"
+   "sha256": "fdf8aea4cbae7d8451f381ca409a0d7b08b758d0db5e8c527e5adc3251a5ef13",
+   "contentSize": "779553"
   },
   {
    "@type": "cr:FileObject",
@@ -503,8 +503,8 @@
    "description": "DERIVED AGGREGATE VIEW of the per-dataset files above, reshaped to a common schema. Rows are not additional to them.",
    "contentUrl": "https://meta-analysis.cz/data/v1/estimates_harmonised.csv",
    "encodingFormat": "text/csv",
-   "sha256": "0fa6caa6c28b9276f9f6dce722ca652e11263ee5cda813c0272e7d13b4aa4fa3",
-   "contentSize": "13146390"
+   "sha256": "861322770c5fab4399d16a578ac47316620996a3ab3cd84035f37b652e5a4fb1",
+   "contentSize": "13910056"
   },
   {
    "@type": "cr:FileObject",
@@ -513,8 +513,8 @@
    "description": "The same derived aggregate view, as Parquet.",
    "contentUrl": "https://meta-analysis.cz/data/v1/estimates_harmonised.parquet",
    "encodingFormat": "application/vnd.apache.parquet",
-   "sha256": "caec2e7fbaef41cf882b4773166e9a73ea411141cdb2094fa1eeadb82840f63b",
-   "contentSize": "1787797"
+   "sha256": "05e656e521de6fe3b562c2bd4a592f8a0f0482731a8c8c9070f355b4b739462f",
+   "contentSize": "1906575"
   }
  ],
  "recordSet": [
@@ -5026,6 +5026,34 @@
     },
     {
      "@type": "cr:Field",
+     "@id": "beauty/database_id",
+     "name": "database_id",
+     "dataType": "sc:Integer",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "database_id"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "beauty/note_database_id",
+     "name": "note_database_id",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "note_database_id"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
      "@id": "beauty/country",
      "name": "country",
      "dataType": "sc:Text",
@@ -5035,6 +5063,230 @@
       },
       "extract": {
        "column": "country"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "beauty/reference",
+     "name": "reference",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "reference"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "beauty/datyear",
+     "name": "datyear",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "datyear"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "beauty/pubyear",
+     "name": "pubyear",
+     "dataType": "sc:Integer",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "pubyear"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "beauty/coder_a",
+     "name": "coder_a",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "coder_a"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "beauty/coder_b",
+     "name": "coder_b",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "coder_b"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "beauty/source",
+     "name": "source",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "source"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "beauty/notes",
+     "name": "notes",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "notes"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "beauty/change_log",
+     "name": "change_log",
+     "dataType": "sc:Integer",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "change_log"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "beauty/preferred_estimate",
+     "name": "preferred_estimate",
+     "dataType": "sc:Integer",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "preferred_estimate"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "beauty/preferred_reasoning",
+     "name": "preferred_reasoning",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "preferred_reasoning"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "beauty/robustness_check",
+     "name": "robustness_check",
+     "dataType": "sc:Integer",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "robustness_check"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "beauty/effect",
+     "name": "effect",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "effect"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "beauty/se_effect",
+     "name": "se_effect",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "se_effect"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "beauty/tstat_effect",
+     "name": "tstat_effect",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "tstat_effect"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "beauty/pvalue",
+     "name": "pvalue",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "pvalue"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "beauty/effect_format",
+     "name": "effect_format",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "effect_format"
       }
      }
     },
@@ -5070,20 +5322,6 @@
     },
     {
      "@type": "cr:Field",
-     "@id": "beauty/precision_premium",
-     "name": "precision_premium",
-     "dataType": "sc:Float",
-     "source": {
-      "fileObject": {
-       "@id": "beauty.parquet"
-      },
-      "extract": {
-       "column": "precision_premium"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
      "@id": "beauty/tstat_premium",
      "name": "tstat_premium",
      "dataType": "sc:Float",
@@ -5093,6 +5331,104 @@
       },
       "extract": {
        "column": "tstat_premium"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "beauty/premium_std",
+     "name": "premium_std",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "premium_std"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "beauty/se_premium_std",
+     "name": "se_premium_std",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "se_premium_std"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "beauty/tstat_premium_std",
+     "name": "tstat_premium_std",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "tstat_premium_std"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "beauty/correlation",
+     "name": "correlation",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "correlation"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "beauty/se_correlation",
+     "name": "se_correlation",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "se_correlation"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "beauty/tstat_correlation",
+     "name": "tstat_correlation",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "tstat_correlation"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "beauty/correlation_format",
+     "name": "correlation_format",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "correlation_format"
       }
      }
     },
@@ -5108,33 +5444,104 @@
       "extract": {
        "column": "nobs"
       }
-     }
+     },
+     "description": "verified role: n_obs"
     },
     {
      "@type": "cr:Field",
-     "@id": "beauty/instrument",
-     "name": "instrument",
+     "@id": "beauty/k_regressors",
+     "name": "k_regressors",
      "dataType": "sc:Float",
      "source": {
       "fileObject": {
        "@id": "beauty.parquet"
       },
       "extract": {
-       "column": "instrument"
+       "column": "k_regressors"
       }
      }
     },
     {
      "@type": "cr:Field",
-     "@id": "beauty/weight",
-     "name": "weight",
+     "@id": "beauty/sd_beauty",
+     "name": "sd_beauty",
      "dataType": "sc:Float",
      "source": {
       "fileObject": {
        "@id": "beauty.parquet"
       },
       "extract": {
-       "column": "weight"
+       "column": "sd_beauty"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "beauty/sd_beauty_source",
+     "name": "sd_beauty_source",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "sd_beauty_source"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "beauty/delta_beauty",
+     "name": "delta_beauty",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "delta_beauty"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "beauty/mean_outcome",
+     "name": "mean_outcome",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "mean_outcome"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "beauty/sd_outcome",
+     "name": "sd_outcome",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "sd_outcome"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "beauty/direction_multiplier",
+     "name": "direction_multiplier",
+     "dataType": "sc:Integer",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "direction_multiplier"
       }
      }
     },
@@ -5238,6 +5645,20 @@
     },
     {
      "@type": "cr:Field",
+     "@id": "beauty/no_of_raters",
+     "name": "no_of_raters",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "no_of_raters"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
      "@id": "beauty/number_of_raters",
      "name": "number_of_raters",
      "dataType": "sc:Float",
@@ -5336,9 +5757,23 @@
     },
     {
      "@type": "cr:Field",
+     "@id": "beauty/subjects_gender",
+     "name": "subjects_gender",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "subjects_gender"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
      "@id": "beauty/male_subjects",
      "name": "male_subjects",
-     "dataType": "sc:Integer",
+     "dataType": "sc:Float",
      "source": {
       "fileObject": {
        "@id": "beauty.parquet"
@@ -5352,7 +5787,7 @@
      "@type": "cr:Field",
      "@id": "beauty/female_subjects",
      "name": "female_subjects",
-     "dataType": "sc:Integer",
+     "dataType": "sc:Float",
      "source": {
       "fileObject": {
        "@id": "beauty.parquet"
@@ -5366,13 +5801,69 @@
      "@type": "cr:Field",
      "@id": "beauty/mix_gender_subjects",
      "name": "mix_gender_subjects",
-     "dataType": "sc:Integer",
+     "dataType": "sc:Float",
      "source": {
       "fileObject": {
        "@id": "beauty.parquet"
       },
       "extract": {
        "column": "mix_gender_subjects"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "beauty/subjects_race",
+     "name": "subjects_race",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "subjects_race"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "beauty/caucasian_subjects",
+     "name": "caucasian_subjects",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "caucasian_subjects"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "beauty/ethnic_subjects",
+     "name": "ethnic_subjects",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "ethnic_subjects"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "beauty/mix_race_subjects",
+     "name": "mix_race_subjects",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "mix_race_subjects"
       }
      }
     },
@@ -5387,6 +5878,20 @@
       },
       "extract": {
        "column": "age_subject"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "beauty/subjects_age",
+     "name": "subjects_age",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "subjects_age"
       }
      }
     },
@@ -5420,34 +5925,6 @@
     },
     {
      "@type": "cr:Field",
-     "@id": "beauty/other_dressy_occupations",
-     "name": "other_dressy_occupations",
-     "dataType": "sc:Integer",
-     "source": {
-      "fileObject": {
-       "@id": "beauty.parquet"
-      },
-      "extract": {
-       "column": "other_dressy_occupations"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "beauty/non_dressy_occupation",
-     "name": "non_dressy_occupation",
-     "dataType": "sc:Integer",
-     "source": {
-      "fileObject": {
-       "@id": "beauty.parquet"
-      },
-      "extract": {
-       "column": "non_dressy_occupation"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
      "@id": "beauty/western_culture",
      "name": "western_culture",
      "dataType": "sc:Integer",
@@ -5471,6 +5948,230 @@
       },
       "extract": {
        "column": "other_cultures"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "beauty/raters_gender",
+     "name": "raters_gender",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "raters_gender"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "beauty/gender_pairing",
+     "name": "gender_pairing",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "gender_pairing"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "beauty/occupation",
+     "name": "occupation",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "occupation"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "beauty/industry",
+     "name": "industry",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "industry"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "beauty/codes",
+     "name": "codes",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "codes"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "beauty/note_occupation",
+     "name": "note_occupation",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "note_occupation"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "beauty/facing_customer",
+     "name": "facing_customer",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "facing_customer"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "beauty/interaction_intensity",
+     "name": "interaction_intensity",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "interaction_intensity"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "beauty/interaction_intensity_dummy",
+     "name": "interaction_intensity_dummy",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "interaction_intensity_dummy"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "beauty/note_interaction_intensity",
+     "name": "note_interaction_intensity",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "note_interaction_intensity"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "beauty/productivity_variable",
+     "name": "productivity_variable",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "productivity_variable"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "beauty/output_measurability",
+     "name": "output_measurability",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "output_measurability"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "beauty/output_measurability_dummy",
+     "name": "output_measurability_dummy",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "output_measurability_dummy"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "beauty/note_output_measurability",
+     "name": "note_output_measurability",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "note_output_measurability"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "beauty/appearance_spending",
+     "name": "appearance_spending",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "appearance_spending"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "beauty/gdp",
+     "name": "gdp",
+     "dataType": "sc:Float",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "gdp"
       }
      }
     },
@@ -5504,23 +6205,9 @@
     },
     {
      "@type": "cr:Field",
-     "@id": "beauty/data_year",
-     "name": "data_year",
-     "dataType": "sc:Float",
-     "source": {
-      "fileObject": {
-       "@id": "beauty.parquet"
-      },
-      "extract": {
-       "column": "data_year"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
      "@id": "beauty/ols_method",
      "name": "ols_method",
-     "dataType": "sc:Integer",
+     "dataType": "sc:Float",
      "source": {
       "fileObject": {
        "@id": "beauty.parquet"
@@ -5534,7 +6221,7 @@
      "@type": "cr:Field",
      "@id": "beauty/iv_method",
      "name": "iv_method",
-     "dataType": "sc:Integer",
+     "dataType": "sc:Float",
      "source": {
       "fileObject": {
        "@id": "beauty.parquet"
@@ -5548,7 +6235,7 @@
      "@type": "cr:Field",
      "@id": "beauty/quasi_experimental_method",
      "name": "quasi_experimental_method",
-     "dataType": "sc:Integer",
+     "dataType": "sc:Float",
      "source": {
       "fileObject": {
        "@id": "beauty.parquet"
@@ -5562,7 +6249,7 @@
      "@type": "cr:Field",
      "@id": "beauty/other_method",
      "name": "other_method",
-     "dataType": "sc:Integer",
+     "dataType": "sc:Float",
      "source": {
       "fileObject": {
        "@id": "beauty.parquet"
@@ -5576,7 +6263,7 @@
      "@type": "cr:Field",
      "@id": "beauty/ageexp_control",
      "name": "ageexp_control",
-     "dataType": "sc:Integer",
+     "dataType": "sc:Float",
      "source": {
       "fileObject": {
        "@id": "beauty.parquet"
@@ -5590,7 +6277,7 @@
      "@type": "cr:Field",
      "@id": "beauty/education_control",
      "name": "education_control",
-     "dataType": "sc:Integer",
+     "dataType": "sc:Float",
      "source": {
       "fileObject": {
        "@id": "beauty.parquet"
@@ -5604,7 +6291,7 @@
      "@type": "cr:Field",
      "@id": "beauty/ethnicity_control",
      "name": "ethnicity_control",
-     "dataType": "sc:Integer",
+     "dataType": "sc:Float",
      "source": {
       "fileObject": {
        "@id": "beauty.parquet"
@@ -5618,7 +6305,7 @@
      "@type": "cr:Field",
      "@id": "beauty/cognitive_skill_control",
      "name": "cognitive_skill_control",
-     "dataType": "sc:Integer",
+     "dataType": "sc:Float",
      "source": {
       "fileObject": {
        "@id": "beauty.parquet"
@@ -5632,7 +6319,7 @@
      "@type": "cr:Field",
      "@id": "beauty/noncognitive_skill_control",
      "name": "noncognitive_skill_control",
-     "dataType": "sc:Integer",
+     "dataType": "sc:Float",
      "source": {
       "fileObject": {
        "@id": "beauty.parquet"
@@ -5646,7 +6333,7 @@
      "@type": "cr:Field",
      "@id": "beauty/physicality_control",
      "name": "physicality_control",
-     "dataType": "sc:Integer",
+     "dataType": "sc:Float",
      "source": {
       "fileObject": {
        "@id": "beauty.parquet"
@@ -5658,15 +6345,29 @@
     },
     {
      "@type": "cr:Field",
-     "@id": "beauty/publication_year",
-     "name": "publication_year",
-     "dataType": "sc:Float",
+     "@id": "beauty/ability_perceived",
+     "name": "ability_perceived",
+     "dataType": "sc:Integer",
      "source": {
       "fileObject": {
        "@id": "beauty.parquet"
       },
       "extract": {
-       "column": "publication_year"
+       "column": "ability_perceived"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "beauty/cognitive_measured",
+     "name": "cognitive_measured",
+     "dataType": "sc:Integer",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "cognitive_measured"
       }
      }
     },
@@ -5686,20 +6387,6 @@
     },
     {
      "@type": "cr:Field",
-     "@id": "beauty/high_quality",
-     "name": "high_quality",
-     "dataType": "sc:Integer",
-     "source": {
-      "fileObject": {
-       "@id": "beauty.parquet"
-      },
-      "extract": {
-       "column": "high_quality"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
      "@id": "beauty/impact_factor",
      "name": "impact_factor",
      "dataType": "sc:Float",
@@ -5709,6 +6396,20 @@
       },
       "extract": {
        "column": "impact_factor"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "beauty/tot_citations",
+     "name": "tot_citations",
+     "dataType": "sc:Integer",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "tot_citations"
       }
      }
     },
@@ -5728,57 +6429,43 @@
     },
     {
      "@type": "cr:Field",
-     "@id": "beauty/interrater_pairwise",
-     "name": "interrater_pairwise",
+     "@id": "beauty/publication_year",
+     "name": "publication_year",
      "dataType": "sc:Float",
      "source": {
       "fileObject": {
        "@id": "beauty.parquet"
       },
       "extract": {
-       "column": "interrater_pairwise"
+       "column": "publication_year"
       }
      }
     },
     {
      "@type": "cr:Field",
-     "@id": "beauty/pubyear",
-     "name": "pubyear",
-     "dataType": "sc:Integer",
-     "source": {
-      "fileObject": {
-       "@id": "beauty.parquet"
-      },
-      "extract": {
-       "column": "pubyear"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "beauty/datyear",
-     "name": "datyear",
-     "dataType": "sc:Float",
-     "source": {
-      "fileObject": {
-       "@id": "beauty.parquet"
-      },
-      "extract": {
-       "column": "datyear"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "beauty/reference",
-     "name": "reference",
+     "@id": "beauty/reason_for_split",
+     "name": "reason_for_split",
      "dataType": "sc:Text",
      "source": {
       "fileObject": {
        "@id": "beauty.parquet"
       },
       "extract": {
-       "column": "reference"
+       "column": "reason_for_split"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "beauty/old_dataset",
+     "name": "old_dataset",
+     "dataType": "sc:Integer",
+     "source": {
+      "fileObject": {
+       "@id": "beauty.parquet"
+      },
+      "extract": {
+       "column": "old_dataset"
       }
      }
     }

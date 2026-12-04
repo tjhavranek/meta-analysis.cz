@@ -167,7 +167,7 @@ def _known_issues():
     out = []
 
     _y = _pd.to_numeric(_H.get("pub_year"), errors="coerce")
-    _bad = sorted(_H.loc[(_y < 1950) | (_y > 2027), "dataset"].unique()) if _y is not None else []
+    _bad = sorted(_H.loc[(_y < 1900) | (_y > 2027), "dataset"].unique()) if _y is not None else []
     if _bad:
         out.append(("<code>pub_year</code> is not a publication year in "
                     + ", ".join(f"<code>{e(b)}</code>" for b in _bad) +

@@ -499,46 +499,68 @@
  },
  {
   "project": "beauty",
-  "title": "Beauty and Professional Success: A Meta-Analysis",
+  "title": "Meta-Analysis of Field Studies on Beauty and Professional Success",
   "literature": "Beauty and Professional Success",
-  "abstract": "Common wisdom suggests that beauty helps in the labor market. We show that two factors combine to explain away most of the mean beauty premium reported in the literature. First, correcting for publication bias reduces the premium by at least a third. Second, controlling for cognitive ability renders the premium small (mean = 1.1%; 95% CrI = -0.8%, 3.0%) for all occupations except sex workers, where appearance is a direct input. The beauty premium is similar for earnings and productivity, a fact inconsistent with discrimination based on employer tastes for beauty. We find little evidence of attenuation bias that could offset publication and omitted-variable biases. To obtain these results we collect 1,159 estimates of the beauty premium in 67 studies and codify 35 aspects that reflect estimation context. We employ recently developed techniques to account for publication bias and model uncertainty.",
-  "reference_line": "Zuzana Irsova, Tomas Havranek, Kseniya Bortnikova, Frantisek Bartos (2025), \"Meta-Analysis of Field Studies on Beauty and Professional Success.\" Charles University, Prague. Available at meta-analysis.cz/beauty.",
+  "abstract": "Common wisdom suggests that beauty helps in the labor market. Following a registered protocol, we collect 2,958 estimates from 192 field studies. The reported beauty premium of about 5% per standard deviation of beauty falls to about 4% after correction for publication bias and other small-study effects. The corrected mean correlation is 0.08 (95% credible interval 0.06 to 0.10). The beauty premium is similar for earnings and productivity, which weighs against discrimination based on employer tastes for beauty. With a control for measured cognitive ability, the occupation-weighted premium is 1.7% (95% confidence interval −1.0 to 4.4). A Bayesian model with the same control gives no clear evidence for or against a remaining premium. For sex workers, whose appearance is a direct input, the premium remains large. Elsewhere, the beauty premium is much smaller than the literature suggests once publication bias and measured ability are accounted for.",
+  "reference_line": "Zuzana Irsova, Tomas Havranek, Kseniya Bortnikova, Martina Luskova, and Frantisek Bartos (2026), \"Meta-Analysis of Field Studies on Beauty and Professional Success.\" Charles University, Prague. Working paper, revised version, December 2026, under review.",
   "authors": [
    "Zuzana Irsova",
    "Tomas Havranek",
    "Kseniya Bortnikova",
+   "Martina Luskova",
    "Frantisek Bartos"
   ],
-  "year": 2025,
+  "year": 2026,
   "journal": null,
   "doi_or_publisher_url": null,
   "menu_links": [
    {
-    "label": "Paper",
-    "href": "beauty.pdf"
+    "label": "Revised paper (PDF)",
+    "href": "beauty_2026.pdf"
    },
    {
-    "label": "Excluded Studies",
-    "href": "excluded.xlsx"
+    "label": "Read it in full",
+    "href": "/beauty/paper/"
    },
    {
-    "label": "Classification Details",
-    "href": "classification.xlsx"
+    "label": "Supplementary Information (PDF)",
+    "href": "supplementary_information_2026.pdf"
    },
    {
-    "label": "Replication Package",
-    "href": "replication.zip"
+    "label": "Replication package",
+    "href": "beauty_replication_007169c.zip"
+   },
+   {
+    "label": "Dataset",
+    "href": "beauty_dataset_2026.xlsx"
+   },
+   {
+    "label": "Codebook",
+    "href": "codebook_v2.xlsx"
+   },
+   {
+    "label": "OSF data project",
+    "href": "https://doi.org/10.17605/OSF.IO/UVTYX"
+   },
+   {
+    "label": "Archived 2025 version",
+    "href": "#archive-2025"
    }
   ],
   "figure": {
-   "src": "trend.png",
-   "caption": "Fig: Reported beauty premiums diverge"
+   "src": "paper/figures/fig1.png",
+   "caption": "Reported beauty premiums across studies and countries"
   },
   "has_meta_description": true,
   "meta_keywords": "Beauty premium, productivity, meta-analysis, model uncertainty, publication bias",
-  "one_line": "A meta-analysis of 1,159 estimates: the beauty premium in earnings and productivity is small once publication bias and cognitive ability are addressed.",
+  "one_line": "Across 2,213 premium estimates in 138 studies, the occupation-weighted beauty premium in earnings and productivity outside sex work is 1.7% (95% CI −1.0% to 4.4%) with a control for measured cognitive ability. The reported premium is about 5%.",
   "citation_title": "Meta-Analysis of Field Studies on Beauty and Professional Success",
-  "version": "record"
+  "version": "working_paper",
+  "transcript_pages": [
+   1,
+   39
+  ],
+  "transcript_end_note": "Extended Data Fig. 1 is available in the [manuscript PDF](/beauty/beauty_2026.pdf#page=40)."
  },
  {
   "project": "bma",

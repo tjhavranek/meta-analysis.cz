@@ -1029,7 +1029,10 @@ def main():
                        "affiliation": {"@type": "Organization", "name": "Charles University, Prague"},
                        "url": "https://www.tomashavranek.cz",
                        "sameAs": ["https://orcid.org/0000-0002-3158-2539",
-                                  "https://www.wikidata.org/entity/Q41800151"]},
+                                  "https://www.wikidata.org/entity/Q41800151",
+                                  # his own channel; its About page links back to tomashavranek.cz
+                                  # and /komentare/, which already lists it under the same @id
+                                  "https://www.youtube.com/@TomasHavranekCZ"]},
          "contributor": [
              {"@id": BASE + "/#th"},
              {"@type": "Person", "@id": BASE + "/#zi", "name": "Zuzana Irsova",
@@ -1599,6 +1602,8 @@ def main():
             lf.append(f"Full text (HTML): {BASE}{_full}")
         if _LLMS_NOTES.get(p):
             lf += ["", f"Note: {_LLMS_NOTES[p]}"]
+        if p == "beauty":
+            lf.append(f"Headline result: {m['one_line']}")
         lf += ["", f"Abstract: {m['abstract']}", ""]
         body = full_text_of(p)
         if body:

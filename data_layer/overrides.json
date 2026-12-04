@@ -417,8 +417,19 @@
   "note": "The effect is sigma itself, the elasticity of substitution -- not its inverse and not 1-sigma. Primary studies that estimated a transformation (1/sigma, 1-sigma, (1-sigma)/sigma, rho) were converted back to sigma units before the file was written; formula_code records which transformation the primary study used. About 4% of values are negative and are retained, so sigma is not truncated at zero."
  },
  "beauty": {
-  "verified_by": "beauty.do line 390 runs the headline FAT-PET `ivreg2 premium_w se_premium_w, cluster(study_id)`, where premium_w/se_premium_w are winsorised copies built at line 69 by `foreach v in premium se_premium premium_sd se_premium_sd { winsor2 `v', suffix(_w) cuts(1 99) }`. The site's beauty.xlsx contains premium and se_premium but NOT premium_w/se_premium_w, so the raw pair is the only thing the source offers.",
-  "note": "The effect is the percentage increase in earnings or productivity per one-standard-deviation increase in rated beauty, in percentage points (8.91 means 8.91%). Beauty-PENALTY rows are pooled with premiums at their original sign in the main analysis; only a robustness variable flips them. excluded.xlsx is a PRISMA study-level screen -- those studies never entered beauty.xlsx, so it is not a row filter on this file."
+  "effect": "premium",
+  "se": "se_premium",
+  "n_obs": "nobs",
+  "n_reported_in_paper": 2958,
+  "audit_status": "domain_reviewed",
+  "verified_by": "R/build.R add_samples uses finite premium and se_premium with a positive SE. analysis/10_headline.R fits the 2,213-row premium sample using separately winsorised copies. The deposited workbook keeps the untrimmed pairs. Its codebook identifies correlation and se_correlation as the separate correlation scale, used in the paper for all 2,958 estimates.",
+  "note": "The primary pair measures the percent difference in earnings or productivity per one standard deviation of beauty. The pooled table keeps the workbook values so its t-statistics reflect the original estimates and precision. The 745 rows without a premium pair enter on the correlation scale only. These rows include 54 studies that contribute only correlations.",
+  "alt_metric": {
+   "effect": "correlation",
+   "se": "se_correlation",
+   "units": "correlation (Pearson or partial)",
+   "role": "comparable scale"
+  }
  },
  "armington": {
   "verified_by": "armington.do has no block comments, so lines 94-96 are live and the headline FAT-PET is ivreg2 armel_w se_w. Regressing armel_w on se_w reproduces Table 2 Panel A to three decimals (slope 0.808 pooled, 0.079 short run, 0.805 long run); the same regression on the raw pair gives -0.012 and would show no publication bias at all. Table 1's means match armel_w only. The raw pair is not unused: the WAAP and Top10 blocks at lines 272-285 run on it, which is why it is carried as the alternative scale.",

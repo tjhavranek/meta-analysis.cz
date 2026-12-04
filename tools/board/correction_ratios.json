@@ -82,15 +82,14 @@
   },
   {
    "project": "beauty",
-   "corrected": 3,
+   "corrected": 1.7,
    "mean": 5,
    "mean_from": "paper",
-   "corrected_quote": "Conservative corrections for publication bias reduce the mean premium from about 5% to about 3%, while other techniques suggest a more aggressive reduction.",
+   "corrected_quote": "With a control for measured cognitive ability, the occupation-weighted premium is 1.7% (95% confidence interval −1.0 to 4.4).",
    "tier": "range",
-   "approximation": "both ends are the paper's own approximate figures, and 3% is the conservative end: it says other techniques cut the premium further. The 1.1% the page quotes is a different quantity -- it controls for cognitive ability and reweights occupations towards US employment shares, and the paper says its subgroups do not average to the overall mean.",
-   "quote_source": "pdf",
-   "corrected_locator": "Iršová, Havránek et al., abstract: the sentence after 'The mean premium reported in the literature is exaggerated by publication bias.'",
-   "mean_quote": "reduce the mean premium from about 5%"
+   "approximation": "The paper rounds the reported premium to about 5%. The 1.7% figure is occupation-weighted and controls for measured cognitive ability as well as correcting for publication bias and other small-study effects.",
+   "quote_source": "site",
+   "mean_quote": "The reported beauty premium of about 5% per standard deviation of beauty falls to about 4% after correction for publication bias and other small-study effects."
   },
   {
    "project": "learning",
@@ -270,7 +269,7 @@
    "tier": "horizon",
    "units": "own-price elasticity of electricity demand, short run",
    "approximation": "The paper gives two horizons. This is the short run, the value its abstract leads with, against the paper's own raw mean for the same row; the long run moves the same way.",
-   "corrected_quote": "the publication-bias-corrected short-run elasticity is about -0.16 (a 10% rise in the electricity price cuts consumption by under 2%)",
+   "corrected_quote": "Corrected for publication bias, the short-run elasticity is about −0.16 across the literature (a 10% rise in the electricity price cuts consumption by under 2%)",
    "corrected_locator": "Kudela et al. 2026, electricity.pdf, Abstract p.1; PET column of the 'Short-run elasticities (full sample)' row of Table 2",
    "mean_quote": "every corrector pulls the raw mean of -0.27 toward zero, to -0.16 (PET), -0.23 (PEESE), -0.11 (WAAP)"
   },

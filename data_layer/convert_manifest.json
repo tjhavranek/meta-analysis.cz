@@ -32,11 +32,11 @@
  {
   "project": "beauty",
   "status": "ok",
-  "rows": 1159,
-  "cols": 56,
-  "parquet_bytes": 99976,
-  "csv_bytes": 563464,
-  "source": "beauty.xlsx",
+  "rows": 2958,
+  "cols": 105,
+  "parquet_bytes": 779553,
+  "csv_bytes": 7811648,
+  "source": "beauty_replication/data/osf/beauty_dataset.xlsx",
   "sheet": "data"
  },
  {

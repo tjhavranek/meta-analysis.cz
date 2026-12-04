@@ -8,20 +8,15 @@ OUT=os.path.join(WORK,"out"); BASE="https://meta-analysis.cz"
 VERSION="1.0.0"; DATA_V="v1"
 # The DATA artefact's version, in ONE place. It was hardcoded in four, which is how a
 # consumer once saw the Croissant record say 1.0.0 while the table said 0.9.0-beta.
-DATA_VERSION="2.1.0"; DATA_STATUS="stable"
+DATA_VERSION="2.2.0"; DATA_STATUS="stable"
 # The release date of THIS version, in one place beside it. It was a literal in the
 # croissant record and went four releases stale there: the record said 2.0.0 while
 # dateModified still carried 1.1.1's 2026-08-21, which is what a dataset crawler reads
 # to decide whether anything has changed.
-DATA_RELEASED="2026-09-25"
+DATA_RELEASED="2026-12-04"
 # The VERSION DOI, set once Zenodo minted it. None until deposited -- publishing the
 # previous version's DOI beside a new version tells a citing reader the wrong thing.
-# 2.1.0's version DOI, reserved on the Zenodo draft on 26 September 2026 before the bundle
-# was built. 2.1.0 adds social_comparison as the 47th dataset and 43rd pooled literature, and
-# carries the label changes made since 2.0.0 (effect_units for five literatures, chemnitz
-# listed as excluded). 2.0.0 is 10.5281/zenodo.22647394 and is superseded; the full history
-# is in CITATION.cff. For the next version: set None again until its DOI is reserved.
-DATA_DOI="10.5281/zenodo.22971345"
+DATA_DOI=None
 
 papers={p["project"]:p for p in json.load(open(os.path.join(SITE,"tools","papers.json"),encoding="utf-8"))}
 man={m["project"]:m for m in json.load(open(os.path.join(WORK,"convert_manifest.json"),encoding="utf-8"))}

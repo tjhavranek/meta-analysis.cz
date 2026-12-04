@@ -193,54 +193,71 @@
  "beauty": {
   "1": {
    "box": [
-    0.2391,
-    0.1593,
-    0.7585,
-    0.7091
+    0.115,
+    0.1509,
+    0.883,
+    0.664
    ],
    "colours": 64,
    "dpi": 200,
-   "height": 1286,
-   "page": 28,
-   "pdf": "beauty/beauty.pdf",
-   "pdf_sha256": "e530a6dfd4ffece2e4a4027f651db0892f8b16e7387726ade17754873b0cb476",
+   "height": 1176,
+   "page": 29,
+   "pdf": "beauty/beauty_2026.pdf",
+   "pdf_sha256": "5d36efb7ad49cc4402f44fa093d3ab269324587b7bb82bbd5c3656f19faa2f92",
    "renderer": "poppler",
-   "sha256": "189d0a6b71a3ae0432e6a14bc3e9b5f87d2da92f69299644dd449c62ea17321e",
-   "width": 859
+   "sha256": "aa1a2810f2c2f3e503b0e91762990d2539dcaa0160ecf024a5e9598b0647d577",
+   "width": 1253
   },
   "2": {
    "box": [
-    0.195,
-    0.1156,
-    0.8038,
-    0.842
+    0.115,
+    0.1687,
+    0.883,
+    0.6806
    ],
    "colours": 64,
    "dpi": 200,
-   "height": 1699,
-   "page": 29,
-   "pdf": "beauty/beauty.pdf",
-   "pdf_sha256": "e530a6dfd4ffece2e4a4027f651db0892f8b16e7387726ade17754873b0cb476",
+   "height": 1178,
+   "page": 30,
+   "pdf": "beauty/beauty_2026.pdf",
+   "pdf_sha256": "5d36efb7ad49cc4402f44fa093d3ab269324587b7bb82bbd5c3656f19faa2f92",
    "renderer": "poppler",
-   "sha256": "b3794a597952d78804d3a4f2392b0c7be1f95c0631fecd5eb2074dde0a8f07b3",
-   "width": 1007
+   "sha256": "9f43e8b2535d58850450593e338578cd478615c2818741624631de3ad2343325",
+   "width": 1251
   },
   "3": {
    "box": [
-    0.1255,
-    0.143,
-    0.8745,
-    0.5791
+    0.115,
+    0.2186,
+    0.883,
+    0.6177
    ],
    "colours": 64,
    "dpi": 200,
-   "height": 1020,
-   "page": 30,
-   "pdf": "beauty/beauty.pdf",
-   "pdf_sha256": "e530a6dfd4ffece2e4a4027f651db0892f8b16e7387726ade17754873b0cb476",
+   "height": 910,
+   "page": 31,
+   "pdf": "beauty/beauty_2026.pdf",
+   "pdf_sha256": "5d36efb7ad49cc4402f44fa093d3ab269324587b7bb82bbd5c3656f19faa2f92",
    "renderer": "poppler",
-   "sha256": "60f6fce7d181d68812dcc75156a290bc9c050365808d2371dc7001eb4f8bbb27",
-   "width": 1239
+   "sha256": "76eba829d28f9744d3002aede75f590e89014f3df3860a738e94fd4191853a53",
+   "width": 1258
+  },
+  "4": {
+   "box": [
+    0.115,
+    0.2304,
+    0.883,
+    0.6307
+   ],
+   "colours": 64,
+   "dpi": 200,
+   "height": 916,
+   "page": 34,
+   "pdf": "beauty/beauty_2026.pdf",
+   "pdf_sha256": "5d36efb7ad49cc4402f44fa093d3ab269324587b7bb82bbd5c3656f19faa2f92",
+   "renderer": "poppler",
+   "sha256": "5308e881b87ceefd636ed4a4fd9ac72ed11300b02d533e1195591445f4041382",
+   "width": 1251
   },
   "S1": {
    "box": [

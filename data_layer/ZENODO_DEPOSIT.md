@@ -1,5 +1,9 @@
 # Zenodo deposit — what to upload, and what must never be uploaded
 
+> **STATUS: 2.2.0 DEPOSIT PENDING.** The site data use the December 2026 beauty revision.
+> The pooled table has 54,678 rows across 43 literatures. The newest archived version
+> is 2.1.0. The version DOI will be set after the new deposit is reserved.
+>
 > **STATUS: 2.1.0 PUBLISHED.** https://doi.org/10.5281/zenodo.22971345, published and
 > verified 2026-09-26: one file, md5 038876189f975ee5805c9b987485f915, byte-identical to the
 > local build and to a clean clone of commit 49771a3e (sha256 4001ec3a...). The concept DOI

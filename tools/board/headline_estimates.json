@@ -87,12 +87,13 @@
  },
  {
   "project": "beauty",
-  "parameter": "Beauty premium in earnings",
-  "headline": "1.1% (95% CrI -0.8% to 3.0%)",
-  "evidence": "Second, controlling for cognitive ability renders the premium small (mean = 1.1%; 95% CrI = -0.8%, 3.0%) for all occupations except sex workers, where appearance is a direct input.",
-  "basis": "1,159 estimates in 67 studies",
-  "caveat": "controlling for cognitive ability; large only for sex workers",
-  "field": "Micro and experimental economics"
+  "parameter": "Beauty premium in earnings and productivity",
+  "headline": "1.7% (95% CI −1.0% to 4.4%)",
+  "evidence": "With a control for measured cognitive ability, the occupation-weighted premium is 1.7% (95% confidence interval −1.0 to 4.4).",
+  "basis": "2,213 premium estimates in 138 studies",
+  "caveat": "occupation-weighted, outside sex work, with a control for measured cognitive ability; about 5% as reported",
+  "field": "Micro and experimental economics",
+  "lead": "the meta-analytic estimate is"
  },
  {
   "project": "risk",

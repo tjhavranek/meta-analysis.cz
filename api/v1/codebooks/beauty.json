@@ -1,10 +1,10 @@
 {
  "project": "beauty",
- "source_file": "beauty.xlsx",
- "source_archive": null,
+ "source_file": "beauty_replication/data/osf/beauty_dataset.xlsx",
+ "source_archive": "beauty_replication_007169c.zip",
  "source_sheet": "data",
- "n_rows": 1159,
- "n_columns": 56,
+ "n_rows": 2958,
+ "n_columns": 105,
  "license": "https://creativecommons.org/licenses/by/4.0/",
  "columns": [
   {
@@ -12,17 +12,17 @@
    "normalized": "study_id",
    "dtype": "int64",
    "n_missing": 0,
-   "n_unique": 67,
+   "n_unique": 192,
    "inferred_role": "study_id",
    "inferred_role_confidence": "name-match only, not verified",
    "stats": {
     "min": 1.0,
-    "p25": 16.0,
-    "median": 31.0,
-    "p75": 48.0,
-    "max": 67.0,
-    "mean": 32.147541,
-    "sd": 17.791485
+    "p25": 40.0,
+    "median": 80.0,
+    "p75": 137.0,
+    "max": 194.0,
+    "mean": 89.438472,
+    "sd": 54.717581
    }
   },
   {
@@ -30,13 +30,43 @@
    "normalized": "study",
    "dtype": "str",
    "n_missing": 0,
-   "n_unique": 67,
+   "n_unique": 192,
    "top_values": [
-    "Clark & Walker (2009)",
-    "Harper (2000)",
-    "Hamermesh & Biddle (1994)",
-    "Kanazawa & Still (2018)",
-    "Malik et al. (2023)"
+    "von Bose (2013)",
+    "Sanhueza et al. (2007)",
+    "Placek (2017)",
+    "Robins et al. (2011)",
+    "Zheng et al. (2022)"
+   ]
+  },
+  {
+   "name": "database_id",
+   "normalized": "database_id",
+   "dtype": "int64",
+   "n_missing": 0,
+   "n_unique": 150,
+   "stats": {
+    "min": 1.0,
+    "p25": 1.0,
+    "median": 39.0,
+    "p75": 89.75,
+    "max": 158.0,
+    "mean": 50.634212,
+    "sd": 48.012885
+   }
+  },
+  {
+   "name": "note_database_id",
+   "normalized": "note_database_id",
+   "dtype": "str",
+   "n_missing": 0,
+   "n_unique": 165,
+   "top_values": [
+    "Add Health",
+    "Add Health (Wave IV)",
+    "Chinese Family Panel Study",
+    "Chilean commercial-engineering graduate tracer survey (anonymised university)",
+    "ExecuComp"
    ]
   },
   {
@@ -44,133 +74,550 @@
    "normalized": "country",
    "dtype": "str",
    "n_missing": 0,
-   "n_unique": 19,
+   "n_unique": 30,
    "inferred_role": "country",
    "inferred_role_confidence": "name-match only, not verified",
    "top_values": [
     "United States",
-    "World",
-    "Italy",
     "China",
+    "Germany",
+    "World",
     "Canada"
+   ]
+  },
+  {
+   "name": "reference",
+   "normalized": "reference",
+   "dtype": "str",
+   "n_missing": 0,
+   "n_unique": 192,
+   "top_values": [
+    "von Bose, C. M. (2013): The Economics of Beautification and Beauty. PhD thesis, University of Texas at Austin.",
+    "Sanhueza, C., R. Bravo & O. Giusti (2007): Beauty and Wages in the Labor Market: A Case Study for Chile. Working paper, Universidad de Chile, January 2007.",
+    "Placek, K. (2017): Looking Good is Half the Battle: How Occupational Gender Distributions Shape the Returns to Physical Attractiveness and Grooming in the U.S. Labor Market. PhD dissertation, University of California, Irvine.",
+    "Robins, P.K., Homer, J.F. and French, M.T. (2011), Beauty and the Labor Market: Accounting for the Additional Effects of Personality and Grooming. LABOUR, 25: 228-251.",
+    "Zheng, X., Y. Liu & Z. Hong (2022): The Impact of Appearance on Academic Performance: Beauty Premium or Beauty Penalty? China Economics of Education Review 7(2): pp. 85-109."
+   ]
+  },
+  {
+   "name": "datyear",
+   "normalized": "datyear",
+   "dtype": "float64",
+   "n_missing": 0,
+   "n_unique": 77,
+   "stats": {
+    "min": 1931.0,
+    "p25": 2001.0,
+    "median": 2007.0,
+    "p75": 2013.0,
+    "max": 2024.0,
+    "mean": 2005.327145,
+    "sd": 11.313708
+   }
+  },
+  {
+   "name": "pubyear",
+   "normalized": "pubyear",
+   "dtype": "int64",
+   "n_missing": 0,
+   "n_unique": 42,
+   "inferred_role": "pub_year",
+   "inferred_role_confidence": "name-match only, not verified",
+   "stats": {
+    "min": 1933.0,
+    "p25": 2011.0,
+    "median": 2016.0,
+    "p75": 2022.0,
+    "max": 2026.0,
+    "mean": 2014.914807,
+    "sd": 9.256875
+   }
+  },
+  {
+   "name": "coder_a",
+   "normalized": "coder_a",
+   "dtype": "str",
+   "n_missing": 0,
+   "n_unique": 3,
+   "top_values": [
+    "ML",
+    "ZI",
+    "XB"
+   ]
+  },
+  {
+   "name": "coder_b",
+   "normalized": "coder_b",
+   "dtype": "str",
+   "n_missing": 18,
+   "n_unique": 2,
+   "top_values": [
+    "XB",
+    "ZI"
+   ]
+  },
+  {
+   "name": "source",
+   "normalized": "source",
+   "dtype": "str",
+   "n_missing": 0,
+   "n_unique": 2929,
+   "top_values": [
+    "Table III Model G (printed p.765): solicitor personal-attractiveness rating: photo rated 1 (homely, extremely unattractive) to 10 (model beautiful or handsome)",
+    "Table III Model F (printed p.765): solicitor personal-attractiveness rating: photo rated 1 (homely, extremely unattractive) to 10 (model beautiful or handsome)",
+    "Table S11 (online supplement), Spearman rank correlation Beauty x Relative success, Helsinki municipal non-incumbents",
+    "no table - Results section running text (printed p.3): Professor's overall quality - professor-level mean of student ratings on a 5-point Likert scale, higher = better",
+    "Table 3 col (4), p.498 - full specification"
+   ]
+  },
+  {
+   "name": "notes",
+   "normalized": "notes",
+   "dtype": "str",
+   "n_missing": 8,
+   "n_unique": 1174,
+   "top_values": [
+    "No mean age is printed, so age is the midpoint of the Wave IV age band 24-32 and the data year is the midpoint of 2007 and 2008. Interviewer gender is not reported and is coded as both, as in other Add Health studies.",
+    "Premium uses \u0394_B 2.714756 and SD_B 1.163061, both computed from the printed distribution of beauty scores (Tabla 3). Atractivos groups the above-average and attractive categories; the reference is the unattractive group (below average and unattractive), and the Promedio dummy in the same model is not coded. Data year 2005 is imputed: the survey year is not stated and is bounded at 2006. SD_B corrected from 1.1312 to 1.1631. Also corrected: k_regressors count; sd_beauty_source label; correlation built from the printed t.",
+    "Premium uses \u0394_B 2.690404 and SD_B 1.081333, both computed from the printed distribution of beauty scores (Tabla 3). Atractivos groups the above-average and attractive categories; the reference is the unattractive group (below average and unattractive), and the Promedio dummy in the same model is not coded. Data year 2005 is imputed: the survey year is not stated and is bounded at 2006. Also corrected: k_regressors count; sd_beauty_source label; correlation built from the printed t.",
+    "The regressor is the binary attractive/plain class among peers; the reference category is the plain class. Also corrected: k_regressors count; sd_beauty_source label; se_premium_std formula; correlation built from the printed t; O*NET code format.",
+    "Premium uses \u0394_B 2.71138 and SD_B 1.129936, both computed from the printed distribution of beauty scores (Tabla 3). Atractivos groups the above-average and attractive categories; the reference is the unattractive group (below average and unattractive), and the Promedio dummy in the same model is not coded. Data year 2005 is imputed: the survey year is not stated and is bounded at 2006. Also corrected: k_regressors count; sd_beauty_source label; correlation built from the printed t."
+   ]
+  },
+  {
+   "name": "change_log",
+   "normalized": "change_log",
+   "dtype": "int64",
+   "n_missing": 0,
+   "n_unique": 2,
+   "stats": {
+    "min": 0.0,
+    "p25": 1.0,
+    "median": 1.0,
+    "p75": 1.0,
+    "max": 1.0,
+    "mean": 0.854632,
+    "sd": 0.352532
+   },
+   "binary": true
+  },
+  {
+   "name": "preferred_estimate",
+   "normalized": "preferred_estimate",
+   "dtype": "int64",
+   "n_missing": 0,
+   "n_unique": 2,
+   "stats": {
+    "min": 0.0,
+    "p25": 0.0,
+    "median": 0.0,
+    "p75": 0.0,
+    "max": 1.0,
+    "mean": 0.1119,
+    "sd": 0.315297
+   },
+   "binary": true
+  },
+  {
+   "name": "preferred_reasoning",
+   "normalized": "preferred_reasoning",
+   "dtype": "str",
+   "n_missing": 2627,
+   "n_unique": 262,
+   "top_values": [
+    "P.109/Table 1: initial specification italicized as 'the design decisions we feel are most suitable'; p.112-113 report it as the main estimate per group",
+    "The conclusion states and quantifies the paper's results (p.324): 'attractiveness is positively associated with earnings for high school graduates ... above average [Attractive] or very attractive individuals earn 5% to 10% more than average-looking individuals and the results suggest a 3%-5% \"plainness penalty\"'; the abstract: 'wage returns to attractiveness are large relative to ability'. These six rows are exactly the estimates the authors quantify, from the baseline (no-FE) specification (Table 2 cols 1 & 4): the Attractive (M 0.049 ~ 5.0%, F 0.084 ~ 8.8%) and Very attractive (M 0.106 ~ 11.2%, F 0.065 ~ 6.7%) premia = the '5% to 10% more', plus the Unattractive penalty (M -0.062 ~ -6.0%, F -0.041 ~ -4.0%) = the '3-5% plainness penalty', for both genders. The Very unattractive category is excluded: its coefficients are insignificant and, for women, counterintuitively positive (the paper's 'substitutes at low ratings' finding, p.323). The interviewer-FE columns (2/3/5/6) are robustness ('results are quite robust').",
+    "Most fully adjusted main-table specification of the study's primary estimand, and the specification the paper's own contribution rests on. Abstract p.228: 'We find that personality and grooming significantly affect wages, and their inclusion in a model of wage determination reduces somewhat the effects of beauty.' Table 4 column 3 (men) and column 6 (women) are the only columns that hold physical attractiveness, personality attractiveness and grooming apart simultaneously; the paper describes them as 'the full model' (p.236) and Tables 6A/6B are titled 'Sensitivity tests of baseline model in Table 4', explicitly designating this column as the baseline. Text p.236: 'When both personality attractiveness and grooming are included in the model, the beauty premium is reduced slightly for men and is no longer statistically significant for women.' Conclusion p.244: 'In the case of young men, the beauty premium is reduced by between 25 and 40 per cent ... For young women, the beauty premium loses statistical significance (although it is still positive) when personality attractiveness and grooming are added to the model.'",
+    "All four prize-money regressions are presented as the study's main results, with no single estimate singled out, so all are marked preferred. The authors (p. 451) report: 'All regression models show a significant positive impact of physical attractiveness on the prize money earned ... an increase of one point [in attractiveness] is associated with increases between 20.2 and 36.4 percentage points in the prize money.' The 20.2-36.4 range spans exactly these four coefficients (0.202 / 0.213 / 0.280 / 0.364 = 20.2 / 21.3 / 28.0 / 36.4%).",
+    "The authors' main result (p. 16): 'the coefficients of physical attractiveness show that an increase of one point is associated with increases of 26.9 and 18.3 percentage points in prize money earned for single season in 2012 and 2013 and with increases of 23.2 and 22.4 percentage points in prize money earned for the whole career at the end of 2012 and 2013.' These four figures are exactly the main Attractiveness coefficients (0.269 / 0.183 / 0.232 / 0.224 = the reference-group/female effect in the pooled gender-interaction model), so all four female rows are the quoted main estimates."
+   ]
+  },
+  {
+   "name": "robustness_check",
+   "normalized": "robustness_check",
+   "dtype": "int64",
+   "n_missing": 0,
+   "n_unique": 2,
+   "stats": {
+    "min": 0.0,
+    "p25": 0.0,
+    "median": 1.0,
+    "p75": 1.0,
+    "max": 1.0,
+    "mean": 0.712306,
+    "sd": 0.452764
+   },
+   "binary": true
+  },
+  {
+   "name": "effect",
+   "normalized": "effect",
+   "dtype": "float64",
+   "n_missing": 3,
+   "n_unique": 1333,
+   "stats": {
+    "min": -12446065.0,
+    "p25": -0.001,
+    "median": 0.0592,
+    "p75": 0.176,
+    "max": 1914226.36,
+    "mean": -6959.822081,
+    "sd": 303234.457639
+   }
+  },
+  {
+   "name": "se_effect",
+   "normalized": "se_effect",
+   "dtype": "float64",
+   "n_missing": 114,
+   "n_unique": 1359,
+   "stats": {
+    "min": 0.0001,
+    "p25": 0.027,
+    "median": 0.054377,
+    "p75": 0.173046,
+    "max": 43454020.0,
+    "mean": 42695.419709,
+    "sd": 1231506.780008
+   }
+  },
+  {
+   "name": "tstat_effect",
+   "normalized": "tstat_effect",
+   "dtype": "float64",
+   "n_missing": 98,
+   "n_unique": 2430,
+   "inferred_role": "t_stat",
+   "inferred_role_confidence": "name-match only, not verified",
+   "stats": {
+    "min": -6.95,
+    "p25": -0.051951,
+    "median": 1.49,
+    "p75": 2.890351,
+    "max": 389.5,
+    "mean": 2.354942,
+    "sd": 13.682893
+   }
+  },
+  {
+   "name": "pvalue",
+   "normalized": "pvalue",
+   "dtype": "float64",
+   "n_missing": 2841,
+   "n_unique": 98,
+   "stats": {
+    "min": 0.0005,
+    "p25": 0.02,
+    "median": 0.229,
+    "p75": 0.62,
+    "max": 1.0,
+    "mean": 0.348967,
+    "sd": 0.336484
+   }
+  },
+  {
+   "name": "effect_format",
+   "normalized": "effect_format",
+   "dtype": "str",
+   "n_missing": 0,
+   "n_unique": 217,
+   "top_values": [
+    "Log outcome; graded/continuous attractiveness; converted via Family 1",
+    "coef_se | blank",
+    "Level outcome; graded/continuous attractiveness; converted via Family 2",
+    "Log outcome; dummy/categorical-contrast attractiveness; converted via Family 4",
+    "coef_se | log_dummy (log outcome, dummy beauty; per-SD via delta; premium=(exp(b*SD/delta)-1)*100; corr from the printed t, sign from the premium)"
    ]
   },
   {
    "name": "premium",
    "normalized": "premium",
    "dtype": "float64",
-   "n_missing": 0,
-   "n_unique": 1029,
+   "n_missing": 745,
+   "n_unique": 1984,
    "role": "effect_estimate",
    "stats": {
-    "min": -35.666165,
-    "p25": 0.878209,
-    "median": 2.924083,
-    "p75": 6.709173,
-    "max": 48.699901,
-    "mean": 4.263575,
-    "sd": 6.835543
+    "min": -102.895688,
+    "p25": 0.82755,
+    "median": 3.538672,
+    "p75": 7.872292,
+    "max": 117.586575,
+    "mean": 4.954415,
+    "sd": 10.406162
    }
   },
   {
    "name": "se_premium",
    "normalized": "se_premium",
    "dtype": "float64",
-   "n_missing": 0,
-   "n_unique": 1029,
+   "n_missing": 745,
+   "n_unique": 2085,
    "role": "standard_error",
    "stats": {
-    "min": 0.000574,
-    "p25": 1.212262,
-    "median": 2.30104,
-    "p75": 4.367826,
-    "max": 129.2,
-    "mean": 4.070631,
-    "sd": 7.521861
-   }
-  },
-  {
-   "name": "precision_premium",
-   "normalized": "precision_premium",
-   "dtype": "float64",
-   "n_missing": 0,
-   "n_unique": 1029,
-   "stats": {
-    "min": 0.00774,
-    "p25": 0.228947,
-    "median": 0.434586,
-    "p75": 0.824906,
-    "max": 1742.247719,
-    "mean": 4.272522,
-    "sd": 71.381461
+    "min": 0.008026,
+    "p25": 1.451755,
+    "median": 2.49156,
+    "p75": 4.756768,
+    "max": 73.121218,
+    "mean": 4.102586,
+    "sd": 5.48229
    }
   },
   {
    "name": "tstat_premium",
    "normalized": "tstat_premium",
    "dtype": "float64",
-   "n_missing": 0,
-   "n_unique": 1100,
+   "n_missing": 745,
+   "n_unique": 2130,
    "inferred_role": "t_stat",
    "inferred_role_confidence": "name-match only, not verified",
    "stats": {
-    "min": -7.595506,
-    "p25": 0.421276,
-    "median": 1.728712,
-    "p75": 2.971372,
-    "max": 51.273132,
-    "mean": 2.022615,
-    "sd": 3.659694
+    "min": -7.398182,
+    "p25": 0.423091,
+    "median": 1.720239,
+    "p75": 2.962385,
+    "max": 330.685291,
+    "mean": 2.66082,
+    "sd": 13.26036
    }
+  },
+  {
+   "name": "premium_std",
+   "normalized": "premium_std",
+   "dtype": "float64",
+   "n_missing": 1385,
+   "n_unique": 1444,
+   "stats": {
+    "min": -0.604306,
+    "p25": 0.008518,
+    "median": 0.051504,
+    "p75": 0.126,
+    "max": 1.219016,
+    "mean": 0.078418,
+    "sd": 0.144715
+   }
+  },
+  {
+   "name": "se_premium_std",
+   "normalized": "se_premium_std",
+   "dtype": "float64",
+   "n_missing": 1385,
+   "n_unique": 1351,
+   "stats": {
+    "min": 0.0015,
+    "p25": 0.020267,
+    "median": 0.036,
+    "p75": 0.067392,
+    "max": 1.66568,
+    "mean": 0.066017,
+    "sd": 0.118396
+   }
+  },
+  {
+   "name": "tstat_premium_std",
+   "normalized": "tstat_premium_std",
+   "dtype": "float64",
+   "n_missing": 1385,
+   "n_unique": 1364,
+   "inferred_role": "t_stat",
+   "inferred_role_confidence": "name-match only, not verified",
+   "stats": {
+    "min": -6.95,
+    "p25": 0.25,
+    "median": 1.6875,
+    "p75": 3.0,
+    "max": 54.83871,
+    "mean": 1.955383,
+    "sd": 3.897215
+   }
+  },
+  {
+   "name": "correlation",
+   "normalized": "correlation",
+   "dtype": "float64",
+   "n_missing": 0,
+   "n_unique": 2909,
+   "stats": {
+    "min": -0.528374,
+    "p25": 0.005744,
+    "median": 0.04353,
+    "p75": 0.100871,
+    "max": 0.782958,
+    "mean": 0.065758,
+    "sd": 0.104777
+   }
+  },
+  {
+   "name": "se_correlation",
+   "normalized": "se_correlation",
+   "dtype": "float64",
+   "n_missing": 0,
+   "n_unique": 2937,
+   "stats": {
+    "min": 0.000802,
+    "p25": 0.017202,
+    "median": 0.025577,
+    "p75": 0.049399,
+    "max": 0.313113,
+    "mean": 0.039913,
+    "sd": 0.037322
+   }
+  },
+  {
+   "name": "tstat_correlation",
+   "normalized": "tstat_correlation",
+   "dtype": "float64",
+   "n_missing": 0,
+   "n_unique": 2582,
+   "inferred_role": "t_stat",
+   "inferred_role_confidence": "name-match only, not verified",
+   "stats": {
+    "min": -6.95,
+    "p25": 0.298838,
+    "median": 1.687184,
+    "p75": 2.944981,
+    "max": 389.5,
+    "mean": 2.606024,
+    "sd": 13.501204
+   }
+  },
+  {
+   "name": "correlation_format",
+   "normalized": "correlation_format",
+   "dtype": "str",
+   "n_missing": 0,
+   "n_unique": 3,
+   "top_values": [
+    "pcc",
+    "pearson",
+    "spearman"
+   ]
   },
   {
    "name": "nobs",
    "normalized": "nobs",
    "dtype": "int64",
    "n_missing": 0,
-   "n_unique": 360,
-   "inferred_role": "n_obs",
-   "inferred_role_confidence": "name-match only, not verified",
+   "n_unique": 783,
+   "role": "n_obs",
    "stats": {
-    "min": 33.0,
-    "p25": 425.0,
-    "median": 1422.0,
-    "p75": 2734.0,
-    "max": 275858.0,
-    "mean": 9012.147541,
-    "sd": 37773.730076
+    "min": 12.0,
+    "p25": 412.25,
+    "median": 1565.0,
+    "p75": 3383.0,
+    "max": 1416649.0,
+    "mean": 15512.270115,
+    "sd": 105321.135428
    }
   },
   {
-   "name": "instrument",
-   "normalized": "instrument",
+   "name": "k_regressors",
+   "normalized": "k_regressors",
    "dtype": "float64",
-   "n_missing": 0,
-   "n_unique": 360,
+   "n_missing": 111,
+   "n_unique": 144,
    "stats": {
-    "min": 5.744563,
-    "p25": 20.6154,
-    "median": 37.709415,
-    "p75": 52.287666,
-    "max": 525.221858,
-    "mean": 54.615166,
-    "sd": 77.682288
+    "min": 2.0,
+    "p25": 12.0,
+    "median": 20.0,
+    "p75": 39.0,
+    "max": 14047.0,
+    "mean": 161.225501,
+    "sd": 1036.4406
    }
   },
   {
-   "name": "weight",
-   "normalized": "weight",
+   "name": "sd_beauty",
+   "normalized": "sd_beauty",
    "dtype": "float64",
-   "n_missing": 0,
-   "n_unique": 34,
+   "n_missing": 255,
+   "n_unique": 308,
    "stats": {
-    "min": 0.015625,
-    "p25": 0.025,
-    "median": 0.038462,
-    "p75": 0.055556,
+    "min": 0.058,
+    "p25": 0.76,
+    "median": 0.914,
+    "p75": 1.041,
+    "max": 20.77,
+    "mean": 1.347295,
+    "sd": 2.238359
+   }
+  },
+  {
+   "name": "sd_beauty_source",
+   "normalized": "sd_beauty_source",
+   "dtype": "str",
+   "n_missing": 255,
+   "n_unique": 5,
+   "top_values": [
+    "reported descriptive",
+    "computed from distribution",
+    "reported standardised",
+    "derived from other reported statistics",
+    "imputed from comparable study"
+   ]
+  },
+  {
+   "name": "delta_beauty",
+   "normalized": "delta_beauty",
+   "dtype": "float64",
+   "n_missing": 1927,
+   "n_unique": 91,
+   "stats": {
+    "min": 0.81,
+    "p25": 1.0,
+    "median": 1.5,
+    "p75": 2.0,
+    "max": 4.445506,
+    "mean": 1.726677,
+    "sd": 0.814966
+   }
+  },
+  {
+   "name": "mean_outcome",
+   "normalized": "mean_outcome",
+   "dtype": "float64",
+   "n_missing": 1123,
+   "n_unique": 327,
+   "stats": {
+    "min": -1.3,
+    "p25": 2.562,
+    "median": 4.854,
+    "p75": 30.689,
+    "max": 42210000.0,
+    "mean": 460661.861306,
+    "sd": 4031372.575093
+   }
+  },
+  {
+   "name": "sd_outcome",
+   "normalized": "sd_outcome",
+   "dtype": "float64",
+   "n_missing": 1140,
+   "n_unique": 302,
+   "stats": {
+    "min": 0.0471,
+    "p25": 0.841,
+    "median": 1.2,
+    "p75": 11.986,
+    "max": 15620000.0,
+    "mean": 187011.077577,
+    "sd": 1529660.195725
+   }
+  },
+  {
+   "name": "direction_multiplier",
+   "normalized": "direction_multiplier",
+   "dtype": "int64",
+   "n_missing": 0,
+   "n_unique": 2,
+   "stats": {
+    "min": -1.0,
+    "p25": 1.0,
+    "median": 1.0,
+    "p75": 1.0,
     "max": 1.0,
-    "mean": 0.057808,
-    "sd": 0.065875
+    "mean": 0.963489,
+    "sd": 0.267794
    }
   },
   {
@@ -185,8 +632,8 @@
     "median": 0.0,
     "p75": 1.0,
     "max": 1.0,
-    "mean": 0.45384,
-    "sd": 0.49808
+    "mean": 0.455713,
+    "sd": 0.498119
    },
    "binary": true
   },
@@ -202,8 +649,8 @@
     "median": 0.0,
     "p75": 1.0,
     "max": 1.0,
-    "mean": 0.415013,
-    "sd": 0.492937
+    "mean": 0.384381,
+    "sd": 0.486531
    },
    "binary": true
   },
@@ -219,8 +666,8 @@
     "median": 0.0,
     "p75": 0.0,
     "max": 1.0,
-    "mean": 0.089733,
-    "sd": 0.285922
+    "mean": 0.128465,
+    "sd": 0.334664
    },
    "binary": true
   },
@@ -236,8 +683,8 @@
     "median": 0.0,
     "p75": 0.0,
     "max": 1.0,
-    "mean": 0.048318,
-    "sd": 0.214529
+    "mean": 0.03144,
+    "sd": 0.174534
    },
    "binary": true
   },
@@ -253,8 +700,8 @@
     "median": 0.0,
     "p75": 1.0,
     "max": 1.0,
-    "mean": 0.396894,
-    "sd": 0.489465
+    "mean": 0.414807,
+    "sd": 0.492772
    },
    "binary": true
   },
@@ -270,8 +717,8 @@
     "median": 1.0,
     "p75": 1.0,
     "max": 1.0,
-    "mean": 0.603106,
-    "sd": 0.489465
+    "mean": 0.585193,
+    "sd": 0.492772
    },
    "binary": true
   },
@@ -287,25 +734,41 @@
     "median": 0.0,
     "p75": 0.0,
     "max": 1.0,
-    "mean": 0.176877,
-    "sd": 0.381729
+    "mean": 0.110886,
+    "sd": 0.314044
    },
    "binary": true
+  },
+  {
+   "name": "no_of_raters",
+   "normalized": "no_of_raters",
+   "dtype": "float64",
+   "n_missing": 20,
+   "n_unique": 72,
+   "stats": {
+    "min": 1.0,
+    "p25": 1.0,
+    "median": 5.0,
+    "p75": 25.0,
+    "max": 268.0,
+    "mean": 44.59962,
+    "sd": 88.171448
+   }
   },
   {
    "name": "number_of_raters",
    "normalized": "number_of_raters",
    "dtype": "float64",
-   "n_missing": 0,
-   "n_unique": 26,
+   "n_missing": 20,
+   "n_unique": 72,
    "stats": {
     "min": 0.0,
     "p25": 0.0,
-    "median": 1.386294,
-    "p75": 3.135494,
-    "max": 4.442651,
-    "mean": 1.852068,
-    "sd": 1.523115
+    "median": 1.609438,
+    "p75": 3.218876,
+    "max": 5.590987,
+    "mean": 1.932089,
+    "sd": 1.953679
    }
   },
   {
@@ -320,8 +783,8 @@
     "median": 1.0,
     "p75": 1.0,
     "max": 1.0,
-    "mean": 0.593615,
-    "sd": 0.49137
+    "mean": 0.511494,
+    "sd": 0.499952
    },
    "binary": true
   },
@@ -337,8 +800,8 @@
     "median": 0.0,
     "p75": 0.0,
     "max": 1.0,
-    "mean": 0.163072,
-    "sd": 0.36959
+    "mean": 0.148073,
+    "sd": 0.355232
    },
    "binary": true
   },
@@ -354,8 +817,8 @@
     "median": 0.0,
     "p75": 0.0,
     "max": 1.0,
-    "mean": 0.119931,
-    "sd": 0.325021
+    "mean": 0.104462,
+    "sd": 0.305911
    },
    "binary": true
   },
@@ -371,8 +834,8 @@
     "median": 0.0,
     "p75": 0.0,
     "max": 1.0,
-    "mean": 0.028473,
-    "sd": 0.166391
+    "mean": 0.006761,
+    "sd": 0.081963
    },
    "binary": true
   },
@@ -388,8 +851,8 @@
     "median": 0.0,
     "p75": 0.0,
     "max": 1.0,
-    "mean": 0.031924,
-    "sd": 0.175874
+    "mean": 0.107843,
+    "sd": 0.310235
    },
    "binary": true
   },
@@ -405,16 +868,28 @@
     "median": 0.0,
     "p75": 0.0,
     "max": 1.0,
-    "mean": 0.062985,
-    "sd": 0.243041
+    "mean": 0.121366,
+    "sd": 0.326607
    },
    "binary": true
   },
   {
+   "name": "subjects_gender",
+   "normalized": "subjects_gender",
+   "dtype": "str",
+   "n_missing": 4,
+   "n_unique": 3,
+   "top_values": [
+    "both",
+    "female",
+    "male"
+   ]
+  },
+  {
    "name": "male_subjects",
    "normalized": "male_subjects",
-   "dtype": "int64",
-   "n_missing": 0,
+   "dtype": "float64",
+   "n_missing": 4,
    "n_unique": 2,
    "stats": {
     "min": 0.0,
@@ -422,16 +897,16 @@
     "median": 0.0,
     "p75": 1.0,
     "max": 1.0,
-    "mean": 0.323555,
-    "sd": 0.468034
+    "mean": 0.287407,
+    "sd": 0.45263
    },
    "binary": true
   },
   {
    "name": "female_subjects",
    "normalized": "female_subjects",
-   "dtype": "int64",
-   "n_missing": 0,
+   "dtype": "float64",
+   "n_missing": 4,
    "n_unique": 2,
    "stats": {
     "min": 0.0,
@@ -439,16 +914,16 @@
     "median": 0.0,
     "p75": 1.0,
     "max": 1.0,
-    "mean": 0.385677,
-    "sd": 0.486965
+    "mean": 0.297224,
+    "sd": 0.457113
    },
    "binary": true
   },
   {
    "name": "mix_gender_subjects",
    "normalized": "mix_gender_subjects",
-   "dtype": "int64",
-   "n_missing": 0,
+   "dtype": "float64",
+   "n_missing": 4,
    "n_unique": 2,
    "stats": {
     "min": 0.0,
@@ -456,8 +931,73 @@
     "median": 0.0,
     "p75": 1.0,
     "max": 1.0,
-    "mean": 0.290768,
-    "sd": 0.454313
+    "mean": 0.415369,
+    "sd": 0.492869
+   },
+   "binary": true
+  },
+  {
+   "name": "subjects_race",
+   "normalized": "subjects_race",
+   "dtype": "str",
+   "n_missing": 246,
+   "n_unique": 56,
+   "top_values": [
+    "mixed",
+    "white",
+    "Asian",
+    "mixed (probably mestizo-majority Chilean population; not reported by the study)",
+    "mixed (Table 1 p.80: White 54.29, Black 21.13, Latino 15.56, Asian/PI 6.49, Native American 2.53 per cent)"
+   ]
+  },
+  {
+   "name": "caucasian_subjects",
+   "normalized": "caucasian_subjects",
+   "dtype": "float64",
+   "n_missing": 210,
+   "n_unique": 2,
+   "stats": {
+    "min": 0.0,
+    "p25": 0.0,
+    "median": 0.0,
+    "p75": 0.0,
+    "max": 1.0,
+    "mean": 0.19214,
+    "sd": 0.394054
+   },
+   "binary": true
+  },
+  {
+   "name": "ethnic_subjects",
+   "normalized": "ethnic_subjects",
+   "dtype": "float64",
+   "n_missing": 210,
+   "n_unique": 2,
+   "stats": {
+    "min": 0.0,
+    "p25": 0.0,
+    "median": 0.0,
+    "p75": 0.0,
+    "max": 1.0,
+    "mean": 0.165575,
+    "sd": 0.371766
+   },
+   "binary": true
+  },
+  {
+   "name": "mix_race_subjects",
+   "normalized": "mix_race_subjects",
+   "dtype": "float64",
+   "n_missing": 210,
+   "n_unique": 2,
+   "stats": {
+    "min": 0.0,
+    "p25": 0.0,
+    "median": 1.0,
+    "p75": 1.0,
+    "max": 1.0,
+    "mean": 0.642285,
+    "sd": 0.479415
    },
    "binary": true
   },
@@ -465,16 +1005,32 @@
    "name": "age_subject",
    "normalized": "age_subject",
    "dtype": "float64",
-   "n_missing": 0,
-   "n_unique": 86,
+   "n_missing": 530,
+   "n_unique": 192,
    "stats": {
-    "min": 1.94591,
-    "p25": 3.173878,
-    "median": 3.417727,
-    "p75": 3.760735,
+    "min": 7.5,
+    "p25": 25.84,
+    "median": 29.2,
+    "p75": 41.5,
+    "max": 61.0,
+    "mean": 32.899824,
+    "sd": 11.608359
+   }
+  },
+  {
+   "name": "subjects_age",
+   "normalized": "subjects_age",
+   "dtype": "float64",
+   "n_missing": 530,
+   "n_unique": 192,
+   "stats": {
+    "min": 2.014903,
+    "p25": 3.251924,
+    "median": 3.374169,
+    "p75": 3.725693,
     "max": 4.110874,
-    "mean": 3.404672,
-    "sd": 0.453484
+    "mean": 3.423555,
+    "sd": 0.391537
    }
   },
   {
@@ -489,8 +1045,8 @@
     "median": 0.0,
     "p75": 1.0,
     "max": 1.0,
-    "mean": 0.289042,
-    "sd": 0.453513
+    "mean": 0.275186,
+    "sd": 0.446683
    },
    "binary": true
   },
@@ -506,42 +1062,8 @@
     "median": 0.0,
     "p75": 0.0,
     "max": 1.0,
-    "mean": 0.047455,
-    "sd": 0.212701
-   },
-   "binary": true
-  },
-  {
-   "name": "other_dressy_occupations",
-   "normalized": "other_dressy_occupations",
-   "dtype": "int64",
-   "n_missing": 0,
-   "n_unique": 2,
-   "stats": {
-    "min": 0.0,
-    "p25": 0.0,
-    "median": 0.0,
-    "p75": 0.0,
-    "max": 1.0,
-    "mean": 0.119068,
-    "sd": 0.324009
-   },
-   "binary": true
-  },
-  {
-   "name": "non_dressy_occupation",
-   "normalized": "non_dressy_occupation",
-   "dtype": "int64",
-   "n_missing": 0,
-   "n_unique": 2,
-   "stats": {
-    "min": 0.0,
-    "p25": 1.0,
-    "median": 1.0,
-    "p75": 1.0,
-    "max": 1.0,
-    "mean": 0.833477,
-    "sd": 0.37271
+    "mean": 0.018594,
+    "sd": 0.135108
    },
    "binary": true
   },
@@ -553,12 +1075,12 @@
    "n_unique": 2,
    "stats": {
     "min": 0.0,
-    "p25": 1.0,
+    "p25": 0.0,
     "median": 1.0,
     "p75": 1.0,
     "max": 1.0,
-    "mean": 0.754098,
-    "sd": 0.430806
+    "mean": 0.73428,
+    "sd": 0.441791
    },
    "binary": true
   },
@@ -572,12 +1094,244 @@
     "min": 0.0,
     "p25": 0.0,
     "median": 0.0,
-    "p75": 0.0,
+    "p75": 1.0,
     "max": 1.0,
-    "mean": 0.245902,
-    "sd": 0.430806
+    "mean": 0.26572,
+    "sd": 0.441791
    },
    "binary": true
+  },
+  {
+   "name": "raters_gender",
+   "normalized": "raters_gender",
+   "dtype": "str",
+   "n_missing": 401,
+   "n_unique": 4,
+   "top_values": [
+    "both",
+    "software",
+    "female",
+    "male"
+   ]
+  },
+  {
+   "name": "gender_pairing",
+   "normalized": "gender_pairing",
+   "dtype": "float64",
+   "n_missing": 876,
+   "n_unique": 2,
+   "stats": {
+    "min": 0.0,
+    "p25": 0.0,
+    "median": 0.0,
+    "p75": 0.0,
+    "max": 1.0,
+    "mean": 0.021614,
+    "sd": 0.145454
+   },
+   "binary": true
+  },
+  {
+   "name": "occupation",
+   "normalized": "occupation",
+   "dtype": "str",
+   "n_missing": 0,
+   "n_unique": 110,
+   "top_values": [
+    "general",
+    "students",
+    "general population (young adult workers, all occupations)",
+    "politicians",
+    "general population (full-time workers age 24-33)"
+   ]
+  },
+  {
+   "name": "industry",
+   "normalized": "industry",
+   "dtype": "str",
+   "n_missing": 0,
+   "n_unique": 67,
+   "top_values": [
+    "multiple industries",
+    "education",
+    "all industries",
+    "political office",
+    "higher education"
+   ]
+  },
+  {
+   "name": "codes",
+   "normalized": "codes",
+   "dtype": "str",
+   "n_missing": 0,
+   "n_unique": 66,
+   "top_values": [
+    "00-0000 x 99-9999",
+    "11-1031 x 921120",
+    "00-0000 x 611110",
+    "00-0000 x 611310",
+    "25-1000 x 611310"
+   ]
+  },
+  {
+   "name": "note_occupation",
+   "normalized": "note_occupation",
+   "dtype": "str",
+   "n_missing": 0,
+   "n_unique": 336,
+   "top_values": [
+    "Nationally representative Add Health respondents working full-time (>=35 h/week) at Wave IV, ages 24-33 (p.6); no occupation restriction. General-population codes.",
+    "The subjects are commercial-engineering graduates (ingenieria comercial) of an anonymised Chilean university, cohorts 1978 to 1998, taken from a purpose-built graduate tracer survey rather than CASEN or any other named public survey. The frame has 505 graduates, of whom 462 have graduation photographs (231 women and 231 men) and about 357 have wage data. Eight observers rated all 462 photographs, so each subject has eight raters.",
+    "Nationally representative US young adults (Add Health Wave IV, 2007-08), aged 24-32, employed across all occupations; N=13,443 with complete data.",
+    "The subjects are nationally representative US young adults (Add Health Wave 3, 2001-02), aged 18 to 28, not in school and working at least 20 hours per week in their main job, in all occupations. The codes are 00-0000 and 99-9999 (all industries), as in Add Health wage studies such as Zhang (2015). The high-skilled indicator is 0: mean age 22, 48.0 per cent with a high-school degree only, 25.9 per cent some college, 15.7 per cent a college degree (Table 3, p.235).",
+    "Chinese school students, primary through senior high, from the CFPS 2018 wave. Table 1 (printed 91): N 2,526, age mean 14 (SD 2.69, min 9, max 24); footnote 2 (printed 90) restricts the sample to school students under 25. The rated subjects are the students themselves and the outcome is their own examination rank, - the labour market appears in the paper only as motivation and in a concluding speculation, never as an estimated outcome."
+   ]
+  },
+  {
+   "name": "facing_customer",
+   "normalized": "facing_customer",
+   "dtype": "float64",
+   "n_missing": 0,
+   "n_unique": 3,
+   "stats": {
+    "min": 0.0,
+    "p25": 0.5,
+    "median": 0.5,
+    "p75": 1.0,
+    "max": 1.0,
+    "mean": 0.5524,
+    "sd": 0.371398
+   }
+  },
+  {
+   "name": "interaction_intensity",
+   "normalized": "interaction_intensity",
+   "dtype": "float64",
+   "n_missing": 0,
+   "n_unique": 19,
+   "stats": {
+    "min": 0.05,
+    "p25": 0.45,
+    "median": 0.65,
+    "p75": 0.8,
+    "max": 0.95,
+    "mean": 0.637383,
+    "sd": 0.201406
+   }
+  },
+  {
+   "name": "interaction_intensity_dummy",
+   "normalized": "interaction_intensity_dummy",
+   "dtype": "str",
+   "n_missing": 0,
+   "n_unique": 3,
+   "top_values": [
+    "medium",
+    "high",
+    "low"
+   ]
+  },
+  {
+   "name": "note_interaction_intensity",
+   "normalized": "note_interaction_intensity",
+   "dtype": "str",
+   "n_missing": 0,
+   "n_unique": 239,
+   "top_values": [
+    "The sample is a general-population pooled sample of full-time workers. Interaction intensity is 0.45, medium, the value used for general-population samples.",
+    "The sample is the whole young-adult workforce, so some jobs are intensely interpersonal and others are not. The pooled value is therefore a mid-range value for a general-population sample. Interaction intensity is 0.45 (medium) and customer contact is 0.5. These are the same values as in the other Add Health general-population wage studies: Zhang (2015), von Bose (2013), Converse et al. (2016) and Kanazawa (2025).",
+    "business graduates (ingenier\u00eda comercial) are spread across occupations and sectors, with the sector split (self-employed / dependent / public / private) entering as sample partitions rather than controls. No single occupational contact profile applies.",
+    "Interaction intensity is 0.45 (medium) and customer contact is 0.5, the same as in the other Add Health general-population wage studies: Zhang (2015), von Bose (2013), Converse et al. (2016) and Kanazawa (2025). The sample is the whole young-adult workforce, so some jobs are intensely interpersonal and others are not. The single pooled value is the mid-range value for a general-population sample and applies to all rows.",
+    "School students in classroom instruction have dense, sustained interaction with teachers and classmates throughout the school day. No client or customer is served, so customer contact is 0 and the output is the student's own examination performance rather than a service delivered to anyone. Interaction intensity is 0.8 (high), the same value as French et al. (2009), which studies US high-school students and is the paper this study builds on, and as Lerner & Lerner (1977), Chen et al. (2019) and Xie et al. (2023)."
+   ]
+  },
+  {
+   "name": "productivity_variable",
+   "normalized": "productivity_variable",
+   "dtype": "str",
+   "n_missing": 0,
+   "n_unique": 345,
+   "top_values": [
+    "Natural log of hourly wage (Wave IV; $2.15-$100/h full-time workers)",
+    "Own log hourly wage (Logaritmo del Ingreso por hora). Annex definition, printed p.30: \"Variable continua que indica el logaritmo natural del salario por hora del individuo\" - the individual\u2019s own wage; no household variable exists in the paper.",
+    "ln(hourly earnings)",
+    "ln(self-reported personal income before taxes), Wave IV",
+    "ln(hourly wage at current job): natural log of the respondent's own hourly wage at the main job, where the respondent works the most hours, Add Health Wave 3 (2001/2002 dollars). About 75 per cent of employed respondents report an hourly wage directly; for the rest it is built from the rate of pay per pay period and usual weekly hours (p.232)."
+   ]
+  },
+  {
+   "name": "output_measurability",
+   "normalized": "output_measurability",
+   "dtype": "float64",
+   "n_missing": 0,
+   "n_unique": 15,
+   "stats": {
+    "min": 0.2,
+    "p25": 0.7,
+    "median": 0.75,
+    "p75": 0.8,
+    "max": 1.0,
+    "mean": 0.728026,
+    "sd": 0.147269
+   }
+  },
+  {
+   "name": "output_measurability_dummy",
+   "normalized": "output_measurability_dummy",
+   "dtype": "str",
+   "n_missing": 0,
+   "n_unique": 3,
+   "top_values": [
+    "high",
+    "medium",
+    "low"
+   ]
+  },
+  {
+   "name": "note_output_measurability",
+   "normalized": "note_output_measurability",
+   "dtype": "str",
+   "n_missing": 0,
+   "n_unique": 268,
+   "top_values": [
+    "Output measurability is 0.75, the same value as Fletcher (2009), which studies Add Health hourly earnings. The score refers to the measurability of the outcome, not of the occupation.",
+    "The outcome is the subject's own hourly wage from a graduate tracer survey. It is a self-reported monetary figure. Output measurability is 0.75, the standard score for an earnings measure.",
+    "The outcome is the natural log of the respondent's self-reported personal income before taxes in Wave IV of Add Health, measured as an interval or ratio variable (p.71). Income is a dollar amount reported by the respondent, not an employer record. It reflects hours worked, occupation and pay scales as well as individual output. Output measurability is 0.75 (high).",
+    "Output measurability is 0.75 (high). The outcome is the worker's own hourly wage. It is a directly reported rate of pay from the respondent's main job rather than an employer record, and about 25 per cent of the values are constructed from pay-period pay and usual weekly hours (p.232), which argues against a higher value. The same value, 0.75, is used for Add Health wage studies such as Zhang (2015) and Fletcher (2009).",
+    "The outcome is the student's own report of which of five bands their examination rank falls into. It is self-reported rather than taken from school records, coarsened to five categories, and relative to the class or grade cohort, not an absolute score. Output measurability is 0.65 (medium). That is the same as Sparacino & Hansell (1979), which uses self-reported letter-grade averages."
+   ]
+  },
+  {
+   "name": "appearance_spending",
+   "normalized": "appearance_spending",
+   "dtype": "float64",
+   "n_missing": 0,
+   "n_unique": 127,
+   "stats": {
+    "min": 2.79616,
+    "p25": 6.025572,
+    "median": 6.642,
+    "p75": 7.398,
+    "max": 14.653874,
+    "mean": 7.058926,
+    "sd": 1.634111
+   }
+  },
+  {
+   "name": "gdp",
+   "normalized": "gdp",
+   "dtype": "float64",
+   "n_missing": 0,
+   "n_unique": 154,
+   "stats": {
+    "min": 3055.73,
+    "p25": 20923.48,
+    "median": 51626.48,
+    "p75": 58139.08,
+    "max": 76161.56,
+    "mean": 43126.64404,
+    "sd": 18279.179531
+   }
   },
   {
    "name": "panel_data",
@@ -587,12 +1341,12 @@
    "n_unique": 2,
    "stats": {
     "min": 0.0,
-    "p25": 1.0,
-    "median": 1.0,
+    "p25": 0.0,
+    "median": 0.0,
     "p75": 1.0,
     "max": 1.0,
-    "mean": 0.861087,
-    "sd": 0.346005
+    "mean": 0.272143,
+    "sd": 0.445139
    },
    "binary": true
   },
@@ -605,35 +1359,19 @@
    "stats": {
     "min": 0.0,
     "p25": 0.0,
-    "median": 0.0,
-    "p75": 0.0,
+    "median": 1.0,
+    "p75": 1.0,
     "max": 1.0,
-    "mean": 0.138913,
-    "sd": 0.346005
+    "mean": 0.727857,
+    "sd": 0.445139
    },
    "binary": true
   },
   {
-   "name": "data_year",
-   "normalized": "data_year",
-   "dtype": "float64",
-   "n_missing": 0,
-   "n_unique": 44,
-   "stats": {
-    "min": 0.0,
-    "p25": 3.332205,
-    "median": 3.496508,
-    "p75": 3.650658,
-    "max": 3.931826,
-    "mean": 3.33672,
-    "sd": 0.608971
-   }
-  },
-  {
    "name": "ols_method",
    "normalized": "ols_method",
-   "dtype": "int64",
-   "n_missing": 0,
+   "dtype": "float64",
+   "n_missing": 111,
    "n_unique": 2,
    "stats": {
     "min": 0.0,
@@ -641,16 +1379,16 @@
     "median": 1.0,
     "p75": 1.0,
     "max": 1.0,
-    "mean": 0.77912,
-    "sd": 0.415019
+    "mean": 0.841939,
+    "sd": 0.364862
    },
    "binary": true
   },
   {
    "name": "iv_method",
    "normalized": "iv_method",
-   "dtype": "int64",
-   "n_missing": 0,
+   "dtype": "float64",
+   "n_missing": 111,
    "n_unique": 2,
    "stats": {
     "min": 0.0,
@@ -658,16 +1396,16 @@
     "median": 0.0,
     "p75": 0.0,
     "max": 1.0,
-    "mean": 0.071613,
-    "sd": 0.257958
+    "mean": 0.038637,
+    "sd": 0.192763
    },
    "binary": true
   },
   {
    "name": "quasi_experimental_method",
    "normalized": "quasi_experimental_method",
-   "dtype": "int64",
-   "n_missing": 0,
+   "dtype": "float64",
+   "n_missing": 111,
    "n_unique": 2,
    "stats": {
     "min": 0.0,
@@ -675,16 +1413,16 @@
     "median": 0.0,
     "p75": 0.0,
     "max": 1.0,
-    "mean": 0.010354,
-    "sd": 0.101269
+    "mean": 0.002107,
+    "sd": 0.045867
    },
    "binary": true
   },
   {
    "name": "other_method",
    "normalized": "other_method",
-   "dtype": "int64",
-   "n_missing": 0,
+   "dtype": "float64",
+   "n_missing": 111,
    "n_unique": 2,
    "stats": {
     "min": 0.0,
@@ -692,16 +1430,16 @@
     "median": 0.0,
     "p75": 0.0,
     "max": 1.0,
-    "mean": 0.138913,
-    "sd": 0.346005
+    "mean": 0.117316,
+    "sd": 0.321854
    },
    "binary": true
   },
   {
    "name": "ageexp_control",
    "normalized": "ageexp_control",
-   "dtype": "int64",
-   "n_missing": 0,
+   "dtype": "float64",
+   "n_missing": 5,
    "n_unique": 2,
    "stats": {
     "min": 0.0,
@@ -709,16 +1447,16 @@
     "median": 1.0,
     "p75": 1.0,
     "max": 1.0,
-    "mean": 0.875755,
-    "sd": 0.330003
+    "mean": 0.797494,
+    "sd": 0.401935
    },
    "binary": true
   },
   {
    "name": "education_control",
    "normalized": "education_control",
-   "dtype": "int64",
-   "n_missing": 0,
+   "dtype": "float64",
+   "n_missing": 5,
    "n_unique": 2,
    "stats": {
     "min": 0.0,
@@ -726,33 +1464,16 @@
     "median": 1.0,
     "p75": 1.0,
     "max": 1.0,
-    "mean": 0.66264,
-    "sd": 0.473013
+    "mean": 0.542161,
+    "sd": 0.498304
    },
    "binary": true
   },
   {
    "name": "ethnicity_control",
    "normalized": "ethnicity_control",
-   "dtype": "int64",
-   "n_missing": 0,
-   "n_unique": 2,
-   "stats": {
-    "min": 0.0,
-    "p25": 0.0,
-    "median": 1.0,
-    "p75": 1.0,
-    "max": 1.0,
-    "mean": 0.547023,
-    "sd": 0.497999
-   },
-   "binary": true
-  },
-  {
-   "name": "cognitive_skill_control",
-   "normalized": "cognitive_skill_control",
-   "dtype": "int64",
-   "n_missing": 0,
+   "dtype": "float64",
+   "n_missing": 5,
    "n_unique": 2,
    "stats": {
     "min": 0.0,
@@ -760,14 +1481,65 @@
     "median": 0.0,
     "p75": 1.0,
     "max": 1.0,
-    "mean": 0.383952,
-    "sd": 0.486556
+    "mean": 0.433119,
+    "sd": 0.495591
+   },
+   "binary": true
+  },
+  {
+   "name": "cognitive_skill_control",
+   "normalized": "cognitive_skill_control",
+   "dtype": "float64",
+   "n_missing": 5,
+   "n_unique": 2,
+   "stats": {
+    "min": 0.0,
+    "p25": 0.0,
+    "median": 0.0,
+    "p75": 1.0,
+    "max": 1.0,
+    "mean": 0.275991,
+    "sd": 0.447088
    },
    "binary": true
   },
   {
    "name": "noncognitive_skill_control",
    "normalized": "noncognitive_skill_control",
+   "dtype": "float64",
+   "n_missing": 5,
+   "n_unique": 2,
+   "stats": {
+    "min": 0.0,
+    "p25": 0.0,
+    "median": 0.0,
+    "p75": 1.0,
+    "max": 1.0,
+    "mean": 0.26854,
+    "sd": 0.443275
+   },
+   "binary": true
+  },
+  {
+   "name": "physicality_control",
+   "normalized": "physicality_control",
+   "dtype": "float64",
+   "n_missing": 5,
+   "n_unique": 2,
+   "stats": {
+    "min": 0.0,
+    "p25": 0.0,
+    "median": 0.0,
+    "p75": 1.0,
+    "max": 1.0,
+    "mean": 0.281747,
+    "sd": 0.449927
+   },
+   "binary": true
+  },
+  {
+   "name": "ability_perceived",
+   "normalized": "ability_perceived",
    "dtype": "int64",
    "n_missing": 0,
    "n_unique": 2,
@@ -777,14 +1549,14 @@
     "median": 0.0,
     "p75": 0.0,
     "max": 1.0,
-    "mean": 0.210526,
-    "sd": 0.407858
+    "mean": 0.080798,
+    "sd": 0.27257
    },
    "binary": true
   },
   {
-   "name": "physicality_control",
-   "normalized": "physicality_control",
+   "name": "cognitive_measured",
+   "normalized": "cognitive_measured",
    "dtype": "int64",
    "n_missing": 0,
    "n_unique": 2,
@@ -792,30 +1564,12 @@
     "min": 0.0,
     "p25": 0.0,
     "median": 0.0,
-    "p75": 1.0,
+    "p75": 0.0,
     "max": 1.0,
-    "mean": 0.267472,
-    "sd": 0.442832
+    "mean": 0.194726,
+    "sd": 0.396057
    },
    "binary": true
-  },
-  {
-   "name": "publication_year",
-   "normalized": "publication_year",
-   "dtype": "float64",
-   "n_missing": 0,
-   "n_unique": 22,
-   "inferred_role": "pub_year",
-   "inferred_role_confidence": "name-match only, not verified",
-   "stats": {
-    "min": 0.0,
-    "p25": 2.772589,
-    "median": 3.044522,
-    "p75": 3.258097,
-    "max": 3.401197,
-    "mean": 2.82782,
-    "sd": 0.744486
-   }
   },
   {
    "name": "published_study",
@@ -829,25 +1583,8 @@
     "median": 1.0,
     "p75": 1.0,
     "max": 1.0,
-    "mean": 0.886109,
-    "sd": 0.317816
-   },
-   "binary": true
-  },
-  {
-   "name": "high_quality",
-   "normalized": "high_quality",
-   "dtype": "int64",
-   "n_missing": 0,
-   "n_unique": 2,
-   "stats": {
-    "min": 0.0,
-    "p25": 0.0,
-    "median": 0.0,
-    "p75": 0.0,
-    "max": 1.0,
-    "mean": 0.130285,
-    "sd": 0.336762
+    "mean": 0.769439,
+    "sd": 0.421263
    },
    "binary": true
   },
@@ -856,15 +1593,31 @@
    "normalized": "impact_factor",
    "dtype": "float64",
    "n_missing": 0,
-   "n_unique": 37,
+   "n_unique": 65,
    "stats": {
     "min": 0.0,
-    "p25": 0.905,
-    "median": 2.083,
-    "p75": 4.179,
-    "max": 12.082,
-    "mean": 2.88007,
-    "sd": 2.819603
+    "p25": 0.0,
+    "median": 1.6,
+    "p75": 2.8,
+    "max": 47.3,
+    "mean": 2.535059,
+    "sd": 3.450596
+   }
+  },
+  {
+   "name": "tot_citations",
+   "normalized": "tot_citations",
+   "dtype": "int64",
+   "n_missing": 0,
+   "n_unique": 110,
+   "stats": {
+    "min": 0.0,
+    "p25": 2.0,
+    "median": 21.0,
+    "p75": 66.0,
+    "max": 2534.0,
+    "mean": 112.395199,
+    "sd": 350.191648
    }
   },
   {
@@ -872,80 +1625,65 @@
    "normalized": "citations",
    "dtype": "float64",
    "n_missing": 0,
-   "n_unique": 53,
+   "n_unique": 146,
    "stats": {
     "min": 0.0,
-    "p25": 0.693147,
-    "median": 1.236763,
-    "p75": 1.981001,
-    "max": 4.060443,
-    "mean": 1.416659,
-    "sd": 1.062588
+    "p25": 0.274437,
+    "median": 1.299283,
+    "p75": 1.918759,
+    "max": 4.736597,
+    "mean": 1.322207,
+    "sd": 1.052286
    }
   },
   {
-   "name": "interrater_pairwise",
-   "normalized": "interrater_pairwise",
+   "name": "publication_year",
+   "normalized": "publication_year",
    "dtype": "float64",
-   "n_missing": 870,
-   "n_unique": 21,
-   "stats": {
-    "min": 0.373,
-    "p25": 0.47,
-    "median": 0.5,
-    "p75": 0.62175,
-    "max": 0.971,
-    "mean": 0.567068,
-    "sd": 0.149387
-   }
-  },
-  {
-   "name": "pubyear",
-   "normalized": "pubyear",
-   "dtype": "int64",
    "n_missing": 0,
-   "n_unique": 23,
+   "n_unique": 42,
    "inferred_role": "pub_year",
    "inferred_role_confidence": "name-match only, not verified",
    "stats": {
-    "min": 1981.0,
-    "p25": 2009.0,
-    "median": 2014.0,
-    "p75": 2019.0,
-    "max": 2023.0,
-    "mean": 2012.738568,
-    "sd": 7.661885
+    "min": 0.0,
+    "p25": 4.369448,
+    "median": 4.430817,
+    "p75": 4.49981,
+    "max": 4.543295,
+    "mean": 4.40486,
+    "sd": 0.228917
    }
   },
   {
-   "name": "datyear",
-   "normalized": "datyear",
-   "dtype": "float64",
-   "n_missing": 0,
-   "n_unique": 44,
-   "stats": {
-    "min": 1971.0,
-    "p25": 1998.0,
-    "median": 2003.0,
-    "p75": 2008.5,
-    "max": 2021.0,
-    "mean": 2001.615186,
-    "sd": 10.806896
-   }
-  },
-  {
-   "name": "reference",
-   "normalized": "reference",
+   "name": "reason_for_split",
+   "normalized": "reason_for_split",
    "dtype": "str",
    "n_missing": 0,
-   "n_unique": 67,
+   "n_unique": 15,
    "top_values": [
-    "Clark, C. & D.M. Walker (2009): Does adolescent attractiveness matter? Academic performance, college attendance, and criminal & delinquent behavior. Southern Business & Economic Journal 32(3-4): pp. 57-78.",
-    "Harper, B. (2000): Beauty, Stature and the Labour Market: A British Cohort Study. Oxford Bulletin of Economics and Statistics 62(s1): pp. 771-800.",
-    "Hamermesh, D. S. & J.E. Biddle (1994):Beauty and the Labor Market. American Economic Review 84(5): pp. 1174-1194.",
-    "Kanazawa, S. & M. Still (2018): Is There Really a Beauty Premium or an Ugliness Penalty on Earnings? Journal of Business and Psychology 33: pp. 249-262.",
-    "Malik, N., Singh, P.V., Srinivasan, K. & D. Lee (2022): A Dynamic Analysis of Beauty Premium. Marketing Science (forthcoming)."
+    "different gender subsample",
+    "different beauty category (vs. the same reference group)",
+    "different subsample (recovered from an interaction term)",
+    "alternative model specification",
+    "different measure of beauty"
    ]
+  },
+  {
+   "name": "old_dataset",
+   "normalized": "old_dataset",
+   "dtype": "int64",
+   "n_missing": 0,
+   "n_unique": 2,
+   "stats": {
+    "min": 0.0,
+    "p25": 0.0,
+    "median": 0.0,
+    "p75": 1.0,
+    "max": 1.0,
+    "mean": 0.372549,
+    "sd": 0.483565
+   },
+   "binary": true
   }
  ]
 }

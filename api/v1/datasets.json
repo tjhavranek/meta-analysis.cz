@@ -2,7 +2,7 @@
  "name": "meta-analysis.cz data API",
  "version": "1.0.0",
  "api_version": "1.0.0",
- "data_version": "2.1.0",
+ "data_version": "2.2.0",
  "version_note": "version and api_version describe this INTERFACE. data_version describes the harmonised table, and is what croissant.json reports. They move independently.",
  "description": "Estimate-level datasets from meta-analyses in economics and the social sciences, with the hand-coded study characteristics collected for each paper.",
  "license": {
@@ -14,11 +14,11 @@
   "machine_readable": true
  },
  "cite_as": "Havranek, T. and Z. Irsova (2026). meta-analysis.cz: harmonised estimate-level data from meta-analyses in economics. Zenodo. https://doi.org/10.5281/zenodo.21773678",
- "doi": "10.5281/zenodo.22971345",
- "doi_url": "https://doi.org/10.5281/zenodo.22971345",
+ "doi": null,
+ "doi_url": null,
  "concept_doi": "10.5281/zenodo.21773678",
  "concept_doi_url": "https://doi.org/10.5281/zenodo.21773678",
- "doi_note": "Cite the CONCEPT DOI in prose - it always resolves to the newest version. Cite the version DOI in a replication package, where you need the exact files.",
+ "doi_note": "Cite the CONCEPT DOI: it always resolves to the newest archived version. This table, 2.2.0, is not yet deposited, so it has no version DOI and the newest deposit is the previous version. A replication package needing these exact files should cite the concept DOI and record the date.",
  "endpoints": {
   "datasets": "https://meta-analysis.cz/api/v1/datasets.json",
   "codebook": "https://meta-analysis.cz/api/v1/codebooks/{id}.json",
@@ -30,19 +30,19 @@
  },
  "counts": {
   "datasets": 47,
-  "rows_in_source_files": 67685,
-  "estimates_in_analysis_samples": 58484,
-  "estimates_in_paper_samples": 49743,
-  "rows_carried": 52879,
-  "estimates_in_harmonised_table": 52879,
+  "rows_in_source_files": 69484,
+  "estimates_in_analysis_samples": 60283,
+  "estimates_in_paper_samples": 51542,
+  "rows_carried": 54678,
+  "estimates_in_harmonised_table": 54678,
   "literatures_in_harmonised_table": 43,
   "in_harmonised_table": 43,
   "counts_explained": "rows_in_source_files counts every row of the 47 converted files. estimates_in_analysis_samples applies each paper's own filters where its replication code defines them as a row filter on the stored scale, and otherwise keeps the rows carrying a usable standard error; it is what the catalogue table shows. estimates_in_harmonised_table additionally drops literatures that duplicate another exactly, overlap one already included, or lack per-estimate precision."
  },
  "harmonised_table": {
-  "version": "2.1.0",
+  "version": "2.2.0",
   "status": "stable",
-  "n_rows": 52879,
+  "n_rows": 54678,
   "n_literatures": 43,
   "columns": [
    "dataset",
@@ -362,25 +362,26 @@
    "id": "beauty",
    "paper": {
     "title": "Meta-Analysis of Field Studies on Beauty and Professional Success",
-    "page_title": "Beauty and Professional Success: A Meta-Analysis",
+    "page_title": "Meta-Analysis of Field Studies on Beauty and Professional Success",
     "literature": "Beauty and Professional Success",
     "authors": [
      "Zuzana Irsova",
      "Tomas Havranek",
      "Kseniya Bortnikova",
+     "Martina Luskova",
      "Frantisek Bartos"
     ],
-    "year": 2025,
+    "year": 2026,
     "journal": null,
     "doi": null,
     "url": "https://meta-analysis.cz/beauty/"
    },
-   "description": "A meta-analysis of 1,159 estimates: the beauty premium in earnings and productivity is small once publication bias and cognitive ability are addressed.",
-   "n_estimates": 1159,
-   "n_variables": 56,
-   "n_estimates_in_literature": 1159,
-   "source_file": "https://meta-analysis.cz/beauty/beauty.xlsx",
-   "source_member": null,
+   "description": "Across 2,213 premium estimates in 138 studies, the occupation-weighted beauty premium in earnings and productivity outside sex work is 1.7% (95% CI −1.0% to 4.4%) with a control for measured cognitive ability. The reported premium is about 5%.",
+   "n_estimates": 2958,
+   "n_variables": 105,
+   "n_estimates_in_literature": 2958,
+   "source_file": "https://meta-analysis.cz/beauty/beauty_replication_007169c.zip",
+   "source_member": "beauty_replication/data/osf/beauty_dataset.xlsx",
    "source_sheet": "data",
    "files": {
     "parquet": "https://meta-analysis.cz/data/v1/beauty/beauty.parquet",
@@ -396,11 +397,11 @@
    },
    "effect_units": "percent",
    "direction_note": null,
-   "column_mapping_verified_by": "beauty.do line 390 runs the headline FAT-PET `ivreg2 premium_w se_premium_w, cluster(study_id)`, where premium_w/se_premium_w are winsorised copies built at line 69 by `foreach v in premium se_premium premium_sd se_premium_sd { winsor2 `v', suffix(_w) cuts(1 99) }`. The site's beauty.xlsx contains premium and se_premium but NOT premium_w/se_premium_w, so the raw pair is the only thing the source offers.",
+   "column_mapping_verified_by": "R/build.R add_samples uses finite premium and se_premium with a positive SE. analysis/10_headline.R fits the 2,213-row premium sample using separately winsorised copies. The deposited workbook keeps the untrimmed pairs. Its codebook identifies correlation and se_correlation as the separate correlation scale, used in the paper for all 2,958 estimates.",
    "in_harmonised_table": true,
    "reconciliation": {
-    "n_estimates_reported_in_paper": 1159,
-    "n_rows_in_harmonised_table": 1159,
+    "n_estimates_reported_in_paper": 2958,
+    "n_rows_in_harmonised_table": 2958,
     "note": "matches the paper exactly"
    },
    "excluded_from_harmonised_because": null,
@@ -412,9 +413,9 @@
    "rights_status": "cc-by-4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
    "rights_note": "CC BY 4.0. Free to use, adapt, and redistribute, including commercially and including as training data. The only condition is credit: cite the paper named in this entry.",
-   "max_precision_weight_share": 0.5126,
-   "audit_status": "code_traced",
-   "note": "The effect is the percentage increase in earnings or productivity per one-standard-deviation increase in rated beauty, in percentage points (8.91 means 8.91%). Beauty-PENALTY rows are pooled with premiums at their original sign in the main analysis; only a robustness variable flips them. excluded.xlsx is a PRISMA study-level screen -- those studies never entered beauty.xlsx, so it is not a row filter on this file."
+   "max_precision_weight_share": 0.3694,
+   "audit_status": "domain_reviewed",
+   "note": "The primary pair measures the percent difference in earnings or productivity per one standard deviation of beauty. The pooled table keeps the workbook values so its t-statistics reflect the original estimates and precision. The 745 rows without a premium pair enter on the correlation scale only. These rows include 54 studies that contribute only correlations."
   },
   {
    "id": "bma",
