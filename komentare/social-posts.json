@@ -727,5 +727,31 @@
   },
   "anchor": "2026-11-23",
   "text": "Tomáš měl na litomyšlském gymnáziu přednášku o tom, jestli umělá inteligence vezme mladým lidem práci a co se teď vyplatí studovat. Záznam má české i anglické titulky.\nhttps://lnkd.in/d-S9FH8b"
+ },
+ {
+  "date": "2026-12-07",
+  "datetime": "2026-12-07 06:26:51",
+  "url": "https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7535590633781202944",
+  "reshare_with_comment": false,
+  "lang": "en",
+  "images": [
+   "2026-12-07_beauty-premium.png"
+  ],
+  "image_size": [
+   [
+    1200,
+    1500
+   ]
+  ],
+  "image_alt": [
+   "Chart: How much does beauty pay? Not much. The average reported estimate of the beauty premium is about 5% per standard deviation of looks; after correcting for publication bias and controlling for measured cognitive ability it is 1.7% (95% CI -1.0% to +4.4%). Grey dots show 2,213 reported estimates. Sex work: 10.6% (95% CI +5.4% to +15.8%)."
+  ],
+  "comment_links": [
+   "https://meta-analysis.cz/beauty",
+   "https://doi.org/10.17605/OSF.IO/UVTYX"
+  ],
+  "slug": "2026-12-07-how-much-does-beauty-help-you-in-the-labor-market",
+  "anchor": "2026-12-07",
+  "text": "How much does beauty help you in the labor market? Not much, according to our meta-analysis of 2,958 estimates from 192 field studies.\n\nThe literature reports that good-looking people typically earn about 5% more than average-looking people. After correction for selective reporting and a control for cognitive ability, our best guess about the mean beauty premium shrinks to 1.7% (95% confidence interval −1.0 to 4.4).\n\nThe beauty premium remains large in sex work, where appearance is a direct input. Scientists and politicians seem to have relatively large beauty premiums in the raw data, but after correction their estimates are too imprecise to say much.\n\nThis is a pre-registered update of our 2025 meta-analysis, now with many more studies. It is my best meta-analysis so far. Links to the paper and replication package are in the first comment.\n\nJoint work with awesome co-authors František Bartoš (the Bayesian meta-analysis guru), Tomas Havranek, Kseniya Bortnikova, and Martina Lušková. They all did an amazing job on the revision.\n\nAnd by the way, Kseniya is on the job market!"
  }
 ]

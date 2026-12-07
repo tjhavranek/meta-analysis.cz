@@ -2,7 +2,7 @@
 
 > Publicistika Tomáše Havránka a Zuzany Havránkové: komentáře pro celostátní média, sloupky pro litomyšlskou Lilii, rozhovory, stanoviska poradce bankovní rady ČNB a kratší příspěvky ze sítí. Texty jsou zde archivovány v plném znění s odkazem na původní vydání.
 
-Publicistika: 252 položek a 29 kratších příspěvků ze sítí (281 záznamů celkem), 2009–2026. Plné znění každého textu je na uvedené adrese; zdrojový Markdown položek je v /komentare/src/ (příspěvky ze sítí zdrojový soubor nemají). Licence: CC BY 4.0, jako vše na meta-analysis.cz; u převzatých textů uveďte i původní vydání.
+Publicistika: 252 položek a 30 kratších příspěvků ze sítí (282 záznamů celkem), 2009–2026. Plné znění každého textu je na uvedené adrese; zdrojový Markdown položek je v /komentare/src/ (příspěvky ze sítí zdrojový soubor nemají). Licence: CC BY 4.0, jako vše na meta-analysis.cz; u převzatých textů uveďte i původní vydání.
 
 ## Celostátní komentáře
 
@@ -280,6 +280,7 @@ Columns and commentary written in English: policy pieces for VoxEU/CEPR and post
 
 Kratší příspěvky Zuzany Iršové Havránkové, publikované původně na LinkedIn, zde v plném znění. Každý má vlastní stránku a všechny jsou navíc pohromadě na https://meta-analysis.cz/komentare/posts/.
 
+- [How much does beauty help you in the labor market? Not much, according to our meta-analysis of 2,958…](https://meta-analysis.cz/komentare/posts/2026-12-07-how-much-does-beauty-help-you-in-the-labor-market/) — 2026-12-07
 - [Tomáš měl na litomyšlském gymnáziu přednášku o tom, jestli umělá inteligence vezme mladým lidem práci a co se…](https://meta-analysis.cz/komentare/posts/2026-11-23-prednaska-o-ai-na-litomyslskem-gymnaziu/) — 2026-11-23
 - [What is the optimal inflation rate? We have pre-printed a meta-analysis summarizing 777 estimates from 116…](https://meta-analysis.cz/komentare/posts/2026-11-12-what-is-the-optimal-inflation-rate/) — 2026-11-12
 - [If you are writing a bachelor's or master's thesis in economics, our new app can help.](https://meta-analysis.cz/komentare/posts/2026-10-07-an-app-for-your-economics-thesis/) — 2026-10-07
@@ -319,7 +320,7 @@ Kratší příspěvky Zuzany Iršové Havránkové, publikované původně na Li
 - [Google Scholar](https://scholar.google.com/citations?user=BF0BvBkAAAAJ)
 - [RePEc](https://ideas.repec.org/f/pha418.html)
 - [YouTube](https://www.youtube.com/@TomasHavranekCZ): autorův kanál s klipy z přednášek a krátkými videi
-- [Posts](https://meta-analysis.cz/komentare/posts/) — 29 short posts by Zuzana Irsova Havrankova, mostly English, in full
+- [Posts](https://meta-analysis.cz/komentare/posts/) — 30 short posts by Zuzana Irsova Havrankova, mostly English, in full
 - [RSS](https://meta-analysis.cz/komentare/feed.xml)
 - [Strojově čitelný index (JSON)](https://meta-analysis.cz/komentare/index.json)
 - [Všechny texty v jednom souboru](https://meta-analysis.cz/komentare/all.md)

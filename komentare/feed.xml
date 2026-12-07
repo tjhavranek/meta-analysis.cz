@@ -6,7 +6,17 @@
     <atom:link href="https://meta-analysis.cz/komentare/feed.xml" rel="self" type="application/rss+xml" />
     <description>Publicistika Tomáše Havránka a Zuzany Havránkové: komentáře pro celostátní média, sloupky pro litomyšlskou Lilii, rozhovory a kratší příspěvky ze sítí, v plném znění.</description>
     <language>cs</language>
-    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>How much does beauty help you in the labor market? Not much, according to our meta-analysis of 2,958…</title>
+      <link>https://meta-analysis.cz/komentare/posts/2026-12-07-how-much-does-beauty-help-you-in-the-labor-market/</link>
+      <guid isPermaLink="true">https://meta-analysis.cz/komentare/posts/2026-12-07-how-much-does-beauty-help-you-in-the-labor-market/</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Posts (ze sítí)</category>
+      <dc:language>en</dc:language>
+      <source url="https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7535590633781202944">LinkedIn</source>
+      <content:encoded><![CDATA[<p>How much does beauty help you in the labor market? Not much, according to our meta-analysis of 2,958 estimates from 192 field studies.</p><p>The literature reports that good-looking people typically earn about 5% more than average-looking people. After correction for selective reporting and a control for cognitive ability, our best guess about the mean beauty premium shrinks to 1.7% (95% confidence interval −1.0 to 4.4).</p><p>The beauty premium remains large in sex work, where appearance is a direct input. Scientists and politicians seem to have relatively large beauty premiums in the raw data, but after correction their estimates are too imprecise to say much.</p><p>This is a pre-registered update of our 2025 meta-analysis, now with many more studies. It is my best meta-analysis so far. Links to the paper and replication package are in the first comment.</p><p>Joint work with awesome co-authors František Bartoš (the Bayesian meta-analysis guru), Tomas Havranek, Kseniya Bortnikova, and Martina Lušková. They all did an amazing job on the revision.</p><p>And by the way, Kseniya is on the job market!</p>]]></content:encoded>
+    </item>
     <item>
       <title>Umělá inteligence mladým práci nesebere</title>
       <link>https://meta-analysis.cz/komentare/litomysl-ai-mladym-praci-nesebere/</link>
