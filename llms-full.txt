@@ -3030,6 +3030,7 @@ Replication package: https://meta-analysis.cz/beauty/beauty_replication_007169c.
 Dataset: https://meta-analysis.cz/beauty/beauty_dataset_2026.xlsx
 Codebook: https://meta-analysis.cz/beauty/codebook_v2.xlsx
 OSF data project: https://doi.org/10.17605/OSF.IO/UVTYX
+Registered protocol (OSF): https://osf.io/b3d7w
 Full text (HTML): https://meta-analysis.cz/beauty/paper/
 Headline result: Across 2,213 premium estimates in 138 studies, the occupation-weighted beauty premium in earnings and productivity outside sex work is 1.7% (95% CI −1.0% to 4.4%) with a control for measured cognitive ability. The reported premium is about 5%.
 
