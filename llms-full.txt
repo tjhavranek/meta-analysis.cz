@@ -3023,7 +3023,7 @@ Zigraiova, D., Havranek, T., 2016. Bank competition and financial stability: muc
 
 ## Meta-Analysis of Field Studies on Beauty and Professional Success
 URL: https://meta-analysis.cz/beauty/
-Citation: Zuzana Irsova, Tomas Havranek, Kseniya Bortnikova, Martina Luskova, and Frantisek Bartos (2026), "Meta-Analysis of Field Studies on Beauty and Professional Success." Charles University, Prague. Working paper, revised version, December 2026, under review.
+Citation: Zuzana Irsova, Tomas Havranek, Kseniya Bortnikova, Martina Luskova, and Frantisek Bartos (2026), "Meta-Analysis of Field Studies on Beauty and Professional Success." Charles University, Prague. Working paper, revised version, December 2026.
 Revised paper (PDF): https://meta-analysis.cz/beauty/beauty_2026.pdf
 Supplementary Information (PDF): https://meta-analysis.cz/beauty/supplementary_information_2026.pdf
 Replication package: https://meta-analysis.cz/beauty/beauty_replication_007169c.zip
