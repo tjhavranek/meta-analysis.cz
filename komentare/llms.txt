@@ -2,12 +2,13 @@
 
 > Publicistika Tomáše Havránka a Zuzany Havránkové: komentáře pro celostátní média, sloupky pro litomyšlskou Lilii, rozhovory, stanoviska poradce bankovní rady ČNB a kratší příspěvky ze sítí. Texty jsou zde archivovány v plném znění s odkazem na původní vydání.
 
-Publicistika: 252 položek a 30 kratších příspěvků ze sítí (282 záznamů celkem), 2009–2026. Plné znění každého textu je na uvedené adrese; zdrojový Markdown položek je v /komentare/src/ (příspěvky ze sítí zdrojový soubor nemají). Licence: CC BY 4.0, jako vše na meta-analysis.cz; u převzatých textů uveďte i původní vydání.
+Publicistika: 253 položek a 30 kratších příspěvků ze sítí (283 záznamů celkem), 2009–2026. Plné znění každého textu je na uvedené adrese; zdrojový Markdown položek je v /komentare/src/ (příspěvky ze sítí zdrojový soubor nemají). Licence: CC BY 4.0, jako vše na meta-analysis.cz; u převzatých textů uveďte i původní vydání.
 
 ## Celostátní komentáře
 
 Komentáře a sloupky pro celostátní média — měnová politika, inflace, veřejné finance, důchody a ceny energií. Patří sem i stanoviska poradce bankovní rady ČNB k situačním zprávám, která ČNB zveřejňuje po uplynutí šestileté lhůty omezeného přístupu, a dopisy, které nikde nevyšly.
 
+- [Očima byznysu: Státní banka? Proč ne, ale jen na spoření. Pomohlo by to všem](https://meta-analysis.cz/komentare/sz-statni-banka-sporeni/) — Seznam Zprávy, 9. prosince 2026
 - [AI za mě udělá většinu práce. Mám se bát o místo?](https://meta-analysis.cz/komentare/litomysl-ai-za-me-udela-vetsinu-prace/) — Gymnázium Aloise Jiráska, Litomyšl (strojový přepis nahrávky), 19. listopadu 2026. Přepis přednášky Tomáše Havránka pro Gymnázium Aloise Jiráska v Litomyšli z 19. listopadu 2026. Na příkladech radiologie, bankomatů a šachu ukazuje, jak se s automatizací mění náplň práce. Mluví o první práci, volbě studia a o tom, jak sám používá agenty umělé inteligence. Součástí jsou odpovědi na dotazy a odkazy na zdroje. Markdown: https://meta-analysis.cz/komentare/src/2026-11-19_litomysl-ai-za-me-udela-vetsinu-prace.md
 - [Očima byznysu: Nemovitosti jsou pro většinu Čechů špatná investice](https://meta-analysis.cz/komentare/sz-nemovitosti/) — Seznam Zprávy, 1. června 2026
 - [Japonský vládní dluh: katastrofa, nebo vlastně chytrý byznys?](https://meta-analysis.cz/komentare/japonsky-vladni-dluh/) — Seznam Zprávy, 9. dubna 2026

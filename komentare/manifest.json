@@ -2,12 +2,12 @@
  "name": "Komentáře — Tomáš Havránek, Zuzana Havránková",
  "url": "https://meta-analysis.cz/komentare/data/",
  "license": "https://creativecommons.org/licenses/by/4.0/",
- "newest_record": "2026-12-07",
- "temporal_coverage": "2009-08-18/2026-12-07",
+ "newest_record": "2026-12-09",
+ "temporal_coverage": "2009-08-18/2026-12-09",
  "records": {
-  "total": 282,
+  "total": 283,
   "by_text_status": {
-   "published_full_text": 221,
+   "published_full_text": 222,
    "machine_transcript": 23,
    "correspondence": 9,
    "author_manuscript": 23,
@@ -17,7 +17,7 @@
    "publisher_excerpt": 2
   },
   "by_section": {
-   "Celostátní komentáře": 94,
+   "Celostátní komentáře": 95,
    "Litomyšlské sloupky": 68,
    "Rozhovory": 55,
    "In English": 35,
@@ -45,28 +45,28 @@
  "files": {
   "corpus.jsonl": {
    "url": "https://meta-analysis.cz/komentare/corpus.jsonl",
-   "bytes": 2444306,
-   "sha256": "d6537eed2236cc12c83541897d44351c2d7069ea2d063f35623581009350a70e"
+   "bytes": 2449496,
+   "sha256": "ec047c6b171f77b8ba209cddd93f635a19c985b81ec9449ce0df19dd2304594e"
   },
   "index.json": {
    "url": "https://meta-analysis.cz/komentare/index.json",
-   "bytes": 2467946,
-   "sha256": "832820b0eabc740e19b59e1e4cdfd3037767c610bb5c7409e43bc15ed473fc5c"
+   "bytes": 2473209,
+   "sha256": "55eeb442fc7b90c74edbad5fbf84fdf3dcc94b60e9f3a1348236a8a35f3b2e14"
   },
   "all.md": {
    "url": "https://meta-analysis.cz/komentare/all.md",
-   "bytes": 2196285,
-   "sha256": "081985398e88724b04333202dfe115470a5c29528fee2385c8692b713fecddf4"
+   "bytes": 2200662,
+   "sha256": "c6ff2220e4e59c1f79b4a5bb111ac594fe99d0537b6ef8084fdb5c966b1ba4f4"
   },
   "llms.txt": {
    "url": "https://meta-analysis.cz/komentare/llms.txt",
-   "bytes": 57798,
-   "sha256": "b48e42d60818514c35c09f53d7ae9dcded58ce4be1d4e2716e5116795f3ed4d9"
+   "bytes": 57984,
+   "sha256": "f4622616b921a06a72d4df99c7650489e1daf682719337f6d81b82ece0db61c5"
   },
   "feed.xml": {
    "url": "https://meta-analysis.cz/komentare/feed.xml",
-   "bytes": 2415955,
-   "sha256": "c45ae7b8a6921f6a09e94115b59b31ca2f239257dcf63a4bcd6ff4ef361725dd"
+   "bytes": 2420794,
+   "sha256": "ebf298a2918e016346eb48722d56b06e4876fd3ad2f2f4551d3760b539f0ff0a"
   }
  },
  "generated_from": [
