@@ -17,7 +17,7 @@ youtube_title: "Státní banka? Možná, ale jenom pro spoření"
 youtube_description: "Tříminutové video k mému komentáři pro Seznam Zprávy z 9. prosince 2026."
 youtube_anchor: "video"
 youtube_heading: "Video ke komentáři"
-youtube_lead: "Hlavní body komentáře ve třech minutách. Komentář vyšel 9. 12. 2026 [na Seznam Zprávách](https://www.seznamzpravy.cz/clanek/ekonomika-ocima-byznysu-ocima-byznysu-statni-banka-proc-ne-ale-jen-na-sporeni-pomohlo-by-to-vsem-322441)."
+youtube_lead: "Ve třech minutách vysvětluji, proč bych státní banku omezil na spoření. Komentář vyšel 9. 12. 2026 [na Seznam Zprávách](https://www.seznamzpravy.cz/clanek/ekonomika-ocima-byznysu-ocima-byznysu-statni-banka-proc-ne-ale-jen-na-sporeni-pomohlo-by-to-vsem-322441)."
 ---
 
 # Státní banka? Možná, ale jenom pro spoření
