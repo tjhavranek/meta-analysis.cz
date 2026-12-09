@@ -4,10 +4,11 @@ media: "text"
 outlet: "Seznam Zprávy"
 url: "https://www.seznamzpravy.cz/clanek/ekonomika-ocima-byznysu-ocima-byznysu-statni-banka-proc-ne-ale-jen-na-sporeni-pomohlo-by-to-vsem-322441"
 date: "2026-12-09"
-headline: "Očima byznysu: Státní banka? Proč ne, ale jen na spoření. Pomohlo by to všem"
+headline: "Státní banka? Možná, ale jenom pro spoření"
 byline: "Tomáš Havránek"
-word_count: "581"
-perex: "Vláda mluví o státní bance, ale co takhle dát domácnostem stejné podmínky jako obcím? Co by to způsobilo? Pomohlo by to střadatelům a hypotéky by mohly zlevnit, píše ekonom a profesor Univerzity Karlovy Tomáš Havránek."
+word_count: "507"
+perex: "Státní banka by místo hypoték měla nabízet spořicí účty. Kdyby si domácnosti mohly ukládat za podobných podmínek jako obce, pomohlo by to střadatelům a hypotéky by mohly zlevnit, píše v komentáři ekonom a profesor Univerzity Karlovy Tomáš Havránek."
+body_note: "Autorská verze textu, jak odešla redakci. Seznam Zprávy ji vydaly redakčně upravenou pod titulkem „Očima byznysu: Státní banka? Proč ne, ale jen na spoření. Pomohlo by to všem“."
 youtube: "qFDWLKcBcbY"
 youtube_seconds: "183"
 youtube_upload: "2026-12-09T07:26:02-08:00"
@@ -19,19 +20,13 @@ youtube_heading: "Video ke komentáři"
 youtube_lead: "Hlavní body komentáře ve třech minutách."
 ---
 
-# Očima byznysu: Státní banka? Proč ne, ale jen na spoření. Pomohlo by to všem
+# Státní banka? Možná, ale jenom pro spoření
 
-Premiér Andrej Babiš oznámil plán na vznik státní banky, která by měla vedle podnikatelů a exportérů poskytovat úvěry i domácnostem a pomoci jim k dostupnějším hypotékám. Babiš ji chce vytvořit spojením tří existujících státních finančních institucí - Národní rozvojové banky, České exportní banky a Exportní garanční a pojišťovací společnosti.
-
-Státní banka by ale místo hypoték měla nabízet spíše spořicí účty. Kdyby si totiž domácnosti mohly ukládat za podobných podmínek jako obce, pomohlo by to střadatelům a hypotéky by pak mohly zlevnit.
-
-Obce a kraje si totiž dnes mohou ve státní pokladně ukládat peníze za úrok 3,95 %, jen těsně pod sazbou ČNB 4 %. Mají takhle uloženo zatím asi 25 miliard. Domácnosti mají v bankách přes 4 biliony a v průměru dostávají 1,83 %.
-
-Podívejme se, co by způsobilo srovnání podmínek měst i domácností.
+Obce a kraje si dnes mohou ve státní pokladně ukládat peníze za úrok 3,95 %, jen těsně pod sazbou ČNB 4 %. Mají takhle uloženo zatím asi 25 miliard. Domácnosti mají v bankách přes 4 biliony a v průměru dostávají 1,83 %. Když vláda mluví o státní bance, co takhle dát domácnostem stejné podmínky jako obcím? Podívejme se, co by to způsobilo.
 
 Zaprvé, soukromé banky by musely reagovat masivním zvýšením úroků na spořicích účtech, a to bez podmínek. Šlo by o veliký transfer bohatství od bank k českým domácnostem, v roční výši až (3,95 % – 1,83 %) × 4 biliony = 85 miliard Kč. V praxi by to asi bylo méně.
 
-Zadruhé, protože většina velkých bank má zahraniční vlastníky, o značnou část výše uvedené částky by se snížil odliv zisků do zahraničí. Po těchto dvou bodech už vidíme, že návrh by nebyl v českém bankovním sektoru přijat s velkým nadšením. Osobně věřím, že soukromé banky by měly hlavně vydělávat na úvěrech, ne na přesouvání vkladů domácností do ČNB. To není společensky produktivní činnost.
+Zadruhé, protože většina velkých bank má zahraniční vlastníky, o značnou část výše uvedené částky by se snížil odliv zisků do zahraničí. Po těchto dvou bodech už vidíme, že návrh nebude v českém bankovním sektoru přijat s nadšením. Osobně věřím, že soukromé banky by měly hlavně vydělávat na úvěrech, ne na přesouvání vkladů domácností do ČNB. To není společensky produktivní činnost.
 
 Zatřetí, ČNB by při stejném účinku na inflaci nemusela svoji hlavní sazbu zvyšovat, případně by ji mohla i mírně snížit. Sazba ČNB totiž působí hlavně tím, jak se propisuje do klientských sazeb a kurzu, a sazba u spoření patří mezi ty důležité. Takže takový krok by pro ČNB nahradil zhruba jedno až dvě zvýšení hlavní sazby. V žargonu centrálního bankovnictví se tím zlepší transmise měnové politiky.
 
