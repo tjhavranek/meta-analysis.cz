@@ -5,7 +5,7 @@
   <url><loc>https://meta-analysis.cz/ai-productivity/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://meta-analysis.cz/alphas/</loc><lastmod>2026-11-11</lastmod></url>
   <url><loc>https://meta-analysis.cz/armington/</loc><lastmod>2026-10-12</lastmod></url>
-  <url><loc>https://meta-analysis.cz/beauty/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://meta-analysis.cz/beauty/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://meta-analysis.cz/bma/</loc><lastmod>2026-10-12</lastmod></url>
   <url><loc>https://meta-analysis.cz/border/</loc><lastmod>2026-10-12</lastmod></url>
   <url><loc>https://meta-analysis.cz/cbequity/</loc><lastmod>2026-10-12</lastmod></url>
@@ -167,6 +167,7 @@
   <url><loc>https://meta-analysis.cz/armington/armington2.pdf</loc><lastmod>2026-06-25</lastmod></url>
   <url><loc>https://meta-analysis.cz/beauty/beauty.pdf</loc><lastmod>2026-06-25</lastmod></url>
   <url><loc>https://meta-analysis.cz/beauty/beauty_2026.pdf</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://meta-analysis.cz/beauty/beauty_slides_tampere_2026-12.pdf</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://meta-analysis.cz/beauty/deviations_from_protocol.pdf</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://meta-analysis.cz/beauty/supplementary_information_2026.pdf</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://meta-analysis.cz/bma/bma2.pdf</loc><lastmod>2026-09-12</lastmod></url>
@@ -676,7 +677,7 @@
   <url><loc>https://meta-analysis.cz/data/v1/estimates_harmonised.parquet</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://meta-analysis.cz/estimates.csv</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://meta-analysis.cz/llms.txt</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://meta-analysis.cz/llms-full.txt</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://meta-analysis.cz/llms-full.txt</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://meta-analysis.cz/api/v1/codebooks/activism.json</loc><lastmod>2026-09-07</lastmod></url>
   <url><loc>https://meta-analysis.cz/api/v1/codebooks/alphas.json</loc><lastmod>2026-09-04</lastmod></url>
   <url><loc>https://meta-analysis.cz/api/v1/codebooks/armington.json</loc><lastmod>2026-09-07</lastmod></url>

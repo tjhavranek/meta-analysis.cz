@@ -356,7 +356,10 @@
   "doi_or_publisher_url": "https://hdl.handle.net/10419/344893",
   "one_line": "In a randomized experiment on a seven-hour research assignment, researchers given generative AI reproduced more results, found more verified errors, proposed more expert-approved robustness checks and wrote better referee reports.",
   "meta_keywords": "generative AI, research productivity, reproducibility, robustness, peer review",
-  "transcript_pages": [3, 18],
+  "transcript_pages": [
+   3,
+   18
+  ],
   "transcript_end_note": "The Appendix and Online Appendix are available in the [PDF](/ai-productivity/ai-productivity.pdf#page=19).",
   "menu_links": [
    {
@@ -541,6 +544,10 @@
    {
     "label": "OSF data project",
     "href": "https://doi.org/10.17605/OSF.IO/UVTYX"
+   },
+   {
+    "label": "Slides: FIT Seminar, Tampere University, December 2026",
+    "href": "beauty_slides_tampere_2026-12.pdf"
    },
    {
     "label": "Archived 2025 version",
