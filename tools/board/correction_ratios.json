@@ -31,12 +31,13 @@
   {
    "project": "sigma",
    "corrected": 0.3,
-   "mean": 0.9,
+   "mean": 0.8,
    "mean_from": "paper",
    "corrected_quote": "The mean elasticity conditional on the absence of these issues is 0.3.",
-   "note": "the caveat column states the comparator: 'the mean reported estimate is 0.9'. The winsorised mean of the shipped data is 0.66; the paper's own number is used.",
+   "note": "0.8 is the simple mean the paper states; it also gives 0.9 with each study weighted equally.",
    "quote_source": "pdf",
-   "corrected_locator": "sigma2.pdf p.1 (abstract); 'these issues' are the publication bias, aggregation and first-order-condition problems named in the preceding sentence"
+   "corrected_locator": "sigma2.pdf p.1 (abstract); 'these issues' are the publication bias, aggregation and first-order-condition problems named in the preceding sentence",
+   "mean_quote": "A simple mean of all estimates is 0.8."
   },
   {
    "project": "discrate",
@@ -50,35 +51,35 @@
   {
    "project": "esg",
    "corrected": 0.125,
-   "mean": 0.28,
+   "mean": 0.269,
    "mean_from": "paper",
    "corrected_quote": "Correcting for publication bias alone brings the typical effect down to between 0.08 and 0.17 points, depending on the method.",
    "tier": "range",
    "approximation": "plotted at 0.125, the midpoint of the 0.08 to 0.17 the paper reports for the whole sample; both ends are its own figures. The 0.12 the page quotes is the best-practice estimate for most of the world, and the paper reports 0.276 for the Middle East and near −0.11 for Southeast Asia, so it does not cover the same firms as an average over every estimate.",
    "quote_source": "pdf",
    "corrected_locator": "Havránek, Iršová et al., abstract: the sentence beginning 'Much of that reflects selective reporting'",
-   "mean_quote": "diversity raises ESG scores by about 0.28 points"
+   "mean_quote": "Table 2, All estimates 533, unweighted mean 0.269",
+   "mean_quote_kind": "table"
   },
   {
    "project": "water",
    "corrected": 0.15,
-   "mean": null,
-   "mean_from": "data",
+   "mean": 0.26,
+   "mean_from": "paper",
    "corrected_quote": "Attempting to correct simultaneously for publication and endogeneity biases, we find that the mean underlying elasticity is approximately 0.15 or less.",
-   "note": "'0.15 or less' is an upper bound; taking 0.15 understates the correction, which is the conservative direction",
-   "tier": "range",
-   "approximation": "The paper says the elasticity is 'approximately 0.15 or less', an upper bound rather than a point, so 0.15 understates the correction."
+   "note": "0.15 is the paper's preferred estimate: its conclusion calls it 'our preferred estimate of 0.15'.",
+   "mean_quote": "characterized by a mean of 0.26 and a median of 0.16"
   },
   {
    "project": "frisch",
-   "corrected": 0.25,
+   "corrected": 0.2,
    "mean": 0.5,
    "mean_from": "paper",
-   "corrected_quote": "the two panels suggest that 0.25 is a reasonable estimate for the mean Frisch elasticity at the extensive margin",
-   "mean_quote": "publication bias in the literature is substantial and likely to exaggerate the mean reported elasticity approximately twofold",
-   "note": "0.25 is the paper's estimate for the EXTENSIVE margin, which is the margin the shipped column holds; it also happens to be the paper's total-hours headline. The earlier version of this row quoted the total-hours sentence against a per-margin mean, which crossed estimands. The pair and the -50% are unchanged.",
+   "corrected_quote": "Correcting for publication bias and emphasizing quasi-experimental evidence reduces the mean intensive margin elasticity to 0.2 and renders the extensive margin elasticity tiny.",
+   "mean_quote": "over 700 estimates, with a mean of 0.5 in both cases",
+   "note": "the intensive margin, as the abstract states both numbers for it.",
    "quote_source": "pdf",
-   "corrected_locator": "frisch2.pdf p.8; the same page concludes that publication bias 'is likely to exaggerate the mean reported elasticity approximately twofold', i.e. 0.25 against the reported 0.5"
+   "corrected_locator": "frisch2.pdf p.1095, abstract: the intensive margin, with the mean of 0.5 stated for each margin in the same paragraph"
   },
   {
    "project": "beauty",
@@ -94,9 +95,10 @@
   {
    "project": "learning",
    "corrected": -0.12,
-   "mean": null,
-   "mean_from": "data",
-   "corrected_quote": "Our preferred specifications, RoBMA and MAIVE, rely on different assumptions yet converge on an effect size of approximately -0.12 SD, equivalent to a learning loss of about 30% of a school year."
+   "mean": -0.126,
+   "mean_from": "paper",
+   "corrected_quote": "Our preferred specifications, RoBMA and MAIVE, rely on different assumptions yet converge on an effect size of approximately -0.12 SD, equivalent to a learning loss of about 30% of a school year.",
+   "mean_quote": "an equal-weighted (unweighted) mean of -0.126"
   },
   {
    "project": "migrant",
@@ -170,7 +172,7 @@
   {
    "project": "education",
    "corrected": -0.037,
-   "mean": -0.19,
+   "mean": -0.171,
    "mean_from": "paper",
    "quote_source": "pdf",
    "tier": "table",
@@ -178,8 +180,8 @@
    "approximation": "The paper's headline answer is verbal - the elasticity is 'close to zero' - so the number here is its best-practice estimate from Table 6 rather than a figure it puts in the abstract. The Table 6 figure is a synthetic study: publication characteristics are set at their sample maxima, the standard error and OLS at their minima, and the endogeneity control at its maximum.",
    "corrected_quote": "The 'best-practice' estimation in Table 6 yields a partial coefficient of −0.037 with a 95% confidence interval of (−0.055; −0.019).",
    "corrected_locator": "education2.pdf Table 6 ('All estimates', BMA column), p.21; restated in prose on p.22",
-   "mean_quote": "the mean reported value of the tuition-enrolment partial correlation coefficient, −0.19 (shown in Table 2), is significantly exaggerated by the presence of publication bias",
-   "note": "This is the right way to handle a verbal-zero headline: use the number the paper actually reports, never an exact 0. -0.037 against -0.19 is -80%, not the -100% that coding 'about zero' as zero would have produced."
+   "mean_quote": "characterized by a mean of -0.171 and a median of -0.103",
+   "note": "-0.171 is the simple mean of the reported estimates; Table 2 also gives a study-weighted -0.186."
   },
   {
    "project": "risk",
@@ -189,36 +191,35 @@
    "quote_source": "pdf",
    "tier": "subsample",
    "units": "coefficient of relative risk aversion",
-   "approximation": "The paper gives economics and finance separately. This is economics -- 590 estimates from 58 studies, the value its abstract leads with -- against the paper's own uncorrected mean for the same subsample. Finance moves further: 1-3 corrected against 45 uncorrected.",
+   "approximation": "The paper gives economics and finance separately. This is economics -- 590 estimates from 58 studies, the value its abstract leads with -- against the paper's own uncorrected mean for the same subsample. Finance moves further: 2-7 corrected against 45 uncorrected.",
    "corrected_quote": "The corrected mean coefficient of relative risk aversion is around 1 for economics and 1-3 for finance, compared with uncorrected means of 7.5 and 45, respectively.",
    "corrected_locator": "risk2.pdf p.2320 (JoES 39, Section 3, discussion of Table 2); Table 1 Panel A p.2318 gives Economics 590 estimates, mean 7.50",
    "mean_quote": "compared with uncorrected means of 7.5 and 45, respectively"
   },
   {
    "project": "eis",
-   "corrected": 0.0145,
+   "corrected": 0.33,
    "mean": 0.5,
    "mean_from": "paper",
    "quote_source": "pdf",
-   "tier": "table",
-   "units": "elasticity of intertemporal substitution",
-   "approximation": "The site's headline, 0.3-0.4, is the corrected value for a narrower subsample: micro estimates for asset holders. What is plotted is Table 1's corrected mean for the WHOLE literature, which is the quantity this figure measures and which the paper reports as essentially zero. The two ends also treat the tails differently: the mean of 0.5 excludes estimates above 10 in absolute value, while the regression keeps all 2,735 because precision weighting already gives the extremes little weight.",
-   "corrected_quote": "The first column of Table 1 reports the baseline result. The estimated β is approximately two and the constant equals zero, suggesting strong selective reporting and zero underlying elasticity on average.",
-   "corrected_locator": "Havranek 2015, JEEA 13(6), Table 1 column 'FE', the paper's preferred specification: Constant 0.0145, s.e. 0.00881, 2,735 estimates",
+   "tier": "subsample",
+   "approximation": "0.33 is the paper's bottom line: the best-practice estimate for micro estimates of asset holders, which it calls the literature's best shot for calibration. The comparator is the mean of all reported estimates.",
+   "corrected_quote": "I get a point estimate of 0.33, which is close to the previous estimate unconditional on methodology (0.36).",
+   "corrected_locator": "eis2.pdf p.1196, the best-practice section; the abstract (p.1180) gives 'around 0.3-0.4' for micro estimates of asset holders and the conclusion (p.1198) 'around 1/3'",
    "mean_quote": "The mean reported estimate from all studies is 0.5."
   },
   {
    "project": "scc",
-   "corrected": 134,
+   "corrected": 67,
    "mean": 411,
    "mean_from": "paper",
    "quote_source": "pdf",
    "tier": "range",
    "units": "USD per ton of carbon, 2010 prices, emission year 2015",
-   "approximation": "134 is the LARGEST of the paper's corrected means, and 411 the uncorrected mean of the same estimates -- the pair the paper itself puts in one sentence. Taking the largest corrected value understates the correction, which is the conservative direction.",
-   "corrected_quote": "The largest corrected mean SCC we get for estimates with uncertainty is USD 134 per ton of carbon at 2010 prices for emission year 2015; because the uncorrected mean of these estimates is 411, our results indicate that the reported estimates of the SCC are exaggerated",
-   "corrected_locator": "Havranek, Irsova, Janda & Zilberman 2015, Energy Economics 51: 394-406, p.405, concluding remarks",
-   "mean_quote": "the uncorrected mean of these estimates is 411"
+   "approximation": "the abstract gives a range of USD 0 to 134 with no preferred point, so its midpoint, 67, is plotted against the uncorrected mean of the same 267 estimates, 411",
+   "corrected_quote": "Our estimates of the mean reported SCC corrected for the selective reporting bias range between USD 0 and 134 per ton of carbon at 2010 prices for emission year 2015.",
+   "corrected_locator": "Havranek, Irsova, Janda & Zilberman 2015, Energy Economics 51: 394-406, abstract p.394; the comparator is p.396",
+   "mean_quote": "the mean estimate with uncertainty is 411"
   },
   {
    "project": "activism",
@@ -434,16 +435,17 @@
   },
   {
    "project": "forward",
-   "corrected": 0.611,
-   "mean": -0.602,
+   "corrected": 0.309,
+   "mean": -0.507,
    "mean_from": "paper",
    "tier": "table",
-   "approximation": "the fixed-effects funnel-asymmetry estimate the paper says it prefers, read from Table 2 rather than from the abstract, which reports intervals by currency group",
-   "corrected_quote": "Table 2, Panel A: FAT-PET, Mean beyond bias (1/SE) FE 0.611, WLS 0.605, IV 0.332; and: We prefer including dummy variables for each study, which controls for unobserved study-level characteristics that can be related to quality; the resulting specification is labeled “FE” for fixed effects",
-   "note": "excluded before because the correction flips the sign. The rule is direction-blind and the index is defined on magnitudes, so a sign reversal is information to disclose rather than grounds to delete a row; the dot is drawn outlined and the reversal is named in the caption, the tooltip and the description. This row is the reason that matters: the magnitude barely moves, +1.5%, while the sign goes from -0.602 to +0.611 and the forward premium puzzle stops being a puzzle. The plotted percentage is the least interesting thing about it, and the figure now says so. The paper states a weighted mean too, -0.840, under which the revision would be -27%. The unweighted mean is the comparator because the paper itself compares its corrected values against it: 'all these estimates are clearly larger than the simple mean estimates of beta, which are reported in Table 1'.",
+   "approximation": "the developed-currency result the abstract leads with: the implied slope under the paper's preferred methodology, inside its interval of 0.23 to 0.45, against the simple mean for the same currencies",
+   "corrected_quote": "Table 5, Advanced currencies: Our preferred methodology 0.309",
    "quote_source": "pdf",
-   "corrected_locator": "forward2.pdf p.10 Table 2 Panel A, FE column, 'Mean beyond bias', and the preceding paragraph; the comparator -0.602 is p.8 Table 1, row 'All estimates', unweighted mean over 2,989 estimates",
-   "quote_kind": "table"
+   "corrected_locator": "forward2.pdf p.20, Table 5, row 'Advanced currencies', column 'Our preferred methodology'; the abstract gives the interval (0.23, 0.45) for developed countries",
+   "quote_kind": "table",
+   "mean_quote": "Table 1, Advanced currency 1,159 estimates, unweighted mean -0.507",
+   "mean_quote_kind": "table"
   },
   {
    "project": "inflation",
@@ -545,7 +547,7 @@
    "corrected_quote": "Constant 0.021 0.015 0.150",
    "mean_quote": "The simple mean of the remaining estimates is -0.002, not significantly different from zero at any conventional level.",
    "mean_quote_kind": "sentence",
-   "approximation": "Neither number is distinguishable from zero: the simple mean of -0.002 is not significant at any conventional level, and the bias-corrected constant of 0.021 has p = 0.150, as does the publication-bias term itself. The paper's own conclusion is that horizontal spillovers are on average zero, and correcting for selection does not change that",
+   "approximation": "Neither number is distinguishable from zero: the simple mean of -0.002 is not significant at any conventional level, and the bias-corrected constant of 0.021 has p = 0.150, and the publication-bias term has p = 0.220. The paper's own conclusion is that horizontal spillovers are on average zero, and correcting for selection does not change that",
    "note": "the owner's ruling: the correction leaves this literature where it was, at zero. Dividing 0.021 by 0.002 would report +950%, which is a property of the denominator rather than a finding, so the row is plotted as no change and marked small_base. The paper declines a best-practice definition on principle: 'If we excluded studies that do not correspond to a particular definition of best practice, we would greatly increase the subjectivity of our analysis.'"
   },
   {
@@ -592,13 +594,53 @@
    "corrected_quote": "we compute the spillover value implied by the best practice methodology in the literature for the year 2018. The result is 1.1 overall",
    "approximation": "The corrected value is the paper's best-practice construction, but it is evaluated at a data year of 2018, later than any vintage in its own sample: 'for the year of the data, we plug in 2018 in order to estimate current effects, assuming the trend that we see in the literature has continued to this day'. The comparator pools every data year the sample actually contains, so part of this move is the projection forward rather than the correction itself. The paper's own summary of the literature points the other way: 'on average, the reported spillovers seem to be zero, even after controlling for potential publication selection bias'",
    "note": "the owner's ruling. The paper states no single simple mean over its 332 estimates, only category means of -0.1, -0.16 and -0.09 for horizontal, backward and forward spillovers, so the comparator is the mean of the winsorised effect column the paper itself released, e_w, over all 332 rows. This literature is not in the harmonised table because the file carries no standard error, so the comparator is read from the published codebook instead. Data year is one of the variables the paper finds matters, with a coefficient of 0.150 in the general model and 0.135 in the specific one; its posterior inclusion probability in the Bayesian model averaging is 0.144, and the paper says of it and three others that 'the posterior inclusion probabilities fall short of 50%'."
+  },
+  {
+   "project": "alphas",
+   "corrected": -0.079,
+   "mean": 0.362,
+   "mean_from": "paper",
+   "quote_source": "pdf",
+   "corrected_quote": "Our baseline best-practice alpha estimates, computed for the latest years in our sample, are not reliably different from zero: the all-strategies estimate is -0.079 percentage points per month",
+   "corrected_locator": "alphas.pdf p.73, conclusion; Table 4 p.70, 'All strategies -0.079'",
+   "mean_quote": "the mean value of the alpha estimates in our sample is 0.362",
+   "note": "monthly alpha in percent; the best-practice estimate is evaluated at the latest years in the sample, as the abstract states"
+  },
+  {
+   "project": "social_comparison",
+   "corrected": 0.0,
+   "mean": 0.17,
+   "mean_from": "pooled",
+   "quote_source": "pdf",
+   "corrected_quote": "the efficacy of SC-BCT in comparison to passive control condition decreases from g = 0.17, 95% CI [0.11, 0.23] to g = 0.00",
+   "corrected_locator": "social_comparison.pdf p.2: passive control conditions, the comparison the paper reports first",
+   "mean_quote": "the efficacy of SC-BCT in comparison to passive control condition decreases from g = 0.17",
+   "note": "Hedges' g against passive control conditions; the comparator is the original meta-analysis's unadjusted estimate"
+  },
+  {
+   "project": "spillovers_bias",
+   "corrected": 0.12,
+   "mean": 0.27,
+   "mean_from": "paper",
+   "quote_source": "pdf",
+   "corrected_quote": "We prefer the fixed-effects model, where information from all 1402 observations is used: in this case, the estimate of backward spillover is significant at the 1 per cent level and reaches 0.12.",
+   "corrected_locator": "spillovers_bias.pdf iFirst p.10 (Table 3, 0.124); the comparator is iFirst p.5",
+   "mean_quote": "If unpublished studies are included, the average backward spillover reaches only 0.27",
+   "note": "backward spillovers, the type the paper leads with"
+  },
+  {
+   "project": "cbequity",
+   "corrected": -0.039,
+   "mean": -0.14,
+   "mean_from": "paper",
+   "quote_source": "pdf",
+   "corrected_quote": "we obtain a corrected mean estimate of −0.039 with a standard error of 0.018",
+   "corrected_locator": "cbequity.pdf p.9 (PDF pages), the Andrews-Kasy estimate the paper draws as the underlying mean effect in Fig. 2; the comparator is p.5",
+   "mean_quote": "The mean partial correlation coefficient is −0.14",
+   "units": "partial correlation coefficient, on both sides of the ratio"
   }
  ],
  "excluded": [
-  {
-   "project": "alphas",
-   "why": "the same hedge fund performance literature is already in the figure as `hedge`, against the identical 0.36 comparator, and one literature gets one dot. Two rows on it at -7% and -78% would be incoherent. (Earlier reasons here rested on its best-practice value conditioning on the sample maximum data year. That is close to the ground on which fdi is excluded, but it is not the ground here: the duplicate literature decides it, and dst, border and lags are admitted on within-sample constructions of the same family.)"
-  },
   {
    "project": "conventional_wisdom",
    "why": "a review of 24 other meta-analyses, not a meta-analysis of one literature; its own revision figure is on its page"
@@ -628,20 +670,12 @@
    "why": "a cross-literature aggregate that demonstrably counts this figure's own dots twice. Its Table 1 does give a pair, a median random-effects estimate of 0.087 against a median UWLS of 0.061 across 172 economics meta-analyses, and the paper states the revision itself: 'UWLS's median is 30% smaller than RE's.' But its released data names those 172, and two of them are rows in this figure: Valickova, Havranek and Horvath on financial development and growth, plotted here as finance_growth, and Zigraiova and Havranek on bank competition and stability, plotted here as competition. Plotting it would be plotting a summary of the figure inside the figure, which is the ground on which `conventional_wisdom` is excluded, and it has to apply to both or neither. Its own worked illustration, on ICT and growth, is out on a further ground: the paper refuses the inference, saying 'We make no inference about the ‘true’ unconditional average PCC of ICT.' Both medians are also medians across meta-analyses rather than means within one, which no other row is."
   },
   {
-   "project": "spillovers_bias",
-   "why": "the same 3,626 estimates are already in the figure as `spillovers`, and one literature gets one dot. This paper does state a pair -- a publication-bias-corrected backward spillover of 0.12 against a simple average of 1.14 for estimates in high-quality journals, an 89% move toward zero -- but plotting it beside `spillovers` at +7% would put the same literature in the figure twice with opposite answers, which is the ground on which `alphas` is excluded. The two differ because this paper corrects for publication bias alone while its companion also conditions on best practice; the `spillovers` note records both."
-  },
-  {
    "project": "substitution",
-   "why": "the same 2,735 estimates are already in the figure as `eis`, and one literature gets one dot. Independently, this paper states no corrected scalar: its headline is which country characteristics explain the heterogeneity, not a level."
+   "why": "the paper states no corrected level: its headline is which country characteristics explain the differences between estimates, not a single value."
   },
   {
    "project": "trust",
    "why": "the paper declines to estimate the quantity this figure plots, and says so: 'We do not fit a full selection model, because the target is the institutional moderators of reported slopes, not the bias-corrected mean size premium.' Its headline is which institutions move the premium, not a level."
-  },
-  {
-   "project": "social_comparison",
-   "why": "two separate comparisons, against passive and against active control conditions, each corrected on its own (0.00 and 0.01, from 0.17 and 0.23), so the paper states no single corrected value; and its comparators are random-effects estimates, not simple means of the reported effects"
   }
  ]
 }

@@ -45,6 +45,11 @@
   "short": "substitution across countries"
  },
  {
+  "project": "cbequity",
+  "question": "Does a weaker central bank balance sheet mean higher inflation?",
+  "short": "central bank equity and inflation"
+ },
+ {
   "project": "beauty",
   "question": "How large is the beauty premium in earnings and productivity?",
   "short": "beauty premium"

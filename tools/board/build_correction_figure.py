@@ -394,7 +394,7 @@ def build(check=False):
     p = [f'<svg viewBox="0 0 {W} {H}" width="100%" role="img" '
          f'aria-labelledby="cf-t cf-d" class="cfig">',
          '<title id="cf-t">What meta-analysis did to each number</title>',
-         f'<desc id="cf-d">One dot per meta-analysis, placed by how far its corrected '
+         f'<desc id="cf-d">One dot per paper, placed by how far its corrected '
          f'estimate sits from the average estimate that literature reported. '
          f'{len(down)} of the {len(out)} moved toward zero and {len(up)} away '
          f'from it; the median revision is {med:+.0f}%.'
@@ -485,13 +485,19 @@ def build(check=False):
         p.append(f'<a href="#{E(r["project"])}"><title>{E(tip)}</title>')
         # an invisible target twice the dot: 18 user-units is a small thing to hit with a thumb
         p.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{R * 2}" fill="transparent"/>')
-        p.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{R}" fill="{fill}" '
-                 f'fill-opacity="{op:.2f}"/>')
         if r.get("flipped"):
-            # a dot whose sign reversed is drawn outlined, so that the rows the axis cannot
-            # describe are the ones a reader can pick out without reading a tooltip
-            p.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{R}" fill="none" '
-                     f'stroke="var(--ink)" stroke-width="1.6"/>')
+            # a dot whose sign reversed is drawn half filled (owner, 16 Dec 2026): same place,
+            # size and colour as any other dot, the left half solid and the right half open
+            # with a thin outline, so the rows the axis cannot describe stand out on sight
+            sw = R / 5.0
+            p.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{R - sw / 2:.1f}" '
+                     f'fill="var(--paper)" stroke="{fill}" stroke-opacity="{op:.2f}" '
+                     f'stroke-width="{sw:.1f}"/>')
+            p.append(f'<path d="M {x:.1f} {y - R:.1f} A {R} {R} 0 0 0 {x:.1f} {y + R:.1f} Z" '
+                     f'fill="{fill}" fill-opacity="{op:.2f}"/>')
+        else:
+            p.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{R}" fill="{fill}" '
+                     f'fill-opacity="{op:.2f}"/>')
         if r["tier"] != "exact":
             # a ring, not a disc: the approximate rows have to be tellable apart at a glance,
             # or the caption's count of them is the only thing standing between a reader and
@@ -551,17 +557,16 @@ def build(check=False):
     # The caption counts the rest by kind. It said "the other 12" and then accounted for 11
     # when social_comparison was excluded without a kind of its own, so every exclusion must
     # now fall into exactly one of these, or the build stops.
-    SHARED = {"alphas", "substitution", "trust"}        # the literature already has a dot
-    MOVES = {"spillovers_bias"}                          # studies what moves its number
-    SPLIT = {"social_comparison"}                        # corrects two comparisons separately
-    _kinds = [NOLIT, SHARED, MOVES, SPLIT]
+    # One dot per paper (owner, 16 Dec 2026): a paper on a literature that already has a dot
+    # gets its own dot, so the only other kind left out is a paper with no corrected level.
+    NOLEVEL = {"substitution", "trust"}                 # explains variation, states no level
+    _kinds = [NOLIT, NOLEVEL]
     _unsorted = [e["project"] for e in spec["excluded"]
                  if sum(e["project"] in k for k in _kinds) != 1]
     if _unsorted:
         sys.exit(f"exclusions without exactly one kind in the caption: {_unsorted}")
     WORDS = {1: "One", 2: "Two", 3: "Three", 4: "Four", 5: "Five"}
-    n_shared, n_moves, n_split = (len([e for e in spec["excluded"] if e["project"] in k])
-                                  for k in (SHARED, MOVES, SPLIT))
+    n_nolevel = len([e for e in spec["excluded"] if e["project"] in NOLEVEL])
 
     # The caption had grown to hold the comparator rule, the sensitivity check, the ring
     # taxonomy, the exclusion taxonomy and a defence of the selection rule. All of it is worth
@@ -597,9 +602,9 @@ def build(check=False):
         + f'The median revision is {med:+.0f}%. '
         + 'Hover a dot for its own numbers.'
         '<details class="figmethod"><summary>How this figure is built, what the rings and '
-        'outlines mean, and which papers it leaves out</summary>'
+        'half-filled dots mean, and which papers it leaves out</summary>'
 
-        '<p><b>What is plotted.</b> Each dot is one literature. The horizontal position is '
+        '<p><b>What is plotted.</b> Each dot is one paper. The horizontal position is '
         '<i>(|corrected| &minus; |mean|) / |mean|</i>: how far the corrected estimate sits '
         'from the uncorrected one, as a fraction of the uncorrected one, in '
         'absolute magnitude. Zero means the correction left the size of the number alone; '
@@ -633,20 +638,15 @@ def build(check=False):
 
         '<p><b>What the marks mean.</b> A solid dot is a pair both of whose numbers the paper '
         'states for the same quantity. A ring is a pair that is approximate in a stated way, and '
-        'hovering it says which way. An outline means the correction did not only change the '
-        'size of the number but its direction, which an axis of magnitudes cannot show.</p>'
+        'hovering it says which way. A half-filled dot means the correction did not only change '
+        'the size of the number but its direction, which an axis of magnitudes cannot show.</p>'
 
         + f'<p><b>{len(out)} of the {n_all} papers qualify.</b> Of the other {n_all - len(out)}, '
         f'{n_nolit} have no single literature effect to correct: methods papers, an '
         'experiment, a survey of other meta-analyses, and the review of 24 literatures named '
         'above, whose own figure is on <a href="/conventional_wisdom/">its page</a>. '
-        f'{WORDS[n_shared]} share '
-        'a literature with a paper that already has a dot, and a literature gets one dot. '
-        f'{WORDS[n_moves]} '
-        'studies what moves its number rather than the number itself. '
-        + (f'{"And one" if n_split == 1 else WORDS[n_split]} corrects two comparisons separately, against passive and '
-           'against active control conditions, and states no single corrected value. '
-           if n_split else '')
+        + (f'{WORDS[n_nolevel]} state no corrected level: their headline is what explains '
+           'the differences between estimates, not a single value. ' if n_nolevel else '')
         + 'A reversal of sign is '
         '<i>not</i> a reason to '
         'leave a paper out. The rule takes no account of which way a paper moved, and every one '
@@ -672,7 +672,7 @@ def build(check=False):
         + (f'<p><b>Where the sign reversed.</b> In {len(flipped)} the correction changed the '
            'direction of the number as well as its size: '
            + ", ".join(E(r["title"]) for r in flipped)
-           + '. Those dots are drawn with an outline and say so when you hover them.</p>'
+           + '. Those dots are drawn half filled and say so when you hover them.</p>'
            if flipped else '')
         + (f'<p><b>The {n_approx} rings</b> are pairs that are approximate in a stated way: '
            + ", ".join(TIER_WORDS[t] + f" ({tier_counts[t]})" for t in TIER_ORDER

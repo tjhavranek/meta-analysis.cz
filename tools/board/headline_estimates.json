@@ -86,6 +86,16 @@
   "field": "Macroeconomics"
  },
  {
+  "project": "cbequity",
+  "parameter": "Central bank financial strength and inflation",
+  "headline": "no practically important link (a partial correlation of −0.039)",
+  "evidence": "we obtain a corrected mean estimate of −0.039 with a standard error of 0.018 ... In sum, when all the available research is considered and corrected for publication bias, we obtain no evidence of any practically important nexus between central bank financial strength and inflation performance.",
+  "basis": "176 estimates from 9 studies",
+  "caveat": "weaker central bank equity has not gone with higher inflation",
+  "field": "Macroeconomics",
+  "lead": "corrected for publication bias,"
+ },
+ {
   "project": "beauty",
   "parameter": "Beauty premium in earnings and productivity",
   "headline": "1.7% (95% CI −1.0% to 4.4%)",

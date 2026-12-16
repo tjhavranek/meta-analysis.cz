@@ -233,6 +233,10 @@
    "value": "0.00 against passive, 0.01 against active controls",
    "zero": true,
    "tail": "moderate evidence against any effect; 0.17 and 0.23 before the correction for publication bias"
+  },
+  "cbequity": {
+   "value": "no practically important link",
+   "zero": true
   }
  }
 }
