@@ -10,7 +10,7 @@
   "sign_change": "A reversal of sign is NOT an exclusion. The plotted index is defined on absolute magnitudes and exists either way; deleting such rows would be a second way of letting the rule decide the finding, which is the error the direction-blind rewrite was meant to end. Instead the builder detects `mean * corrected < 0`, draws that dot half filled, and names it in the caption, the tooltip and the SVG description, because the one thing a magnitude axis cannot say is that the number changed sign. `forward` is the clearest case: the puzzle's negative slope, -0.507, becomes +0.309 once corrected.",
   "small_base": "Where both the reported and the corrected level are economically negligible in the paper's own terms, a large percentage is a large relative change from a small base and says less than it looks. Such a row carries `small_base` and says why in `approximation`; the builder refuses to plot it otherwise, and the caption names them. This is disclosure, not exclusion. It is NOT a licence to divide by any small number: bma is plotted as no change because its own test finds no bias to correct and its authors decline a best-practice definition, where competition and students each print a corrected value their authors stand behind and keep their computed ratios.",
   "illustration": "A methods paper hosted here may enter on its own worked example: the literature it applies its correction to, even where that literature is external and this site holds no data for it. Conditions, all of them: the paper is one of the 55; both sides are quoted from it; the external literature appears in no other row; and the paper stands behind the illustration's finding rather than disclaiming it. That last condition is what separates `correlations`, which concludes from its example that 'the most reliable and informative studies in this area of research find no evidence of a positive correlation', from `pcc_survey`'s ICT example, whose own footnote says 'We make no inference about the ‘true’ unconditional average PCC of ICT.' Such a row is always drawn as a ring.",
-  "bottom_line": "Owner, 16 Dec 2026: the corrected side is the paper's own bottom line, the headline estimate in its abstract or conclusion, including best practice or controls where that is what the paper leads with; the comparator is the mean of reported estimates as the paper states it. One dot per paper: papers on the same literature each get their own dot. Reconciled from three independent audits (one Claude, two Codex astra)."
+  "bottom_line": "Owner, 16 Dec 2026: the corrected side is the paper's own bottom line, the headline estimate in its abstract or conclusion, including best practice or controls where that is what the paper leads with; the comparator is the mean of reported estimates as the paper states it. One dot per paper: papers on the same literature each get their own dot. Reconciled from three independent audits (one Claude, two Codex astra). The comparator is the mean the paper itself leads with: a simple mean, or a study-weighted mean where that is the paper's headline (owner, 16 Dec 2026)."
  },
  "rows": [
   {
@@ -32,13 +32,13 @@
   {
    "project": "sigma",
    "corrected": 0.3,
-   "mean": 0.8,
+   "mean": 0.9,
    "mean_from": "paper",
    "corrected_quote": "The mean elasticity conditional on the absence of these issues is 0.3.",
-   "note": "0.8 is the simple mean the paper states; it also gives 0.9 with each study weighted equally.",
+   "note": "0.9 is the mean the paper leads with, each study weighted equally; it reports a simple mean of 0.8 as well.",
    "quote_source": "pdf",
    "corrected_locator": "sigma2.pdf p.1 (abstract); 'these issues' are the publication bias, aggregation and first-order-condition problems named in the preceding sentence",
-   "mean_quote": "A simple mean of all estimates is 0.8."
+   "mean_quote": "The mean reported estimate of the elasticity of substitution is 0.9 when we give the same weight to each study"
   },
   {
    "project": "discrate",
@@ -52,15 +52,14 @@
   {
    "project": "esg",
    "corrected": 0.125,
-   "mean": 0.269,
+   "mean": 0.28,
    "mean_from": "paper",
    "corrected_quote": "Correcting for publication bias alone brings the typical effect down to between 0.08 and 0.17 points, depending on the method.",
    "tier": "range",
    "approximation": "plotted at 0.125, the midpoint of the 0.08 to 0.17 the paper reports for the whole sample; both ends are its own figures. The 0.12 the page quotes is the best-practice estimate for most of the world, and the paper reports 0.276 for the Middle East and near −0.11 for Southeast Asia, so it does not cover the same firms as an average over every estimate.",
    "quote_source": "pdf",
    "corrected_locator": "Havránek, Iršová et al., abstract: the sentence beginning 'Much of that reflects selective reporting'",
-   "mean_quote": "Table 2, All estimates 533, unweighted mean 0.269",
-   "mean_quote_kind": "table"
+   "mean_quote": "diversity raises ESG scores by about 0.28 points"
   },
   {
    "project": "water",
@@ -103,11 +102,11 @@
   },
   {
    "project": "migrant",
-   "corrected": 22,
+   "corrected": 17,
    "mean": 13,
    "mean_from": "paper",
-   "corrected_quote": "After correcting for this bias, the implied elasticity rises from an uncorrected average of 13 to approximately 22.",
-   "note": "both ends are the paper's own whole-literature figures. Its best-practice estimate of about 17, which the page quotes, conditions on the baseline regional specification -- Table 5 gives about 8 for national models -- so it is not commensurate with an uncorrected mean taken across every design.",
+   "corrected_quote": "Our best-practice estimates, which net out publication bias and prioritize the most granular data, imply an elasticity of about 17 in our baseline regional specification",
+   "note": "17 is the paper's best-practice consensus, its baseline regional specification; a simple bias correction gives 22.",
    "quote_source": "pdf",
    "corrected_locator": "Iršová et al., section 1: the sentence follows the precision-selection result and precedes the relative-wage implication",
    "mean_quote": "the implied elasticity rises from an uncorrected average of 13"
@@ -173,7 +172,7 @@
   {
    "project": "education",
    "corrected": -0.037,
-   "mean": -0.171,
+   "mean": -0.19,
    "mean_from": "paper",
    "quote_source": "pdf",
    "tier": "table",
@@ -181,8 +180,8 @@
    "approximation": "The paper's headline answer is verbal - the elasticity is 'close to zero' - so the number here is its best-practice estimate from Table 6 rather than a figure it puts in the abstract. The Table 6 figure is a synthetic study: publication characteristics are set at their sample maxima, the standard error and OLS at their minima, and the endogeneity control at its maximum.",
    "corrected_quote": "The 'best-practice' estimation in Table 6 yields a partial coefficient of −0.037 with a 95% confidence interval of (−0.055; −0.019).",
    "corrected_locator": "education2.pdf Table 6 ('All estimates', BMA column), p.21; restated in prose on p.22",
-   "mean_quote": "characterized by a mean of -0.171 and a median of -0.103",
-   "note": "-0.171 is the simple mean of the reported estimates; Table 2 also gives a study-weighted -0.186."
+   "mean_quote": "the mean reported value of the tuition-enrolment partial correlation coefficient, −0.19 (shown in Table 2), is significantly exaggerated by the presence of publication bias",
+   "note": "-0.19 is the mean the paper itself names, each study weighted equally (Table 2 gives a simple mean of -0.171)."
   },
   {
    "project": "risk",

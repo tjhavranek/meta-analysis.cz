@@ -1057,8 +1057,13 @@ table.catalogue li{ margin-bottom:var(--s2); font-size:var(--f-1); line-height:1
 .release-note > summary{ cursor:pointer; font-weight:600; color:var(--ink); }
 .figmethod > p{ margin:var(--s3) 0 0; }
 .cfig a{ text-decoration:none; }
-.cfig circle{ transition:r .12s ease; }
-.cfig a:hover circle, .cfig a:focus circle{ r:15; }
+/* enlarge the whole mark, not each circle: a half-filled dot is a circle plus a half-disc
+   path, and growing only the circle pulled the two apart */
+.cfig a:not([aria-hidden]){ transform-box:fill-box; transform-origin:center;
+  transition:transform .12s ease; }
+.cfig a:not([aria-hidden]):hover, .cfig a:not([aria-hidden]):focus{ transform:scale(1.6); }
+.cfig-swipe{ display:none; margin:0 0 var(--s2); font-size:.85em; color:var(--ink-soft); }
+@media (max-width:44rem){ .cfig-swipe{ display:block; } }
 .cfig .cfl{ font:600 15px/1 var(--sans); fill:var(--ink); }
 .cfig .cfa{ font:400 14px/1 var(--sans); fill:var(--ink-soft);
   letter-spacing:.02em; text-transform:uppercase; }

@@ -606,7 +606,7 @@ def build(check=False):
            f'{len(down)} moved toward zero, {n_up} away from it. ')
         + (f'{len(flat)} did not move. ' if flat else '')
         + f'The median revision is {med:+.0f}%. '
-        + 'Hover a dot for its own numbers.'
+        + 'Hover over a dot for its numbers; click or tap it for the paper&rsquo;s result.'
         '<details class="figmethod"><summary>How this figure is built, what the rings and '
         'half-filled dots mean, and which papers it leaves out</summary>'
 
@@ -700,7 +700,10 @@ def build(check=False):
     # 760-unit box to whatever width it is given -- 47% on a phone, which put the axis labels
     # at 5px. The other two figures on the site already scroll rather than shrink.
     open(FRAG, "w", encoding="utf-8", newline="\n").write(
-        '<figure class="cfig-wrap">\n<div class="cfig-scroll">\n' + "\n".join(p)
+        '<figure class="cfig-wrap">\n'
+        # phones only (style.css): the drawing is wider than the screen and scrolls
+        '<p class="cfig-swipe">Swipe the chart sideways to see all of it.</p>\n'
+        '<div class="cfig-scroll">\n' + "\n".join(p)
         + "\n</div>\n" + caption + "\n</figure>\n")
     print(f"  wrote {os.path.relpath(FRAG, BASE)}  ({len(out)} of {n_all} papers, "
           f"{len(down)} down, median {med:+.0f}%, {excl} exclusions recorded)")
