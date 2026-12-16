@@ -232,7 +232,7 @@
  {
   "project": "alphas",
   "question": "What explains the variation in hedge fund alpha?",
-  "short": "hedge fund variation"
+  "short": "hedge fund alpha, latest years"
  },
  {
   "project": "correlations",
@@ -277,7 +277,7 @@
  {
   "project": "spillovers_bias",
   "question": "Is the FDI spillover literature affected by publication bias?",
-  "short": "publication bias in the fdi spillover li"
+  "short": "publication bias in FDI spillovers"
  },
  {
   "project": "social_comparison",
