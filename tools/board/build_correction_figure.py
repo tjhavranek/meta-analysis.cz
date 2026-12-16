@@ -436,7 +436,7 @@ def build(check=False):
                  f'stroke="var(--rule)"/>')
         if major:
             p.append(f'<text x="{x:.1f}" y="{AX + 20}" text-anchor="middle" class="cfa">'
-                     f'{t:+.0f}%</text>')
+                     + ("0%" if abs(t) < 0.01 else f'{t:+.0f}%') + '</text>')
         t += 25.0
     p.append(f'<line x1="{L}" y1="{AX}" x2="{W - RM}" y2="{AX}" stroke="var(--rule)"/>')
     zx, mx = X(0.0), X(med)
@@ -449,6 +449,14 @@ def build(check=False):
     p.append(f'<text x="{mx:.1f}" y="{top - 12}" text-anchor="middle" class="cfl">'
              f'median {med:+.0f}%</text>')
 
+    # The enlarged click targets go first, behind every visible dot: drawn inside each dot's
+    # own link they overlapped the neighbours, and a click on one dot could open another
+    # paper (32 of 48 dots, found by a review on 16 Dec 2026). Behind the dots, a click on a
+    # visible dot always reaches that dot, and only the empty margin falls to the nearest.
+    # They carry no <title>, so each paper still has exactly one tooltip.
+    for r, x, y in placed:
+        p.append(f'<a href="#{E(r["project"])}" tabindex="-1" aria-hidden="true">'
+                 f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{R * 2}" fill="transparent"/></a>')
     for r, x, y in placed:
         mag = min(abs(r["rev"]), 100.0) / 100.0
         op = 0.30 + 0.70 * mag
@@ -483,8 +491,6 @@ def build(check=False):
             tip += (' Both levels are economically negligible, so the percentage is a large '
                     'relative change from a small base.')
         p.append(f'<a href="#{E(r["project"])}"><title>{E(tip)}</title>')
-        # an invisible target twice the dot: 18 user-units is a small thing to hit with a thumb
-        p.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{R * 2}" fill="transparent"/>')
         if r.get("flipped"):
             # a dot whose sign reversed is drawn half filled (owner, 16 Dec 2026): same place,
             # size and colour as any other dot, the left half solid and the right half open
@@ -653,7 +659,7 @@ def build(check=False):
         f'of those {n_all - len(out)} is written down with its reason, individually, in '
         '<a href="/tools/board/correction_ratios.json">correction_ratios.json</a>.</p>'
 
-        + f'<p><b>If you distrust means</b>, there is a second reading. {n_computed} of the '
+        + (f'<p><b>If you distrust means</b>, there is a second reading. {n_computed} of the '
         f'{len(out)} comparators are computed here rather than quoted from a paper. For the '
         f'{n_alt} of those taken from the harmonised table they are winsorised means; use the '
         f'median of those literatures&rsquo; estimates instead and the overall median revision '
@@ -664,6 +670,9 @@ def build(check=False):
         'corrected value need not be in the same units as the estimate column at all, so a '
         'median taken from that column would not be a comparator. The check covers only the '
         'estimates this site holds, under the same standard-error selection.</p>'
+           # with no comparator left that comes from the harmonised table, the swap changes
+           # nothing and the paragraph would describe an empty set
+           if n_alt else '')
 
         + (f'<p><b>Off the scale.</b> {len(offscale)} of the dots are drawn at the right-hand '
            'edge because their revisions run past the end of it: '

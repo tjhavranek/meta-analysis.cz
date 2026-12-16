@@ -242,7 +242,7 @@ def build(check=False):
                     if refs.get(p) else "")
             items.append(
                 f'<div class="result" id="{esc(p)}" data-field="{esc(f)}" '
-                f'data-search="{esc((q + " " + r["parameter"] + " " + r["headline"] + " " + p).lower())}">\n'
+                f'data-search="{esc((q + " " + r["parameter"] + " " + r["headline"] + " " + qs[p].get("short", "") + " " + p).lower())}">\n'
                 f'<h3>{esc(q)}</h3>\n'
                 f'<p class="r-answer">{esc(r["sentence"])}</p>\n'
                 f'{flag}{cite}'
@@ -399,6 +399,21 @@ figure came from.</p>
       : shown + ' of ' + results.length + ' results';
   }}
   q.addEventListener('input', apply);
+  /* A dot in the figure links to its card. If a search or a field chip has hidden that card,
+     clear them first, or the jump lands on nothing. */
+  function reveal() {{
+    var id = decodeURIComponent((location.hash || '').slice(1)),
+        el = id && document.getElementById(id);
+    if (!el || !el.classList.contains('result') || !el.hidden) return;
+    q.value = ''; field = '';
+    chips.forEach(function (o) {{ o.classList.toggle('is-on', !o.getAttribute('data-field')); }});
+    apply();
+    el.scrollIntoView();
+  }}
+  window.addEventListener('hashchange', reveal);
+  [].slice.call(document.querySelectorAll('svg.cfig a')).forEach(function (a) {{
+    a.addEventListener('click', function () {{ setTimeout(reveal, 0); }});
+  }});
   chips.forEach(function (c) {{
     c.addEventListener('click', function () {{
       field = c.getAttribute('data-field');
