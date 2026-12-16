@@ -1125,6 +1125,9 @@
      "anchor": "sec-endnotes"
     }
    ],
+   "headline_question": "Does a weaker central bank balance sheet mean higher inflation?",
+   "headline": "no practically important link (a partial correlation of −0.039)",
+   "headline_url": "https://meta-analysis.cz/results/#cbequity",
    "data": {
     "parquet": "https://meta-analysis.cz/data/v1/cbequity/cbequity.parquet",
     "csv": "https://meta-analysis.cz/data/v1/cbequity/cbequity.csv",
