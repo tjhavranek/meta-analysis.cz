@@ -56,6 +56,12 @@ Frontmatter
                            item's date is the recording's), optionally video_play_at and
                            video_start (seconds; where the item's part of a longer recording
                            begins); poster item-img/<slug>-video.jpg
+    video_shape            "portrait" for an upright 9:16 file (a phone short): the player is
+                           9:16, at most 380 px wide and centred, its poster too
+    video_published        YYYY-MM-DD the video itself first went out, when that is later
+                           than the item's date (a clip made after the text); else the date
+    video_credit           a short line under a file player (who filmed what, music licence);
+                           inline markdown links allowed
 
 Design notes
   * The complete item list is in the HTML. JavaScript only filters what is already
@@ -1135,7 +1141,11 @@ def file_player(a, en=False):
         sys.exit(f'{a["file"]}: video_start must be whole seconds within the video')
     x, y = _play_at(a, "video_play_at")
     img = f"{PATH}/item-img/{poster.name}"
-    return (f'<div class="vf"><video controls playsinline preload="none" poster="{img}" '
+    shape = a.get("video_shape", "")
+    if shape not in ("", "portrait"):
+        sys.exit(f'{a["file"]}: video_shape must be "portrait" or absent')
+    cls = "vf vf-tall" if shape else "vf"
+    return (f'<div class="{cls}"><video controls playsinline preload="none" poster="{img}" '
             f'src="{esc(src + (f"#t={start}" if start else ""))}" '
             f'aria-label="{esc("Video: " + a["headline"])}">'
             f'<a href="{esc(src)}">{"Download the video (MP4)" if en else "Stáhnout video (MP4)"}'
@@ -1526,7 +1536,11 @@ def write_item(a):
         # a player that starts inside a longer recording says so (see file_player)
         at = ("" if yt or not a.get("video_start") else
               f'{"Speech from" if en else "Projev od"} {yt_dur(int(a["video_start"]))} · ')
-        player = (f'      <div class="yt-item">{facade}<p class="yt-alt">{at}'
+        # an upright file (video_shape) narrows the whole item, so the line under it lines up
+        tall = "" if yt or not a.get("video_shape") else " yt-tall"
+        cred = ("" if yt or not a.get("video_credit") else
+                f'<p class="yt-cred">{_inline(a["video_credit"])}</p>')
+        player = (f'      <div class="yt-item{tall}">{facade}{cred}<p class="yt-alt">{at}'
                   f'<a href="{esc(out)}" rel="external">{out_label}</a></p></div>\n')
         # A text that is not itself the recording but carries one at its head (an article
         # with the video of a later talk): `youtube_heading` and `youtube_lead` set the player
@@ -1551,7 +1565,9 @@ def write_item(a):
                                      f"PT{_r // 60}M{_r % 60}S",
                          **({"embedUrl": f"https://www.youtube-nocookie.com/embed/{a['youtube']}",
                              "url": yt_watch(a)} if yt else
-                            {"contentUrl": a["video_file"], "datePublished": a["date"],
+                            {"contentUrl": a["video_file"],
+                             # `video_published`: a video made after the text it goes with
+                             "datePublished": a.get("video_published") or a["date"],
                              **({"url": a["video_url"]} if a.get("video_url") else {})}),
                          "inLanguage": lang,
                          **({"creator": node["author"]} if a.get("youtube_title")
@@ -1563,9 +1579,11 @@ def write_item(a):
         # a shared link to a recording's page previews its poster, unless the page already has
         # a card image of its own
         if not og_head:
+            # the poster's own size: an upright phone video has a 720 x 1280 poster, not 960 x 540
+            _pw, _ph = _img_size(KDIR / "item-img" / poster_url.rsplit("/", 1)[1]) or (960, 540)
             og_head = (f'<meta property="og:image" content="{poster_url}" />\n'
-                       '<meta property="og:image:width" content="960" />\n'
-                       '<meta property="og:image:height" content="540" />\n'
+                       f'<meta property="og:image:width" content="{_pw}" />\n'
+                       f'<meta property="og:image:height" content="{_ph}" />\n'
                        f'<meta property="og:image:alt" content="'
                        f'{esc(("Audio: " if a["media"] == "audio" else "Video: ") + a["headline"])}" />\n'
                        '<meta name="twitter:card" content="summary_large_image" />\n'

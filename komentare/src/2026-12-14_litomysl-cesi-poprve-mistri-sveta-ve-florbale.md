@@ -9,6 +9,18 @@ related: "litomysl-florbal-od-ctyr-let"
 images: "2026-12_florbal-tampere-filip-lucie.jpg"
 image_alt: "Dvě děti v červených dresech české reprezentace s českými vlajkami namalovanými na tvářích sedí na tribuně zaplněné haly; za nimi jsou diváci, převážně v modrém."
 image_credit: "Filip a Lucie v Nokia Areně mezi finskými fanoušky. Foto: Tomáš Havránek"
+video_file: "https://tjhavranek.github.io/media/florbal-litomysl-tampere-2026/florbal-litomysl-tampere-2026.mp4"
+video_seconds: "63"
+video_upload: "2026-12-17T14:12:31+01:00"
+video_shape: "portrait"
+video_published: "2026-12-17"
+video_play_at: "50% 86%"
+youtube_title: "Florbal Litomyšl na zlatém MS · Tampere 2026"
+youtube_description: "S dětmi jsme jeli z Litomyšle do Tampere na mistrovství světa ve florbale 2026. Viděli jsme semifinále s Finskem i finále, v němž Češi porazili Švédsko 2:1 a poprvé získali zlato."
+youtube_anchor: "video"
+youtube_heading: "Video z Tampere"
+youtube_lead: "Filip s Lucií nám ve čtvrtfinále tipovali stříbro. Takhle rádi se snad ještě nespletli. Video má české titulky, komentář namluvila umělá inteligence mým hlasem."
+video_credit: "Rozhovor: @ceskyflorbal. Zápasové záběry a fotografie: IFF a Český florbal. Hudba: Scott Buckley, „Victor Lux“ ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [scottbuckley.com.au](https://www.scottbuckley.com.au)). Ostatní záběry: rodinný archiv."
 ---
 
 # Češi poprvé mistři světa ve florbale! Reportáž z Tampere
