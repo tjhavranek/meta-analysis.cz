@@ -5,7 +5,7 @@ date: "2026-10-01"
 updated: "2026-12-18"
 headline: "Proč chceme mít všechny čtyři děti na litomyšlském gymnáziu"
 byline: "Tomáš Havránek"
-word_count: "1281"
+word_count: "1298"
 title_tag: "Proč chceme mít všechny čtyři děti na Gymnáziu Aloise Jiráska v Litomyšli"
 description: "Zkušenost rodiče a absolventa: fakta o Gymnáziu Aloise Jiráska v Litomyšli, přijímačky 2027, den otevřených dveří."
 og_image: "2026-10-01_litomysl-gymnazium-foto.jpg"
@@ -63,7 +63,7 @@ Pro zájemce o osmileté i čtyřleté studium je den otevřených dveří ve 
 
 ## Co děti na gymnáziu dělají {#balonky}
 
-Třeba ročníkový projekt v sekundě: Dan zkoumal, kam doletí balónky s GPS hodinkami, a soutěžil přitom s umělou inteligencí.
+Třeba ročníkový projekt v sekundě: Dan zkoumal, kam doletí balónky s GPS hodinkami, a soutěžil přitom s umělou inteligencí. Jak to celé probíhalo, popsala Zuzana v článku [Syn proti umělé inteligenci: kam doletí balónky s GPS?](/komentare/litomysl-kdo-lip-odhadne-kam-doleti-balonky/)
 
 [Je mi 13. Odhadnu líp než AI, kam doletí balónky?](https://www.youtube.com/watch?v=g6YxDz-zYNs)
 
