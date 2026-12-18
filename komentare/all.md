@@ -22,7 +22,7 @@ Náš třináctiletý Dan si letos pro ročníkový projekt na Gymnáziu Aloise 
 
 Dan si to počítal sám, bez AI. Řešil i to, jestli smí použít předpověď počasí, když ji taky počítají počítače. Usoudil, že předpovědní model ještě umělá inteligence není. V obýváku zkoušel, jak rychle balónky stoupají, když jsou tři, a jak rychle klesají, když jeden praskne a zbudou dva. Z předpovědi vyčetl, jak silně a odkud fouká v různých výškách. Z toho všeho pak počítal, jak dlouho asi budou balónky ve vzduchu a kam doletí.
 
-Původně chtěl Dan dva větší balónky. Ty jsme se ale báli nafouknout, aby nepraskly, a dva menší zase hodinky neuzvedly. Nakonec tedy letěly tři menší. Probírali jsme i to, co když balónky doletí až do Polska a hodinky přejdou na roaming. Jeden snímek do prezentace mu udělal Claude. Dan ho předělal, ať to nevypadá jako od AI.
+Původně chtěl Dan dva větší balónky. Ty jsme se ale báli nafouknout, aby nepraskly, a dva menší zase hodinky neuzvedly. Nakonec tedy letěly tři menší. Probírali jsme i to, co když balónky doletí až do Polska a hodinky přejdou na roaming.
 
 *Mapa 1: Všechny čtyři lety z Litomyšle, čísla označují místa přistání. Černě skutečné trasy, červeně Danovy tipy, modře tipy AI, fialově Claudeovy tipy mimo soutěž. Mapu nakreslil Dan, podklad © přispěvatelé OpenStreetMap. Kliknutím ji zvětšíte.*
 
