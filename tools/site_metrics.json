@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-11-14T18:13:29+00:00",
- "repec_release": "2026-10",
+ "generated_at": "2026-12-18T05:52:14+00:00",
+ "repec_release": "2026-11",
  "th_czech10": 1,
- "th_top_percent": 0.3,
+ "th_top_percent": 0.4,
  "th_cohort_year": 2013,
  "th_cohort_rank": 2,
- "zi_women10": 50,
+ "zi_women10": 54,
  "zi_cohort_year": 2015,
  "zi_cohort_rank": 5,
  "zi_highest_woman_cz": true,
- "th_scholar_citations": 10601,
- "th_scholar_as_of": "2026-11-14",
+ "th_scholar_citations": 10805,
+ "th_scholar_as_of": "2026-12-18",
  "sources": {
   "scholar": "https://scholar.google.com/citations?user=BF0BvBkAAAAJ&hl=en"
  }
