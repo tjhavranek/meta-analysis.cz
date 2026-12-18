@@ -21,7 +21,7 @@
  ],
  "license": "https://creativecommons.org/licenses/by/4.0/",
  "license_note": "CC BY 4.0; u převzatých textů uveďte i původní vydání.",
- "count": 284,
+ "count": 285,
  "generated_from": [
   "komentare/src/*.md",
   "komentare/social-posts.json"
@@ -6085,6 +6085,31 @@
    ],
    "provenance": "self_published",
    "genre": "travelogue"
+  },
+  {
+   "id": "posts-2026-12-18",
+   "title": "School projects have become a bit more demanding since my time. For this one I drove from Litomyšl to a…",
+   "date": "2026-12-18",
+   "date_precision": "day",
+   "section": "Posts (ze sítí)",
+   "category": "posts",
+   "language": "en",
+   "outlet": "LinkedIn",
+   "authors": [
+    "Zuzana Havránková"
+   ],
+   "media": "text",
+   "original_url": "https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7539652177678655488",
+   "url": "https://meta-analysis.cz/komentare/posts/2026-12-18-school-projects-have-become-a-bit-more-demanding/",
+   "collection_url": "https://meta-analysis.cz/komentare/posts/#2026-12-18",
+   "text_status": "published_full_text",
+   "genre": "social_post",
+   "provenance": "self_published",
+   "word_count": 45,
+   "text": "School projects have become a bit more demanding since my time. For this one I drove from Litomyšl to a forest near Zlín and back (about 300 km), because that is where my son's balloons came down with his GPS watch.\n\nFull story here: https://lnkd.in/dD-dqHhq",
+   "link_map": {
+    "https://lnkd.in/dD-dqHhq": "https://youtu.be/wRjWCPwXbQQ"
+   }
   },
   {
    "id": "posts-2026-12-07",

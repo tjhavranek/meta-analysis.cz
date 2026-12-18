@@ -2776,6 +2776,26 @@ def write_socials_page():
             imgs += (f'\n        <img src="{PATH}/social-img/{esc(f)}"'
                      f' alt="{esc(alts[i] if i < len(alts) else "")}"'
                      f' loading="lazy" decoding="async"{wh}>')
+        # `videos`: films the post points to, played here like the site's other YouTube
+        # players (a local poster, nothing requested from Google before the click). Each is
+        # {"youtube", "seconds", "upload", "title", "label"}; poster item-img/post-<slug>-<id>-yt.jpg.
+        vids, vnodes = "", []
+        for v in p.get("videos") or []:
+            b = {"file": f"social-posts.json ({p['slug']})", "slug": f"post-{p['slug']}-{v['youtube']}",
+                 "youtube": v["youtube"], "youtube_seconds": v["seconds"],
+                 "youtube_upload": v["upload"], "youtube_title": v["title"],
+                 "youtube_play_at": v.get("play_at", ""), "headline": v["title"]}
+            vids += (f'\n        <div class="yt-item post-video"><p class="post-video-label">'
+                     f'{esc(v["label"])}</p>{yt_facade(b, lang == "en")}<p class="yt-alt">'
+                     f'<a href="{esc(yt_watch(b))}" rel="external">'
+                     f'{"Open on YouTube" if lang == "en" else "Otevřít na YouTube"}</a></p></div>')
+            _s = int(v["seconds"])
+            vnodes.append({"@type": "VideoObject", "name": v["title"],
+                           "description": v.get("description") or v["title"],
+                           "thumbnailUrl": f"{SITE}{PATH}/item-img/{b['slug']}-yt.jpg",
+                           "uploadDate": v["upload"], "duration": f"PT{_s // 60}M{_s % 60}S",
+                           "embedUrl": f"https://www.youtube-nocookie.com/embed/{v['youtube']}",
+                           "url": yt_watch(b), "inLanguage": v.get("lang", lang)})
         orig = (f' <a class="post-src" href="{esc(p["url"])}" rel="nofollow">'
                 f'{"originál" if lang == "cs" else "original"}</a>') if p.get("url") else ""
         # Several posts say "link in the comments". Those links are in the export's
@@ -2814,7 +2834,7 @@ def write_socials_page():
                 for s, d in p["link_map"].items())
             lm = f'\n        <div class="post-links"><p>{lab}</p><ul>{items}</ul></div>'
         perma = f"{PATH}/posts/{p['slug']}/"
-        content = f'        {_social_html(p["text"])}{ro}{cl}{lm}{imgs}'
+        content = f'        {_social_html(p["text"])}{ro}{cl}{lm}{imgs}{vids}'
         # The collection keeps the anchor id so old #YYYY-MM-DD links still scroll, and
         # its date is now the ordinary <a href> a crawler follows to reach the post's
         # own page. JSON-LD is not a discovery mechanism; a link is.
@@ -2855,6 +2875,8 @@ def write_socials_page():
             node["sameAs"] = p["url"]
         if p.get("images"):
             node["image"] = [f"{SITE}{PATH}/social-img/{f}" for f in p["images"]]
+        if vnodes:
+            node["video"] = vnodes
         # One entity, one @id. The collection references the post; it does not restate
         # it. Two full nodes with identical text and different @ids would assert two
         # different things exist.
@@ -2870,7 +2892,7 @@ def write_socials_page():
             f'</span><span>Zuzana Havránková</span><span>LinkedIn</span></div>\n'
             f'      </div>\n'
             f'        {_social_html(_social_body_after_headline(p["text"]))}'
-            f'{ro}{cl}{lm}{imgs}\n'
+            f'{ro}{cl}{lm}{imgs}{vids}\n'
             f'      <div class="provenance"><p>'
             + (((f'Původně zveřejněno na <a href="{esc(p["url"])}" rel="nofollow">'
                  'LinkedInu</a>. ') if lang == "cs" else

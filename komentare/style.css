@@ -359,6 +359,9 @@ iframe.yt { min-height: 200px; }
 /* an upright phone video (video_shape: portrait): 9:16, narrow, centred with its lines */
 .vf.vf-tall { aspect-ratio: 9 / 16; }
 .yt-item.yt-tall { max-width: 380px; margin-left: auto; margin-right: auto; }
+/* films a social post points to (videos: in social-posts.json) */
+.post-video { margin: 1.25rem 0 0; }
+.post-video-label { margin: 0 0 0.4rem; font-weight: 600; }
 .yt-cred { margin: 0.35rem 0 0; font-size: 0.85rem; line-height: 1.45; color: var(--muted); }
 .vf video { display: block; object-fit: contain; background: #000; }
 .vf-cover { padding: 0; border: 0; background: #000; color: #fff; cursor: pointer; }
