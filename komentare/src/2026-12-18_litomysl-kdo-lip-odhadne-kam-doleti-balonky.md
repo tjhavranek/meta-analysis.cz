@@ -4,7 +4,7 @@ outlet: "meta-analysis.cz"
 date: "2026-12-18"
 headline: "Syn proti umělé inteligenci: kam doletí balónky s GPS?"
 byline: "Zuzana Havránková"
-word_count: "834"
+word_count: "827"
 perex: "Třináctiletý Dan zavěsil pod balónky s héliem dětské GPS hodinky a před každým startem tipoval místo přistání on i umělá inteligence. Balónky letěly čtyřikrát, nejdál až ke Zlínu, a hodinky z posledního letu jsou pořád někde na Vysočině."
 related: "litomysl-proc-vsechny-ctyri-deti-na-gymnazium"
 youtube: "g6YxDz-zYNs"
@@ -54,7 +54,5 @@ Nejtěžší nakonec bylo odhadnout, jak dlouho balónky poletí. Manžel jim d�
 Claude Danovi napsal: „Poctivě: nejsem úplně nezávislá AI, protože si pamatuju minulé lety.“ Jenže Dan si je pamatoval taky. Ze čtyř letů a remízy 2:2 bych si netroufla nic vyvozovat.
 
 Hodinky ze čtvrtého letu jsme ve sněhu a mlze nenašli. Nejspíš visí i s balónky někde v koruně stromu. Až přijde pořádná vichřice, půjdeme se podívat, jestli nespadly. Plast po sobě v lese nechat nechceme a o hodinky bychom taky neradi přišli. Snad v tom izolačním pouzdře do té doby vydrží i baterie.
-
-Na Danově kanálu je i minutová verze:
 
 [Minutová verze](https://www.youtube.com/watch?v=tQWxI8kU9E4)

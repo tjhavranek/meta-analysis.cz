@@ -44,8 +44,6 @@ Claude Danovi napsal: „Poctivě: nejsem úplně nezávislá AI, protože si pa
 
 Hodinky ze čtvrtého letu jsme ve sněhu a mlze nenašli. Nejspíš visí i s balónky někde v koruně stromu. Až přijde pořádná vichřice, půjdeme se podívat, jestli nespadly. Plast po sobě v lese nechat nechceme a o hodinky bychom taky neradi přišli. Snad v tom izolačním pouzdře do té doby vydrží i baterie.
 
-Na Danově kanálu je i minutová verze:
-
 [Minutová verze](https://www.youtube.com/watch?v=tQWxI8kU9E4)
 
 ---
