@@ -139,6 +139,8 @@ main { padding: 2.75rem 0 4rem; }
 /* Figures that ran with the text: the D35 maps, the match photographs. */
 .item-fig { margin: 1.6rem 0; }
 .item-fig img { width: 100%; height: auto; border-radius: 3px; display: block; }
+.item-fig img.tall { width: auto; max-width: 100%; max-height: 75vh; margin: 0 auto; }
+.item-fig:has(img.tall) figcaption { text-align: center; }
 .item-fig figcaption { font-size: 0.8rem; color: var(--muted); margin-top: 0.4rem; }
 
 /* ------------------------------------------------------------------ single */
@@ -352,6 +354,8 @@ main { padding: 2.75rem 0 4rem; }
 iframe.yt { min-height: 200px; }
 .yt-item { margin: 0 0 1.75rem; max-width: var(--measure); }
 .yt-alt { margin: 0.35rem 0 0; font-size: 0.83rem; text-align: right; color: var(--muted); }
+/* a tap target, not an 18 px line glued to the player */
+.yt-alt a { display: inline-block; padding: 0.3rem 0; }
 /* A video file (file_player in build.py): the browser's own <video>, and over it, once the
    script has run, the same poster, play mark and length as on the YouTube players. */
 .vf { position: relative; aspect-ratio: 16 / 9; border: 1px solid var(--rule); background: #000; }
@@ -359,7 +363,7 @@ iframe.yt { min-height: 200px; }
 /* an upright phone video (video_shape: portrait): 9:16, narrow, centred with its lines */
 .vf.vf-tall { aspect-ratio: 9 / 16; }
 .yt-tall .yt { aspect-ratio: 9 / 16; }
-.yt-item.yt-tall { max-width: 380px; margin-left: auto; margin-right: auto; }
+.yt-item.yt-tall { max-width: 380px; max-width: min(380px, calc(78svh * 9 / 16)); margin-left: auto; margin-right: auto; }
 /* films a social post points to (videos: in social-posts.json) */
 .post-video { margin: 1.25rem 0 0; }
 .post-video-label { margin: 0 0 0.4rem; font-weight: 600; }

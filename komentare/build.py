@@ -1021,7 +1021,7 @@ def yt_facade(a, en=False, eager=False):
              f'<a href="{esc(embed + "?autoplay=1&rel=0")}" '
              f'referrerpolicy="strict-origin-when-cross-origin" aria-label="{esc(label)}">'
              f'<img src="{PATH}/item-img/{poster.name}" alt="">'
-             f'<span class="p" style="left:{x};top:{y}" aria-hidden="true"></span>'
+             f'<span class="p" style="left:{x};top:min({y},calc(100% - 34px))" aria-hidden="true"></span>'
              f'<span class="d" aria-hidden="true">{yt_dur(secs)}</span></a>')
     lazy = "" if eager else ' loading="lazy"'
     return (f'<iframe class="yt" src="{embed}" srcdoc="{esc(inner)}" '
@@ -1189,7 +1189,7 @@ def file_player(a, en=False):
             f'<a href="{esc(src)}">{"Download the video (MP4)" if en else "Stáhnout video (MP4)"}'
             f'</a></video><button type="button" class="vf-cover" '
             f'aria-label="{esc(_play_label(a, secs, en))}" hidden><img src="{img}" alt="">'
-            f'<span class="p" style="left:{x};top:{y}" aria-hidden="true"></span>'
+            f'<span class="p" style="left:{x};top:min({y},calc(100% - 34px))" aria-hidden="true"></span>'
             f'<span class="d" aria-hidden="true">{yt_dur(secs)}</span></button></div>'
             f'{VF_SCRIPT}')
 
@@ -1581,8 +1581,8 @@ def write_item(a):
         tall = "" if yt or not a.get("video_shape") else " yt-tall"
         cred = ("" if yt or not a.get("video_credit") else
                 f'<p class="yt-cred">{_inline(a["video_credit"])}</p>')
-        player = (f'      <div class="yt-item{tall}">{facade}{cred}<p class="yt-alt">{at}'
-                  f'<a href="{esc(out)}" rel="external">{out_label}</a></p></div>\n')
+        player = (f'      <div class="yt-item{tall}">{facade}<p class="yt-alt">{at}'
+                  f'<a href="{esc(out)}" rel="external">{out_label}</a></p>{cred}</div>\n')
         # A text that is not itself the recording but carries one at its head (an article
         # with the video of a later talk): `youtube_heading` and `youtube_lead` set the player
         # apart from the text below it, and `youtube_anchor` lets the text link to it.
@@ -2661,9 +2661,12 @@ def figure_html(f, alt, caption):
     dim = f' width="{wh[0]}" height="{wh[1]}"' if wh else ""
     # The image is its own link: a map or a slide is often too small to read inline, and
     # opening the full-size file needs no script and works on every phone.
+    # an upright photo keeps its own width and is centred, instead of being blown up to
+    # the full column and a screen and a half tall
+    tall = ' class="tall"' if wh and wh[1] > wh[0] else ""
     return (f'<figure class="item-fig">'
             f'<a href="{PATH}/item-img/{esc(f)}">'
-            f'<img src="{PATH}/item-img/{esc(f)}" alt="{esc(alt)}"'
+            f'<img{tall} src="{PATH}/item-img/{esc(f)}" alt="{esc(alt)}"'
             f' loading="lazy" decoding="async"{dim}></a>'
             f'<figcaption>{_inline(caption)}</figcaption></figure>')
 
@@ -2850,7 +2853,7 @@ def write_socials_page():
                 for s, d in p["link_map"].items())
             lm = f'\n        <div class="post-links"><p>{lab}</p><ul>{items}</ul></div>'
         perma = f"{PATH}/posts/{p['slug']}/"
-        content = f'        {_social_html(p["text"])}{ro}{cl}{lm}{imgs}{vids}'
+        content = f'        {_social_html(p["text"])}{ro}{cl}{imgs}{vids}{lm}'
         # The collection keeps the anchor id so old #YYYY-MM-DD links still scroll, and
         # its date is now the ordinary <a href> a crawler follows to reach the post's
         # own page. JSON-LD is not a discovery mechanism; a link is.
@@ -2908,7 +2911,7 @@ def write_socials_page():
             f'</span><span>Zuzana Havránková</span><span>LinkedIn</span></div>\n'
             f'      </div>\n'
             f'        {_social_html(_social_body_after_headline(p["text"]))}'
-            f'{ro}{cl}{lm}{imgs}{vids}\n'
+            f'{ro}{cl}{imgs}{vids}{lm}\n'
             f'      <div class="provenance"><p>'
             + (((f'Původně zveřejněno na <a href="{esc(p["url"])}" rel="nofollow">'
                  'LinkedInu</a>. ') if lang == "cs" else

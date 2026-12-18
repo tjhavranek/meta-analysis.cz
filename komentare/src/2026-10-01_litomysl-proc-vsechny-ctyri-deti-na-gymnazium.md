@@ -14,7 +14,7 @@ og_image_creator: "Tadeáš Bednarz"
 og_image_credit: "Foto: Tadeáš Bednarz, Wikimedia Commons, CC BY-SA 4.0 (oříznuto)"
 og_image_license: "https://creativecommons.org/licenses/by-sa/4.0/"
 og_image_source: "https://commons.wikimedia.org/wiki/File:Litomy%C5%A1l,_Gymn%C3%A1zium_Aloise_Jir%C3%A1ska_%282019%29_03.jpg"
-related: "litomysl-ai-za-me-udela-vetsinu-prace | litomysl-glitcast-skola-a-umela-inteligence"
+related: "litomysl-ai-za-me-udela-vetsinu-prace | litomysl-glitcast-skola-a-umela-inteligence | litomysl-kdo-lip-odhadne-kam-doleti-balonky"
 youtube: "ddieq949l2Y"
 youtube_seconds: "2817"
 youtube_upload: "2026-11-21T13:57:04+01:00"
@@ -61,13 +61,13 @@ Přednáška „Umělá inteligence za mě udělá většinu práce. Mám se bá
 
 Pro zájemce o osmileté i čtyřleté studium je den otevřených dveří ve středu 20. ledna. Je však potřeba se na něj předem [zaregistrovat](https://www.glit.cz/pro-uchazece/#den-otevrenych-dveri).
 
-*Tomáš Havránek je profesor ekonomie na Univerzitě Karlově, výzkumník (research affiliate) Meta-Research Innovation Center na Stanfordově univerzitě a Centre for Economic Policy Research v Londýně. Litomyšlské gymnázium sám absolvoval. Další jeho komentáře a litomyšlské sloupky najdete na [meta-analysis.cz/komentare](https://meta-analysis.cz/komentare/).*
-
 ## Co děti na gymnáziu dělají {#balonky}
 
 Třeba ročníkový projekt v sekundě: Dan zkoumal, kam doletí balónky s GPS hodinkami, a soutěžil přitom s umělou inteligencí.
 
 [Je mi 13. Odhadnu líp než AI, kam doletí balónky?](https://www.youtube.com/watch?v=g6YxDz-zYNs)
+
+*Tomáš Havránek je profesor ekonomie na Univerzitě Karlově, výzkumník (research affiliate) Meta-Research Innovation Center na Stanfordově univerzitě a Centre for Economic Policy Research v Londýně. Litomyšlské gymnázium sám absolvoval. Další jeho komentáře a litomyšlské sloupky najdete na [meta-analysis.cz/komentare](https://meta-analysis.cz/komentare/).*
 
 ## Gymnázium Aloise Jiráska v Litomyšli: fakta a odkazy {#fakta-a-odkazy}
 

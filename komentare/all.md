@@ -8,35 +8,38 @@ Tento soubor obsahuje text všech položek, u nichž archiv text drží (254 z c
 
 ---
 
-## Kdo líp odhadne, kam doletí balónky?
+## Syn proti umělé inteligenci: kam doletí balónky s GPS?
 
 *meta-analysis.cz, 18. prosince 2026. Zuzana Havránková.*
 
 Zdroj: https://meta-analysis.cz/komentare/litomysl-kdo-lip-odhadne-kam-doleti-balonky/
 
-Školní projekty jsou dnes o něco náročnější než za mých časů. Kvůli jednomu z nich jsem v listopadu najela asi 300 kilometrů, z Litomyšle do lesa u Zlína a zpátky. Přistály tam totiž synovy balónky s GPS hodinkami.
+Školní projekty jsou dnes o něco náročnější než za mých časů. Kvůli jednomu z nich jsem v listopadu najela asi 300 kilometrů, z Litomyšle do lesa u Zlína a zpátky. Přistály tam totiž synovy balónky s GPS hodinkami.
 
-Balónky se vzkazem pouštíme každý rok. Pokaždé se někdo ozval a napsal, kde je našel, třeba u Svitav nebo u Hradce Králové. Manžel odhadoval, že letí celý den, dokud nedojde hélium. Nikdo to neměřil.
+Balónky se vzkazem pouštíme každý rok. Pokaždé se někdo ozval a napsal, kde je našel, třeba u Svitav nebo u Hradce Králové. Manžel odhadoval, že letí celý den, dokud nedojde hélium. Nikdo to neměřil.
 
-Letos z toho třináctiletý Dan udělal ročníkový projekt na Gymnáziu Aloise Jiráska v Litomyšli. Jmenuje se „Let balónků pod dohledem GPS“ a je přihlášený do soutěže vědeckých projektů AMAVET. Pod tři fialové balónky s héliem zavěsil Dan dětské hodinky v izolačním pouzdře, aby přesně věděl, kde přistanou. Chtěl zjistit, jestli místo přistání odhadne líp než umělá inteligence. Mohl používat počítač i internet, jen se nesměl radit s AI. Před každým startem tipovali oba a bod bral ten, kdo byl blíž. AI dostala velikost balónků, hmotnost hodinek, místo a čas startu, předpověď větru si našla sama. Dan se podíval, odkud a jak rychle má foukat, a rychlost větru vynásobil odhadovanou dobou letu.
+Letos z toho třináctiletý Dan udělal ročníkový projekt na Gymnáziu Aloise Jiráska v Litomyšli. Jmenuje se „Let balónků pod dohledem GPS“ a je přihlášený do soutěže vědeckých projektů AMAVET. Pod tři fialové balónky s héliem zavěsil Dan dětské hodinky v izolačním pouzdře, aby přesně věděl, kde přistanou. Chtěl zjistit, jestli místo přistání odhadne líp než umělá inteligence. Mohl používat počítač i internet, jen se nesměl radit s AI. Před každým startem tipovali oba a bod bral ten, kdo byl blíž. AI dostala velikost balónků, hmotnost hodinek, místo a čas startu, předpověď větru si našla sama. Dan se podíval, odkud a jak rychle má foukat, a rychlost větru vynásobil odhadovanou dobou letu.
 
-*Mapa 1: Všechny čtyři lety z Litomyšle. Černě skutečné trasy, červeně Danovy tipy, modře tipy AI. Mapu nakreslil Dan, podklad © přispěvatelé OpenStreetMap.*
+*Mapa 1: Všechny čtyři lety z Litomyšle, čísla označují místa přistání. Černě skutečné trasy, červeně Danovy tipy, modře tipy AI, fialově Claudeovy tipy mimo soutěž. Mapu nakreslil Dan, podklad © přispěvatelé OpenStreetMap. Kliknutím ji zvětšíte.*
 
-První let 7. listopadu trval asi 44 minut. Balónky dosedly v lese u Kosteleckých Horek, necelých 25 kilometrů od Litomyšle. Dan se spletl o 11 kilometrů, umělá inteligence Claude o 30. Jedna nula pro Dana.
+První let 7. listopadu trval asi 44 minut. Balónky dosedly v lese u Kosteleckých Horek, necelých 25 kilometrů od Litomyšle. Dan se spletl o 11 kilometrů, umělá inteligence Claude o 30. Jedna nula pro Dana.
 
-O týden později skončily jen devět kilometrů od Litomyšle, u Mendryky. Tentokrát byla blíž AI, šest kilometrů proti Danovým dvanácti, takže bylo srovnáno.
+O týden později skončily jen devět kilometrů od Litomyšle, u Mendryky. Tentokrát byla blíž AI, šest kilometrů proti Danovým dvanácti, takže bylo srovnáno.
 
-Třetí let 21. listopadu byl nejdelší. Foukal silný vítr a hodinky hlásily rychlost až 68 km/h. Dan za balónky jel autem až k Prostějovu. Byly pořád ve vzduchu, ale musel se vrátit, aby stihl klavírní koncert. Balónky přistály asi po dvou hodinách a osmi minutách v lese u Zlína, 118 kilometrů vzdušnou čarou od Litomyšle. Druhý den jsem pro ně jela já. Dan se spletl o 88 kilometrů, AI o 107. Dva jedna pro Dana. Claude si ten den tipl ještě mimo soutěž: čekal čtyřicet minut letu a spletl se o 87 kilometrů.
+*Foto 1: Po druhém letu zůstal u Mendryky nafouknutý jeden balónek, pod ním pouzdro s hodinkami. Foto: rodinný archiv.*
 
-*Foto 1: Takhle balónky ze třetího letu čekaly druhý den v lese u Zlína. Foto: rodinný archiv.*
+Třetí let 21. listopadu byl nejdelší. Foukal silný vítr a hodinky hlásily rychlost až 68 km/h. Vyrazili jsme za nimi autem až k Prostějovu. Byly pořád ve vzduchu, ale museli jsme se vrátit, aby Dan stihl klavírní koncert. Balónky přistály asi po dvou hodinách a osmi minutách v lese u Zlína, 118 kilometrů vzdušnou čarou od Litomyšle. Druhý den jsem pro ně jela já. V soutěži se Dan spletl o 88 kilometrů, AI o 107. Dva jedna pro Dana. Claude si ten den tipl ještě jednou, mimo soutěž: čekal čtyřicet minut letu a spletl se o 87 kilometrů. Kdyby se ten tip počítal, porazil by Dana o kilometr.
 
-Při čtvrtém letu 6. prosince bylo mínus šest stupňů a mlha, na zemi ležel čerstvý sníh. Claude tentokrát tipoval místo 31 kilometrů na jihozápad, na Vysočině, a připsal: „Poučil jsem se z 3. letu: balónky stejné velikosti tehdy letěly skoro 2 hodiny a já jsem čekal jen 40 minut. Proto teď počítám s delším letem.“ Po startu hodinky na 50 minut ztratily signál. Pak se ozvaly a za pár minut balónky skončily ve Žďárských vrších, necelé dva kilometry od jeho tipu. Dan byl o 19 kilometrů vedle a po letu to shrnul: „Vyhrála AI a její tip byl ohromující oproti skutečnosti, neuvěřitelně blízko.“ Konečné skóre je tedy 2:2.
 
-Nejtěžší nakonec bylo odhadnout, jak dlouho balónky poletí. Manžel jim dával celý den, Claude při třetím letu čtyřicet minut. U čtvrtého sice trefil místo přistání, ale počítal s hodinou a půl až dvěma. Let přitom trval asi hodinu a osm minut a Dan ho odhadl na hodinu a čtyři.
+Při čtvrtém letu 6. prosince bylo mínus šest stupňů a mlha, na zemi ležel čerstvý sníh. Claude tentokrát tipoval místo 31 kilometrů na jihozápad, na Vysočině, a připsal: „Poučil jsem se z 3. letu: balónky stejné velikosti tehdy letěly skoro 2 hodiny a já jsem čekal jen 40 minut. Proto teď počítám s delším letem.“ Po startu hodinky na 50 minut ztratily signál. Pak se ozvaly a za pár minut balónky skončily ve Žďárských vrších, necelé dva kilometry od jeho tipu. Dan byl o 19 kilometrů vedle a po letu uznal, že tip AI byl „neuvěřitelně blízko“. Konečné skóre je tedy 2:2.
 
-Claude Danovi napsal: „Poctivě: nejsem úplně nezávislá AI, protože si pamatuju minulé lety.“ Jenže Dan si je pamatoval taky. Ze čtyř letů a remízy 2:2 bych si netroufla nic vyvozovat.
+Nejtěžší nakonec bylo odhadnout, jak dlouho balónky poletí. Manžel jim dával celý den, Claude při třetím letu čtyřicet minut. U čtvrtého sice trefil místo přistání, ale počítal s hodinou a půl až dvěma. Let přitom trval asi hodinu a osm minut a Dan ho odhadl na hodinu a čtyři.
 
-Hodinky ze čtvrtého letu jsme ve sněhu a mlze nenašli. Věříme, že visí někde v koruně stromu, a na jaře je půjdeme hledat znovu.
+Claude Danovi napsal: „Poctivě: nejsem úplně nezávislá AI, protože si pamatuju minulé lety.“ Jenže Dan si je pamatoval taky. Ze čtyř letů a remízy 2:2 bych si netroufla nic vyvozovat.
+
+Hodinky ze čtvrtého letu jsme ve sněhu a mlze nenašli. Věříme, že visí někde v koruně stromu, a na jaře je půjdeme hledat znovu.
+
+Na Danově kanálu je i minutová verze:
 
 [Krátká verze za minutu](https://www.youtube.com/watch?v=tQWxI8kU9E4)
 
@@ -592,13 +595,13 @@ Přednáška „Umělá inteligence za mě udělá většinu práce. Mám se bá
 
 Pro zájemce o osmileté i čtyřleté studium je den otevřených dveří ve středu 20. ledna. Je však potřeba se na něj předem [zaregistrovat](https://www.glit.cz/pro-uchazece/#den-otevrenych-dveri).
 
-*Tomáš Havránek je profesor ekonomie na Univerzitě Karlově, výzkumník (research affiliate) Meta-Research Innovation Center na Stanfordově univerzitě a Centre for Economic Policy Research v Londýně. Litomyšlské gymnázium sám absolvoval. Další jeho komentáře a litomyšlské sloupky najdete na [meta-analysis.cz/komentare](https://meta-analysis.cz/komentare/).*
-
 ## Co děti na gymnáziu dělají {#balonky}
 
 Třeba ročníkový projekt v sekundě: Dan zkoumal, kam doletí balónky s GPS hodinkami, a soutěžil přitom s umělou inteligencí.
 
 [Je mi 13. Odhadnu líp než AI, kam doletí balónky?](https://www.youtube.com/watch?v=g6YxDz-zYNs)
+
+*Tomáš Havránek je profesor ekonomie na Univerzitě Karlově, výzkumník (research affiliate) Meta-Research Innovation Center na Stanfordově univerzitě a Centre for Economic Policy Research v Londýně. Litomyšlské gymnázium sám absolvoval. Další jeho komentáře a litomyšlské sloupky najdete na [meta-analysis.cz/komentare](https://meta-analysis.cz/komentare/).*
 
 ## Gymnázium Aloise Jiráska v Litomyšli: fakta a odkazy {#fakta-a-odkazy}
 
