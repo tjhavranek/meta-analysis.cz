@@ -2,10 +2,10 @@
 category: "litomysl"
 outlet: "meta-analysis.cz"
 date: "2026-10-01"
-updated: "2026-12-04"
+updated: "2026-12-18"
 headline: "Proč chceme mít všechny čtyři děti na litomyšlském gymnáziu"
 byline: "Tomáš Havránek"
-word_count: "1245"
+word_count: "1281"
 title_tag: "Proč chceme mít všechny čtyři děti na Gymnáziu Aloise Jiráska v Litomyšli"
 description: "Zkušenost rodiče a absolventa: fakta o Gymnáziu Aloise Jiráska v Litomyšli, přijímačky 2027, den otevřených dveří."
 og_image: "2026-10-01_litomysl-gymnazium-foto.jpg"
@@ -25,6 +25,10 @@ youtube_heading: "Záznam přednášky o umělé inteligenci (19. 11. 2026)"
 youtube_lead: "Přednáška pro studenty litomyšlského gymnázia: „Umělá inteligence za mě udělá většinu práce. Mám se bát o místo?“ Video má české a anglické titulky, kapitoly a zdroje jsou v popisu na YouTube. Celý [český přepis přednášky](/komentare/litomysl-ai-za-me-udela-vetsinu-prace/) je na samostatné stránce."
 youtube_anchor: "zaznam-prednasky"
 llms_summary: "Komentář Tomáše Havránka (1. 10. 2026, aktualizováno 4. 12. 2026) o Gymnáziu Aloise Jiráska v Litomyšli (glit.cz) z pohledu rodiče a absolventa; nahoře záznam jeho přednášky pro studenty školy o umělé inteligenci z 19. 11. 2026 (YouTube, české a anglické titulky) a odkaz na jeho rozhovor pro školní podcast GLITCAST (5. díl, říjen 2026); fakta se zdroji: přijímačky 2026 (83 uchazečů na 30 míst v primě, 107 na 30 míst v prvním ročníku), maturita 2026 (42 % maturantů školy volilo matematiku, o čtvrtinu víc než na gymnáziích v ČR), úspěšnost přijetí na VŠ 100 % (2024) a 95 % (2025) podle výročních zpráv, den otevřených dveří 20. 1. 2027, přihlášky od 1. do 22. 2. 2027."
+inline_youtube: "g6YxDz-zYNs"
+inline_youtube_seconds: "237"
+inline_youtube_upload: "2026-12-17T05:22:43-08:00"
+inline_youtube_play_at: "72% 82%"
 ---
 
 # Proč chceme mít všechny čtyři děti na litomyšlském gymnáziu
@@ -58,6 +62,12 @@ Přednáška „Umělá inteligence za mě udělá většinu práce. Mám se bá
 Pro zájemce o osmileté i čtyřleté studium je den otevřených dveří ve středu 20. ledna. Je však potřeba se na něj předem [zaregistrovat](https://www.glit.cz/pro-uchazece/#den-otevrenych-dveri).
 
 *Tomáš Havránek je profesor ekonomie na Univerzitě Karlově, výzkumník (research affiliate) Meta-Research Innovation Center na Stanfordově univerzitě a Centre for Economic Policy Research v Londýně. Litomyšlské gymnázium sám absolvoval. Další jeho komentáře a litomyšlské sloupky najdete na [meta-analysis.cz/komentare](https://meta-analysis.cz/komentare/).*
+
+## Co děti na gymnáziu dělají {#balonky}
+
+Třeba ročníkový projekt v sekundě: Dan zkoumal, kam doletí balónky s GPS hodinkami, a soutěžil přitom s umělou inteligencí.
+
+[Je mi 13. Odhadnu líp než AI, kam doletí balónky?](https://www.youtube.com/watch?v=g6YxDz-zYNs)
 
 ## Gymnázium Aloise Jiráska v Litomyšli: fakta a odkazy {#fakta-a-odkazy}
 

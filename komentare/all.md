@@ -560,6 +560,12 @@ Pro zájemce o osmileté i čtyřleté studium je den otevřených dveří ve 
 
 *Tomáš Havránek je profesor ekonomie na Univerzitě Karlově, výzkumník (research affiliate) Meta-Research Innovation Center na Stanfordově univerzitě a Centre for Economic Policy Research v Londýně. Litomyšlské gymnázium sám absolvoval. Další jeho komentáře a litomyšlské sloupky najdete na [meta-analysis.cz/komentare](https://meta-analysis.cz/komentare/).*
 
+## Co děti na gymnáziu dělají {#balonky}
+
+Třeba ročníkový projekt v sekundě: Dan zkoumal, kam doletí balónky s GPS hodinkami, a soutěžil přitom s umělou inteligencí.
+
+[Je mi 13. Odhadnu líp než AI, kam doletí balónky?](https://www.youtube.com/watch?v=g6YxDz-zYNs)
+
 ## Gymnázium Aloise Jiráska v Litomyšli: fakta a odkazy {#fakta-a-odkazy}
 
 - Gymnázium Aloise Jiráska v Litomyšli, T. G. Masaryka 590: osmileté studium (po páté třídě) a čtyřleté (po deváté). [Web školy](https://www.glit.cz/), [informace pro uchazeče](https://www.glit.cz/pro-uchazece/).

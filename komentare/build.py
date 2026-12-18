@@ -437,7 +437,7 @@ def _heading_id(text, used):
     return hid
 
 
-def md_to_html(md, figs=None):
+def md_to_html(md, figs=None, vids=None):
     out, lines, i = [], (md or "").replace("\r\n", "\n").split("\n"), 0
     used_ids = set()
     while i < len(lines):
@@ -549,6 +549,13 @@ def md_to_html(md, figs=None):
         if not para:
             para.append(lines[i].strip())
             i += 1
+        # A paragraph that is nothing but a link to a YouTube video declared in
+        # `inline_youtube` becomes that video's player, in place (see inline_players).
+        # Everywhere else (feed, corpus, llms.txt) the same line stays a plain link.
+        vm = INLINE_YT_LINE.fullmatch(" ".join(para)) if vids else None
+        if vm and vm.group(2) in vids:
+            out.append(f"<!--inline-yt:{vm.group(2)}-->")
+            continue
         out.append(f"<p>{_inline(' '.join(para))}</p>")
     return "\n".join(out)
 
@@ -1022,6 +1029,33 @@ def yt_facade(a, en=False, eager=False):
             f'referrerpolicy="strict-origin-when-cross-origin"{lazy}></iframe>')
 
 
+# A second video inside the text, where it belongs to one passage rather than to the whole
+# page (the page's own recording stays at the top): `inline_youtube: "<id>"` with
+# inline_youtube_seconds, inline_youtube_upload, optionally inline_youtube_play_at, and in the
+# body a paragraph that is only a link to it, "[Title](https://www.youtube.com/watch?v=<id>)".
+# The link text is the video's title. Poster: item-img/<slug>-<id>-yt.jpg (960 x 540).
+INLINE_YT_LINE = re.compile(r"\[([^\]]+)\]\(https://www\.youtube\.com/watch\?v=([A-Za-z0-9_-]{11})\)")
+
+
+def inline_players(a, en=False):
+    yid = a.get("inline_youtube")
+    if not yid:
+        return {}
+    m = [x for x in INLINE_YT_LINE.finditer(a["body"] or "") if x.group(2) == yid]
+    if not m:
+        sys.exit(f'{a["file"]}: inline_youtube {yid}: the body has no paragraph linking it')
+    b = {"file": a["file"], "slug": f'{a["slug"]}-{yid}', "youtube": yid,
+         "youtube_seconds": a.get("inline_youtube_seconds", ""),
+         "youtube_upload": a.get("inline_youtube_upload", ""),
+         "youtube_play_at": a.get("inline_youtube_play_at", ""),
+         "youtube_title": m[0].group(1), "headline": m[0].group(1)}
+    watch = yt_watch(b)
+    html = (f'<div class="yt-item yt-inline">{yt_facade(b, en)}<p class="yt-alt">'
+            f'<a href="{esc(watch)}" rel="external">'
+            f'{"Open on YouTube" if en else "Otevřít na YouTube"}</a></p></div>')
+    return {yid: html}
+
+
 # A video hosted as a plain file (`video_file:`, an .mp4) is a native <video>: a crawler finds it
 # in the page, and every browser plays it in place with its own fullscreen. (A frame sent to the
 # bare file, like the YouTube facade, breaks in Safari, whose video page is at least 700 px
@@ -1333,7 +1367,10 @@ def write_item(a):
                          "contentUrl": a["audio_url"],
                          "name": a["headline"]}
 
-    body_html = fix_quotes(md_to_html(a["body"], item_figures(a)))
+    _vids = inline_players(a, lang == "en")
+    body_html = fix_quotes(md_to_html(a["body"], item_figures(a), _vids))
+    for _yid, _h in _vids.items():
+        body_html = body_html.replace(f"<!--inline-yt:{_yid}-->", _h)
     plain = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", body_html)).strip()
     desc = item_desc(a)
     node["description"] = desc
