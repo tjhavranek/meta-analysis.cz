@@ -358,6 +358,7 @@ iframe.yt { min-height: 200px; }
 .vf video, .vf-cover { position: absolute; inset: 0; width: 100%; height: 100%; }
 /* an upright phone video (video_shape: portrait): 9:16, narrow, centred with its lines */
 .vf.vf-tall { aspect-ratio: 9 / 16; }
+.yt-tall .yt { aspect-ratio: 9 / 16; }
 .yt-item.yt-tall { max-width: 380px; margin-left: auto; margin-right: auto; }
 /* films a social post points to (videos: in social-posts.json) */
 .post-video { margin: 1.25rem 0 0; }

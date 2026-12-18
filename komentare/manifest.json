@@ -5,9 +5,9 @@
  "newest_record": "2026-12-18",
  "temporal_coverage": "2009-08-18/2026-12-18",
  "records": {
-  "total": 285,
+  "total": 286,
   "by_text_status": {
-   "published_full_text": 224,
+   "published_full_text": 225,
    "machine_transcript": 23,
    "correspondence": 9,
    "author_manuscript": 23,
@@ -18,7 +18,7 @@
   },
   "by_section": {
    "Celostátní komentáře": 95,
-   "Litomyšlské sloupky": 69,
+   "Litomyšlské sloupky": 70,
    "Rozhovory": 55,
    "In English": 35,
    "Posts (ze sítí)": 31
@@ -45,28 +45,28 @@
  "files": {
   "corpus.jsonl": {
    "url": "https://meta-analysis.cz/komentare/corpus.jsonl",
-   "bytes": 2454241,
-   "sha256": "727933b37da3f5b6d2070c7e158085435e3b3d67e4f46533fcaaa3452230e52b"
+   "bytes": 2459700,
+   "sha256": "8799ce6816154baa3bd703608b3ac150ee1f4d0bf120656143eabe058dd9de49"
   },
   "index.json": {
    "url": "https://meta-analysis.cz/komentare/index.json",
-   "bytes": 2478136,
-   "sha256": "7fde752034f399472f1ea44a04d20bde6ae536925eb651a8fcd7fd8a642f5e44"
+   "bytes": 2483716,
+   "sha256": "fb38f09f7c423ca8c4d28f63b4ea9d17d203c3c4f0760a95c6115353051eae0a"
   },
   "all.md": {
    "url": "https://meta-analysis.cz/komentare/all.md",
-   "bytes": 2203434,
-   "sha256": "0bbd19cc01cadc09793dd75d53dd8e893fcc587f2f1310979d93c9f8a27e17d0"
+   "bytes": 2207479,
+   "sha256": "48d5ed9b761b2496f320326641fbc838cfbd7285f2729089625c91bd19cb89da"
   },
   "llms.txt": {
    "url": "https://meta-analysis.cz/komentare/llms.txt",
-   "bytes": 58370,
-   "sha256": "35481cc772102f88f0b06b53b6be254a01c4567b0bc6d55c787f599fdd7a6c2e"
+   "bytes": 58535,
+   "sha256": "19a67a0a1cdaf893772bdfe7e6d454412e64a0a48eb5f929d777268cbd80ed10"
   },
   "feed.xml": {
    "url": "https://meta-analysis.cz/komentare/feed.xml",
-   "bytes": 2424951,
-   "sha256": "3752de1f4af6a2605a4b1ca0824c4f8caa0b9364a0a9b5e56f820205745227f1"
+   "bytes": 2429397,
+   "sha256": "1cf19630766c46b4b128ecf632a91776cd7ab0a70a2ad7d394bbdcf123d212dd"
   }
  },
  "generated_from": [

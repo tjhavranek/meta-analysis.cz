@@ -449,8 +449,9 @@ def md_to_html(md, figs=None, vids=None):
         # charts sat in a block after the text, far from the paragraph that reads
         # "Chart 3 shows that...", or stayed in the PDF and not on the page at all.
         fm = FIG_CAPTION.match(line.strip()) if figs else None
-        if fm and fm.group(2) in figs:
-            f, alt = figs[fm.group(2)]
+        fk = fig_key(fm, figs) if fm else None
+        if fk:
+            f, alt = figs[fk]
             out.append(figure_html(f, alt, fm.group(1)))
             i += 1
             continue
@@ -1033,7 +1034,8 @@ def yt_facade(a, en=False, eager=False):
 # page (the page's own recording stays at the top): `inline_youtube: "<id>"` with
 # inline_youtube_seconds, inline_youtube_upload, optionally inline_youtube_play_at, and in the
 # body a paragraph that is only a link to it, "[Title](https://www.youtube.com/watch?v=<id>)".
-# The link text is the video's title. Poster: item-img/<slug>-<id>-yt.jpg (960 x 540).
+# The link text is the video's title. Poster: item-img/<slug>-<id>-yt.jpg (960 x 540; a
+# Short with inline_youtube_shape "portrait" has an upright poster).
 INLINE_YT_LINE = re.compile(r"\[([^\]]+)\]\(https://www\.youtube\.com/watch\?v=([A-Za-z0-9_-]{11})\)")
 
 
@@ -1050,7 +1052,9 @@ def inline_players(a, en=False):
          "youtube_play_at": a.get("inline_youtube_play_at", ""),
          "youtube_title": m[0].group(1), "headline": m[0].group(1)}
     watch = yt_watch(b)
-    html = (f'<div class="yt-item yt-inline">{yt_facade(b, en)}<p class="yt-alt">'
+    # `inline_youtube_shape: "portrait"` for a Short: an upright 9:16 player, narrow and centred
+    tall = " yt-tall" if a.get("inline_youtube_shape") == "portrait" else ""
+    html = (f'<div class="yt-item yt-inline{tall}">{yt_facade(b, en)}<p class="yt-alt">'
             f'<a href="{esc(watch)}" rel="external">'
             f'{"Open on YouTube" if en else "Otevřít na YouTube"}</a></p></div>')
     return {yid: html}
@@ -2637,7 +2641,18 @@ def _split(v):
 # "Mapa 1: ..." binds a map the same way; the 2009 road-trip record opens with one.
 # "Snímek 1: ..." binds a presentation slide, so a talk archived beside a letter shows each
 # slide above its own title instead of all of them piled up after the text.
-FIG_CAPTION = re.compile(r"^\*?((?:Graf|Chart|Mapa|Map|Snímek|Slide)\s+(\d+)\s*[.:]\s*.+?)\*?$")
+# "Foto 1: ..." a photograph. When one text mixes kinds, `image_figure` may name each as
+# "Mapa 1", "Foto 1", so a map and a photo can both be number 1.
+FIG_CAPTION = re.compile(r"^\*?((?:Graf|Chart|Mapa|Map|Snímek|Slide|Foto|Photo)\s+(\d+)\s*[.:]\s*.+?)\*?$")
+
+
+def fig_key(m, figs):
+    """The key in `figs` a caption match binds to: its number, or "<kind> <number>"."""
+    kind = m.group(1).split()[0]
+    for k in (f"{kind} {m.group(2)}", m.group(2)):
+        if k in figs:
+            return k
+    return None
 
 
 def figure_html(f, alt, caption):
@@ -2673,8 +2688,9 @@ def item_figures(a):
         out[n] = (f, alt)
     # A number with no caption in the body would place nothing, silently. Every declared
     # chart has to have somewhere to go.
-    have = {m.group(2) for line in (a["body"] or "").split("\n")
-            for m in [FIG_CAPTION.match(line.strip())] if m}
+    have = {k for line in (a["body"] or "").split("\n")
+            for m in [FIG_CAPTION.match(line.strip())] if m
+            for k in (m.group(2), f"{m.group(1).split()[0]} {m.group(2)}")}
     missing = [n for n in out if n not in have]
     if missing:
         sys.exit(f"error: {a['file']} declares figure(s) {', '.join(missing)}, "
