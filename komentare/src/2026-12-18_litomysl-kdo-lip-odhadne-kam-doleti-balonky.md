@@ -4,7 +4,7 @@ outlet: "meta-analysis.cz"
 date: "2026-12-18"
 headline: "Syn proti umělé inteligenci: kam doletí balónky s GPS?"
 byline: "Zuzana Havránková"
-word_count: "827"
+word_count: "834"
 perex: "Třináctiletý Dan zavěsil pod balónky s héliem dětské GPS hodinky a před každým startem tipoval místo přistání on i umělá inteligence. Balónky letěly čtyřikrát, nejdál až ke Zlínu, a hodinky z posledního letu jsou pořád někde na Vysočině."
 related: "litomysl-proc-vsechny-ctyri-deti-na-gymnazium"
 youtube: "g6YxDz-zYNs"
@@ -29,13 +29,13 @@ image_figure: "Mapa 1 | Foto 1"
 
 Balónky se vzkazem a manželovým e-mailem pouštíme každý rok na Halloween. Pokaždé se někdo ozval a napsal, kde je našel, třeba u Svitav nebo u Hradce Králové. Manžel odhadoval, že letí celý den, dokud nedojde hélium. Nikdo to neměřil.
 
-Náš třináctiletý Dan si letos pro ročníkový projekt na Gymnáziu Aloise Jiráska v Litomyšli vybral právě balónky. Vymyslel si ho celý sám a dal mu název „Let balónků pod dohledem GPS“. Projekt je přihlášený do soutěže vědeckých projektů AMAVET. Napadlo ho změřit se s umělou inteligencí: kdo líp odhadne, kde balónky skončí? Pod tři fialové balónky s héliem pak zavěsil dětské GPS hodinky v izolačním pouzdře. Před každým startem tipovali oba a bod bral ten, kdo byl blíž. AI dostala velikost balónků, hmotnost hodinek, místo a čas startu, předpověď větru si našla sama. Dan přitom čekal, že vyhraje Claude. Claude mu před prvním startem napsal: „Hodně štěstí, ať je člověk blíž než já!“
+Letos se náš třináctiletý Dan rozhodl, že to změří, a udělal si z toho ročníkový projekt na Gymnáziu Aloise Jiráska v Litomyšli. Vymyslel si ho celý sám a dal mu název „Let balónků pod dohledem GPS“. Projekt je přihlášený do soutěže vědeckých projektů AMAVET. Napadlo ho změřit se s umělou inteligencí: kdo líp odhadne, kde balónky skončí? Pod tři fialové balónky s héliem pak zavěsil dětské GPS hodinky v izolačním pouzdře. Před každým startem tipovali oba a bod bral ten, kdo byl blíž. AI dostala velikost balónků, hmotnost hodinek, místo a čas startu, předpověď větru si našla sama. Dan přitom čekal, že prohraje. Jeho soupeř Claude mu před prvním startem napsal: „Hodně štěstí, ať je člověk blíž než já!“
 
 Dan si to počítal sám, bez AI. Řešil i to, jestli smí použít předpověď počasí, když ji taky počítají počítače. Usoudil, že předpovědní model ještě umělá inteligence není. V obýváku zkoušel, jak rychle balónky stoupají, když jsou tři, a jak rychle klesají, když jeden praskne a zbudou dva. Z předpovědi vyčetl, jak silně a odkud fouká v různých výškách. Z toho všeho pak počítal, jak dlouho asi budou balónky ve vzduchu a kam doletí.
 
 Původně chtěl Dan dva větší balónky. Ty jsme se ale báli nafouknout, aby nepraskly, a dva menší zase hodinky neuzvedly. Nakonec tedy letěly tři menší. Probírali jsme i to, co když balónky doletí až do Polska a hodinky přejdou na roaming.
 
-*Mapa 1: Všechny čtyři lety z Litomyšle, čísla označují místa přistání. Černě skutečné trasy, červeně Danovy tipy, modře tipy AI, fialově Claudeovy tipy mimo soutěž. Mapu nakreslil Dan, podklad © přispěvatelé OpenStreetMap. Kliknutím ji zvětšíte.*
+*Mapa 1: Všechny čtyři lety z Litomyšle, čísla označují místa přistání. Černě skutečné trasy, červeně Danovy tipy, modře tipy AI, fialově další tipy AI mimo soutěž. Mapu nakreslil Dan, podklad © přispěvatelé OpenStreetMap. Kliknutím ji zvětšíte.*
 
 První let 7. listopadu trval asi 44 minut. Balónky dosedly v lese u Kosteleckých Horek, necelých 25 kilometrů od Litomyšle. Dan se spletl o 11 kilometrů, umělá inteligence Claude o 30. Jedna nula pro Dana. Hodinky jsme pak našli v lese pod stromy, ležely tam jako nastylované. Jeden balónek praskl a zbylé dva je snesly pomalu dolů jako padák.
 
@@ -43,8 +43,9 @@ O týden později skončily jen devět kilometrů od Litomyšle, u Mendryky. T
 
 *Foto 1: Po druhém letu zůstal u Mendryky nafouknutý jeden balónek, pod ním pouzdro s hodinkami. Foto: rodinný archiv.*
 
-Třetí let 21. listopadu byl nejdelší. Foukal silný vítr a hodinky hlásily rychlost až 68 km/h. Vyrazili jsme za nimi autem až k Prostějovu. Byly pořád ve vzduchu, ale museli jsme se vrátit, aby Dan stihl klavírní koncert. Tečka na mapě se pak přes půl hodiny nehnula a Claude už Danovi psal, že balónky nejspíš přistály. Jenže v tu chvíli letěly u Tovačova čtyřicítkou. Balónky přistály asi po dvou hodinách a osmi minutách v lese u Zlína, 118 kilometrů vzdušnou čarou od Litomyšle. Druhý den jsem pro ně jela sama, protože zbytek rodiny byl na florbalovém turnaji v Hostinném. V soutěži se Dan spletl o 88 kilometrů, AI o 107. Dva jedna pro Dana. Claude si ten den tipl ještě jednou, mimo soutěž: čekal čtyřicet minut letu a spletl se o 87 kilometrů. Kdyby se ten tip počítal, porazil by Dana o kilometr.
+Třetí let 21. listopadu byl nejdelší. Foukal silný vítr a hodinky hlásily rychlost až 68 km/h. Vyrazili jsme za nimi autem až k Prostějovu. Byly pořád ve vzduchu, ale museli jsme se vrátit, aby Dan stihl klavírní koncert. Tečka na mapě se pak přes půl hodiny nehnula a Claude už Danovi psal, že balónky nejspíš přistály. Jenže v tu chvíli letěly u Tovačova čtyřicítkou. Balónky přistály asi po dvou hodinách a osmi minutách v lese u Zlína, 118 kilometrů vzdušnou čarou od Litomyšle. Druhý den jsem pro ně jela sama, protože zbytek rodiny byl na florbalovém turnaji v Hostinném.
 
+V soutěži se Dan spletl o 88 kilometrů, AI o 107. Dva jedna pro Dana. Claude si ten den tipl ještě jednou, mimo soutěž: čekal čtyřicet minut letu a spletl se o 87 kilometrů. Kdyby se ten tip počítal, porazil by Dana o kilometr.
 
 Při čtvrtém letu 6. prosince bylo mínus šest stupňů a mlha, na zemi ležel čerstvý sníh. Claude tentokrát tipoval místo 31 kilometrů na jihozápad, na Vysočině, a připsal: „Poučil jsem se z 3. letu: balónky stejné velikosti tehdy letěly skoro 2 hodiny a já jsem čekal jen 40 minut. Proto teď počítám s delším letem.“ Po startu hodinky na 50 minut ztratily signál. Pak se ozvaly a za pár minut balónky skončily ve Žďárských vrších, necelé dva kilometry od jeho tipu. Dan byl o 19 kilometrů vedle a po letu uznal, že tip AI byl „neuvěřitelně blízko“. Konečné skóre je tedy 2:2.
 
