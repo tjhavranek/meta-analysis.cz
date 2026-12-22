@@ -786,5 +786,33 @@
   ],
   "slug": "2026-12-18-school-projects-have-become-a-bit-more-demanding",
   "anchor": "2026-12-18"
+ },
+ {
+  "date": "2026-12-22",
+  "datetime": "2026-12-22 05:56:41",
+  "url": "https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7541018860016005120",
+  "reshare_with_comment": false,
+  "lang": "en",
+  "images": [
+   "2026-12-22_ai-meta-analyst-deepmind.png"
+  ],
+  "image_size": [
+   [
+    1200,
+    1500
+   ]
+  ],
+  "image_alt": [
+   "Bar chart titled “Can AI substitute for a meta-analyst? Not yet.” Best F1 score of AI agents on 12 scientific datasets tested by Google DeepMind (1 = perfect match): genetic variants 0.98, crystal structures 0.97, exoplanets 0.94, plant immune receptors 0.90, superconductors 0.75, enzyme kinetics 0.74, water demand (economics) 0.71, ionic liquids 0.68, forest carbon 0.65, metal oxide nanoparticles 0.64, skill substitution (economics) 0.45, farming practices 0.26. Source: Willmore et al. (2026), Google DeepMind, Figure 3C."
+  ],
+  "text": "Can AI substitute for a meta-analyst? Not yet, according to Google DeepMind's own numbers. And AI had a particularly hard time with one of our datasets.\n\nGoogle DeepMind asked AI agents running eight models (Gemini, Claude, GPT) to rebuild parts of 12 curated scientific datasets from open-access papers. The only two social-science benchmarks were our meta-analyses.\n\nOn the income elasticity of water demand, the best score was 0.71 (where 1 is a perfect match). On skill substitution, 0.45, the second lowest of all 12.\n\nFor skill substitution, the agents were handed the list of 29 papers. The best one still matched only about half of the 383 rows Google checked.\n\nTo be fair, when an agent disagrees with us, the mistake may well be ours. I wonder how I would score on those 29 papers today.\n\nGoogle could use our data as the answer key because we keep it free online, along with the code and papers (\"radical transparency\", meta-analysis.cz, links in the first comment). So: publish your data and code with your preprints, and keep them machine-readable.\n\nJoint work with Tomas Havranek, Tomas Vlach, Lubica Laslopova, and Olesia Zeynalova.",
+  "comment_links": [
+   "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+   "https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_accurate_scientific_dataset_curation_with_gemini.pdf#page=6",
+   "https://meta-analysis.cz/water/",
+   "https://meta-analysis.cz/skill/"
+  ],
+  "slug": "2026-12-22-can-ai-substitute-for-a-meta-analyst",
+  "anchor": "2026-12-22"
  }
 ]

@@ -2,12 +2,12 @@
  "name": "Komentáře — Tomáš Havránek, Zuzana Havránková",
  "url": "https://meta-analysis.cz/komentare/data/",
  "license": "https://creativecommons.org/licenses/by/4.0/",
- "newest_record": "2026-12-18",
- "temporal_coverage": "2009-08-18/2026-12-18",
+ "newest_record": "2026-12-22",
+ "temporal_coverage": "2009-08-18/2026-12-22",
  "records": {
-  "total": 286,
+  "total": 287,
   "by_text_status": {
-   "published_full_text": 225,
+   "published_full_text": 226,
    "machine_transcript": 23,
    "correspondence": 9,
    "author_manuscript": 23,
@@ -21,7 +21,7 @@
    "Litomyšlské sloupky": 70,
    "Rozhovory": 55,
    "In English": 35,
-   "Posts (ze sítí)": 31
+   "Posts (ze sítí)": 32
   }
  },
  "text_status_meanings": {
@@ -45,28 +45,28 @@
  "files": {
   "corpus.jsonl": {
    "url": "https://meta-analysis.cz/komentare/corpus.jsonl",
-   "bytes": 2461727,
-   "sha256": "2ad93082eb46e4f7344875ed735c4add7963cf29b43937288059b607a34ff431"
+   "bytes": 2464057,
+   "sha256": "cdec35ef8dfaed686721bc17cb98bf220d13a521100293eb4474d194a6e222b9"
   },
   "index.json": {
    "url": "https://meta-analysis.cz/komentare/index.json",
-   "bytes": 2485743,
-   "sha256": "ab7eca3871f285e9ff1d4bc221f5cbf92fb65f8637c9140207cb01637b45fe00"
+   "bytes": 2488179,
+   "sha256": "0c113bc2985ff1d41f2c513606c3ea2f1f270b62f6010e05427d78201dadb8c9"
   },
   "all.md": {
    "url": "https://meta-analysis.cz/komentare/all.md",
    "bytes": 2209295,
-   "sha256": "53534bfef438a9384911ceb1ef7b52569323b8e439f870ae0a5ac84a821b901c"
+   "sha256": "de23b2ffc5adc5499379fbea6c0b7931496aff3320e837364407d6d16b118871"
   },
   "llms.txt": {
    "url": "https://meta-analysis.cz/komentare/llms.txt",
-   "bytes": 58554,
-   "sha256": "4bf82c76cbc89104d5b3a5374ba6ba3265ecac4dadab0ca86f64de6808dea851"
+   "bytes": 58771,
+   "sha256": "d2e2cbc813150fe1e135793ef3672835d84cf4a0e307609f44c3d65db41c8880"
   },
   "feed.xml": {
    "url": "https://meta-analysis.cz/komentare/feed.xml",
-   "bytes": 2431242,
-   "sha256": "442bb9f4ea0e48d316b9977f607b5d3a6102f149272b5a1fa17163157bf258ef"
+   "bytes": 2433143,
+   "sha256": "4e648b5ed8612595a94d859fcc42b5cf96680ca6f3aca8c25dbdc37cfeb2a905"
   }
  },
  "generated_from": [

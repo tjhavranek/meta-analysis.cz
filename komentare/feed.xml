@@ -6,7 +6,17 @@
     <atom:link href="https://meta-analysis.cz/komentare/feed.xml" rel="self" type="application/rss+xml" />
     <description>Publicistika Tomáše Havránka a Zuzany Havránkové: komentáře pro celostátní média, sloupky pro litomyšlskou Lilii, rozhovory a kratší příspěvky ze sítí, v plném znění.</description>
     <language>cs</language>
-    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Can AI substitute for a meta-analyst? Not yet, according to Google DeepMind&#x27;s own numbers. And AI had a…</title>
+      <link>https://meta-analysis.cz/komentare/posts/2026-12-22-can-ai-substitute-for-a-meta-analyst/</link>
+      <guid isPermaLink="true">https://meta-analysis.cz/komentare/posts/2026-12-22-can-ai-substitute-for-a-meta-analyst/</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Posts (ze sítí)</category>
+      <dc:language>en</dc:language>
+      <source url="https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7541018860016005120">LinkedIn</source>
+      <content:encoded><![CDATA[<p>Can AI substitute for a meta-analyst? Not yet, according to Google DeepMind&#x27;s own numbers. And AI had a particularly hard time with one of our datasets.</p><p>Google DeepMind asked AI agents running eight models (Gemini, Claude, GPT) to rebuild parts of 12 curated scientific datasets from open-access papers. The only two social-science benchmarks were our meta-analyses.</p><p>On the income elasticity of water demand, the best score was 0.71 (where 1 is a perfect match). On skill substitution, 0.45, the second lowest of all 12.</p><p>For skill substitution, the agents were handed the list of 29 papers. The best one still matched only about half of the 383 rows Google checked.</p><p>To be fair, when an agent disagrees with us, the mistake may well be ours. I wonder how I would score on those 29 papers today.</p><p>Google could use our data as the answer key because we keep it free online, along with the code and papers (&quot;radical transparency&quot;, meta-analysis.cz, links in the first comment). So: publish your data and code with your preprints, and keep them machine-readable.</p><p>Joint work with Tomas Havranek, Tomas Vlach, Lubica Laslopova, and Olesia Zeynalova.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Syn proti umělé inteligenci: kam doletí balónky s GPS?</title>
       <link>https://meta-analysis.cz/komentare/litomysl-kdo-lip-odhadne-kam-doleti-balonky/</link>
