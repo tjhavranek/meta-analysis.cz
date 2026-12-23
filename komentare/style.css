@@ -170,6 +170,8 @@ main { padding: 2.75rem 0 4rem; }
   font-size: 0.9rem; color: var(--muted); max-width: var(--measure);
 }
 .provenance p { margin: 0; }
+.provenance p + p { margin-top: 0.5rem; }  /* after_note */
+.provenance + .prose { margin-top: 1.2rem; }  /* a note above a text with no perex */
 /* A note box directly followed by a standfirst: the box has no bottom margin and the
    standfirst no top margin, so the two touched. */
 .provenance + .perex { margin-top: 1.2rem; }
@@ -294,6 +296,9 @@ main { padding: 2.75rem 0 4rem; }
 .about-links .who::after { content: ""; }
 .latest-post { margin: 0.5rem 0 0; font-size: 0.92rem; color: var(--muted);
                max-width: var(--measure); }
+/* a section's second line, leading out of the archive; `.lede p` zeroes margins */
+.lede .lede-more { margin-top: 0.6rem; font-size: 0.92rem; color: var(--muted);
+                   max-width: var(--measure); }
 
 /* Reference lists carry bare URLs with no spaces in them. One of them was wider than
    a phone screen and scrolled the whole page sideways. */

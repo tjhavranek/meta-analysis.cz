@@ -32,6 +32,9 @@ Frontmatter
     updated                YYYY-MM-DD, the author's last revision of a text already published
                            here; becomes dateModified (the publication date stays)
     body_note              rendered as an editorial note above the text
+    after_note             a line under the source line, for a link that continues the text
+                           elsewhere (`related:` takes only slugs of this archive);
+                           inline markdown links allowed
     description            meta and JSON-LD description; wins over the perex there
     mirror                slug of a second copy at /notes/<slug>/ (English research
                            writing is published in both places); points rel=canonical
@@ -154,6 +157,9 @@ SECTIONS = {
         desc="Především sloupky pro Lilii, měsíčník města Litomyšle — doprava, zeleň, "
              "školství, sport a další místní témata. Několik textů vyšlo jinde v "
              "Litomyšli: na webu ZŠ Zámecká a v participativním rozpočtu města.",
+        # page only: `desc` also feeds the meta description, the JSON-LD and llms.txt
+        lede_more="Rozhovory s lidmi z Litomyšle, které vede Tomáš Havránek, jsou na webu "
+                  "[Doma v\u00a0Litomyšli](https://domavlitomysli.cz/).",
     ),
     "rozhovory": dict(
         title="Rozhovory",
@@ -243,6 +249,12 @@ MEDIA_LABEL = {"video": "video", "audio": "audio"}
 # a footer link, a line in llms.txt and one more sameAs.
 YT_CHANNEL = "https://www.youtube.com/@TomasHavranekCZ"
 YT_HANDLE = "@TomasHavranekCZ"
+# The interviews he makes with people from his home town have their own site, with its own
+# transcripts, so an episode is never an item here (the archive holds what the two authors wrote
+# or were asked). Three quiet links lead there: a line on the Litomyšl page, the Czech footer,
+# llms.txt; plus `after_note` under a column about a guest. No episode number, no "new": the
+# lines stay true whether or not another episode comes (owner, 23 Dec 2026).
+DOMA_URL = "https://domavlitomysli.cz/"
 
 # Recordings elsewhere on this domain that are not commentary items, listed on /video/ beside
 # them. A row there and nothing else: they have their own pages, so they stay out of the feed,
@@ -613,6 +625,8 @@ def shell(title, desc, canonical, jsonld, body, active, extra_head="", lang="cs"
             f'{" aria-current=\"page\"" if active == "posts" else ""}>Posts</a>')
     rss_title = f"Komentáře — {SITE_AUTHORS}"
     _en = lang == "en"
+    # Czech pages only: the interviews are in Czech
+    doma_li = "" if _en else f'\n      <li><a href="{DOMA_URL}">Doma v Litomyšli</a></li>'
     ies = ("https://ies.fsv.cuni.cz/en/contacts/institute-members/78067720" if _en
            else "https://ies.fsv.cuni.cz/contacts/institute-members/78067720")
     ies_zi = ("https://ies.fsv.cuni.cz/en/contacts/institute-members/73504033" if _en
@@ -711,7 +725,7 @@ def shell(title, desc, canonical, jsonld, body, active, extra_head="", lang="cs"
     <ul class="about-links">
       <li class="who">{"Projekty" if lang == "cs" else "Projects"}</li>
       <li><a href="{SITE}/">meta-analysis.cz</a></li>
-      <li><a href="https://zrusme-inflaci.cz/">Zrušme inflaci</a></li>
+      <li><a href="https://zrusme-inflaci.cz/">Zrušme inflaci</a></li>{doma_li}
       <li><a href="{PATH}/feed.xml">RSS</a></li>
     </ul>
     <p class="about-machine" lang="en">For machines:
@@ -1549,6 +1563,7 @@ def write_item(a):
     # raw "[text](url)" to the reader on every record that used one.
     note = (f'<div class="provenance"><p>{_inline(a["body_note"])}</p></div>\n'
             if a.get("body_note") else "")
+    after = f'<p>{_inline(a["after_note"])}</p>' if a.get("after_note") else ""
     # The reader has to know this was never printed BEFORE reading it as a column, not
     # in the provenance line under the last paragraph. The full story stays down there.
     flag = ((f'      <p class="unpublished-flag">Correspondence &mdash; not a published text.</p>\n'
@@ -1639,7 +1654,7 @@ def write_item(a):
 {flag}{player}{note}{perex}      <div class="prose reading">
 {body_html}
 {figs}      </div>
-      <div class="provenance"><p>{prov}</p></div>
+      <div class="provenance"><p>{prov}</p>{after}</div>
 {related_html(a, en)}      <nav class="pager">
         <a href="{PATH}/{a["category"]}/">← {esc(SECTIONS[a["category"]]["title"])}</a>
         <a href="{PATH}/">{"All texts" if en else "Všechny texty"}</a>
@@ -1870,6 +1885,8 @@ def write_index(items, key=None):
             + ('' if key else ' Odborné práce obou autorů jsou na '
                '<a href="https://meta-analysis.cz/">meta-analysis.cz</a>.')
             + f'</p>\n{counts}'
+            + (f'      <p class="lede-more">{_inline(sec["lede_more"])}</p>\n'
+               if sec and sec.get("lede_more") else '')
             + ('      <p class="ask-link"><a href="/komentare/ask/">Zeptejte se AI.</a>'
                ' Odpovídá podle textů Tomáše a Zuzany Havránkových na tomto webu a odkazuje na zdroje.</p>\n'
                if not key and not vyber else '')
@@ -2184,6 +2201,7 @@ def write_machine_readable(items, social=()):
           "- [Osobní stránka](https://www.tomashavranek.cz/)",
           "- [meta-analysis.cz](https://meta-analysis.cz/)",
           "- [Zrušme inflaci](https://zrusme-inflaci.cz/) — autorova iniciativa k cenové stabilitě",
+          f"- [Doma v Litomyšli]({DOMA_URL}): rozhovory s lidmi z Litomyšle, které vede Tomáš Havránek; nejsou součástí tohoto archivu",
           "- [ORCID](https://orcid.org/0000-0002-3158-2539)",
           "- [Google Scholar](https://scholar.google.com/citations?user=BF0BvBkAAAAJ)",
           "- [RePEc](https://ideas.repec.org/f/pha418.html)",

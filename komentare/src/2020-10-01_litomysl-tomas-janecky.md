@@ -10,7 +10,8 @@ headline: "Tomáš Janecký v nejlepší formě"
 byline: "Tomáš Havránek"
 source: "image"
 word_count: "452"
-body_note: "Rubrika „Z dopisů čtenářů“, levý sloupec. Text končí uvnitř citace Tomáše Janeckého, hned před tučným podpisem — proto jej automatický sweep chybně vyhodnotil jako citaci. Zmíněný „Tomáš“ je Tomáš Janecký, nikoli autor. Podpis „Tomáš Havránek“ je vysazen tučně, stejně jako u ostatních autorských příspěvků."
+body_note: "Vyšlo v rubrice Z dopisů čtenářů."
+after_note: "K prvnímu telefonátu se Tomáš Havránek a Tomáš Janecký vrátili v prosinci 2026 v rozhovoru na webu [Doma v Litomyšli (od 20:11)](https://domavlitomysli.cz/janecky/#t=1211)."
 ---
 
 # Tomáš Janecký v nejlepší formě
