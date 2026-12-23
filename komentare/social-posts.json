@@ -814,5 +814,38 @@
   ],
   "slug": "2026-12-22-can-ai-substitute-for-a-meta-analyst",
   "anchor": "2026-12-22"
+ },
+ {
+  "date": "2026-12-23",
+  "datetime": "2026-12-23 08:45:46",
+  "url": "https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7541423800467210240",
+  "reshare_with_comment": false,
+  "lang": "en",
+  "text": "Daniel built a 9-minute movie showing the history of Europe through life in our home town, Litomyšl. Everything is based either on archival material, including how individual buildings look in different time periods, or on verbal accounts from our family.\n\nExamples of the latter: the communist show trial at the Litomyšl theater in 1950 (Daniel's great-grandma was present), and Field Marshal Schörner's car breaking down in Litomyšl. Daniel's great-great-grandfather talked to him there; the marshal, nicknamed Bloody Ferdinand for his brutality and at the time the de jure commander-in-chief of the German Army, argued that the Russians were the real enemy and that the Germans were just trying to get to the Americans. He asked Czechs not to shoot at them from the windows (otherwise the Germans would destroy entire buildings). He later abandoned his troops, flew to Austria, and was arrested.\n\nhttps://lnkd.in/dvc72rut",
+  "link_map": {
+   "https://lnkd.in/dvc72rut": "https://youtu.be/OATabwDA1Yo"
+  },
+  "videos": [
+   {
+    "youtube": "OATabwDA1Yo",
+    "seconds": "542",
+    "upload": "2026-12-21T05:34:04-08:00",
+    "title": "1,000 Years of European History in 9 Minutes | Litomyšl in 3D",
+    "label": "The film (English)",
+    "lang": "en",
+    "play_at": "50% 80%"
+   },
+   {
+    "youtube": "pqZA-8frqiw",
+    "seconds": "542",
+    "upload": "2026-12-21T05:33:28-08:00",
+    "title": "Litomyšl ve 3D – tisíc let za 9 minut",
+    "label": "The same film in Czech",
+    "lang": "cs",
+    "play_at": "50% 80%"
+   }
+  ],
+  "slug": "2026-12-23-history-of-europe-through-litomysl",
+  "anchor": "2026-12-23"
  }
 ]

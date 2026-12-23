@@ -2561,7 +2561,9 @@ def _headline(text):
     h = text.split(chr(10))[0].strip()
     if len(h) <= 110:
         return h
-    return h[:110].rsplit(" ", 1)[0].rstrip(" ,;:") + "…"
+    cut = h[:110].rsplit(" ", 1)[0].rstrip(" ,;:")
+    # a cut that happens to fall at the end of a sentence is a whole headline: no "Litomyšl.…"
+    return cut if cut[-1] in ".!?" else cut + "…"
 
 
 def _social_body_after_headline(text):

@@ -21,7 +21,7 @@
  ],
  "license": "https://creativecommons.org/licenses/by/4.0/",
  "license_note": "CC BY 4.0; u převzatých textů uveďte i původní vydání.",
- "count": 287,
+ "count": 288,
  "generated_from": [
   "komentare/src/*.md",
   "komentare/social-posts.json"
@@ -6120,6 +6120,31 @@
    "genre": "travelogue"
   },
   {
+   "id": "posts-2026-12-23",
+   "title": "Daniel built a 9-minute movie showing the history of Europe through life in our home town, Litomyšl.",
+   "date": "2026-12-23",
+   "date_precision": "day",
+   "section": "Posts (ze sítí)",
+   "category": "posts",
+   "language": "en",
+   "outlet": "LinkedIn",
+   "authors": [
+    "Zuzana Havránková"
+   ],
+   "media": "text",
+   "original_url": "https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7541423800467210240",
+   "url": "https://meta-analysis.cz/komentare/posts/2026-12-23-history-of-europe-through-litomysl/",
+   "collection_url": "https://meta-analysis.cz/komentare/posts/#2026-12-23",
+   "text_status": "published_full_text",
+   "genre": "social_post",
+   "provenance": "self_published",
+   "word_count": 143,
+   "text": "Daniel built a 9-minute movie showing the history of Europe through life in our home town, Litomyšl. Everything is based either on archival material, including how individual buildings look in different time periods, or on verbal accounts from our family.\n\nExamples of the latter: the communist show trial at the Litomyšl theater in 1950 (Daniel's great-grandma was present), and Field Marshal Schörner's car breaking down in Litomyšl. Daniel's great-great-grandfather talked to him there; the marshal, nicknamed Bloody Ferdinand for his brutality and at the time the de jure commander-in-chief of the German Army, argued that the Russians were the real enemy and that the Germans were just trying to get to the Americans. He asked Czechs not to shoot at them from the windows (otherwise the Germans would destroy entire buildings). He later abandoned his troops, flew to Austria, and was arrested.\n\nhttps://lnkd.in/dvc72rut",
+   "link_map": {
+    "https://lnkd.in/dvc72rut": "https://youtu.be/OATabwDA1Yo"
+   }
+  },
+  {
    "id": "posts-2026-12-22",
    "title": "Can AI substitute for a meta-analyst? Not yet, according to Google DeepMind's own numbers. And AI had a…",
    "date": "2026-12-22",
@@ -6455,7 +6480,7 @@
   },
   {
    "id": "posts-2026-07-08",
-   "title": "This week I have been at Stanford, spending my days working and my evenings at Nitoboxing in Palo Alto.…",
+   "title": "This week I have been at Stanford, spending my days working and my evenings at Nitoboxing in Palo Alto.",
    "date": "2026-07-08",
    "date_precision": "day",
    "section": "Posts (ze sítí)",
@@ -6566,7 +6591,7 @@
   },
   {
    "id": "posts-2026-06-04",
-   "title": "Nesehnali jste už lístky na Smetanova Litomyšl, ale přesto chcete zakusit genius loci perly východních Čech?…",
+   "title": "Nesehnali jste už lístky na Smetanova Litomyšl, ale přesto chcete zakusit genius loci perly východních Čech?",
    "date": "2026-06-04",
    "date_precision": "day",
    "section": "Posts (ze sítí)",

@@ -334,7 +334,7 @@
   <url><loc>https://meta-analysis.cz/chemnitz/slides/</loc><lastmod>2026-10-12</lastmod></url>
   <url><loc>https://meta-analysis.cz/datasets/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://meta-analysis.cz/impact/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://meta-analysis.cz/komentare/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://meta-analysis.cz/komentare/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://meta-analysis.cz/komentare/babis-stamiliardy-cnb-nezavislost/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://meta-analysis.cz/komentare/celostatni/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://meta-analysis.cz/komentare/cesko-skvela-teorie-slaba-praxe/</loc><lastmod>2026-12-18</lastmod></url>
@@ -358,7 +358,7 @@
   <url><loc>https://meta-analysis.cz/komentare/co-bude-s-duchody-az-zacne/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://meta-analysis.cz/komentare/co-nas-ceka-rovnice-mluvi-jasne/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://meta-analysis.cz/komentare/ct24-byznys-special-sazby/</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://meta-analysis.cz/komentare/data/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://meta-analysis.cz/komentare/data/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://meta-analysis.cz/komentare/debate-vysledky-experimentu-autorum/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://meta-analysis.cz/komentare/diabetes-podcast-screening/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://meta-analysis.cz/komentare/dva-radni-cnb-nazorovy-monolit/</loc><lastmod>2026-12-18</lastmod></url>
@@ -498,7 +498,7 @@
   <url><loc>https://meta-analysis.cz/komentare/penize-a-vliv-narodni-banka-stabilita/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://meta-analysis.cz/komentare/pokud-chce-vlada-branit-zivoty-vsemi/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://meta-analysis.cz/komentare/posledni-sance-na-cesko-bez-bankrotu/</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://meta-analysis.cz/komentare/posts/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://meta-analysis.cz/komentare/posts/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://meta-analysis.cz/komentare/posts/2025-10-26-spurious-precision-nature-communications/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://meta-analysis.cz/komentare/posts/2025-12-10-maive-is-now-on-cran/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://meta-analysis.cz/komentare/posts/2025-12-12-i-make-ai-models-duel/</loc><lastmod>2026-12-18</lastmod></url>
@@ -515,11 +515,11 @@
   <url><loc>https://meta-analysis.cz/komentare/posts/2026-04-28-redoing-a-meta-analysis-from-scratch/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://meta-analysis.cz/komentare/posts/2026-05-13-reporting-guidelines-updated-for-ai/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://meta-analysis.cz/komentare/posts/2026-05-30-claude-code-with-codex-stress-test/</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://meta-analysis.cz/komentare/posts/2026-06-04-smetanova-litomysl-genius-loci/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://meta-analysis.cz/komentare/posts/2026-06-04-smetanova-litomysl-genius-loci/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://meta-analysis.cz/komentare/posts/2026-06-10-a-panel-of-experts-for-your-paper/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://meta-analysis.cz/komentare/posts/2026-06-23-a-tool-for-your-erc-proposal/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://meta-analysis.cz/komentare/posts/2026-07-04-affiliated-with-stanford-metrics/</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://meta-analysis.cz/komentare/posts/2026-07-08-stanford-and-nitoboxing/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://meta-analysis.cz/komentare/posts/2026-07-08-stanford-and-nitoboxing/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://meta-analysis.cz/komentare/posts/2026-07-16-does-multi-agent-debate-improve-ai-feedback/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://meta-analysis.cz/komentare/posts/2026-07-25-do-outlier-decisions-matter/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://meta-analysis.cz/komentare/posts/2026-08-10-financial-incentives-and-performance/</loc><lastmod>2026-12-18</lastmod></url>
@@ -531,6 +531,7 @@
   <url><loc>https://meta-analysis.cz/komentare/posts/2026-12-07-how-much-does-beauty-help-you-in-the-labor-market/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://meta-analysis.cz/komentare/posts/2026-12-18-school-projects-have-become-a-bit-more-demanding/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://meta-analysis.cz/komentare/posts/2026-12-22-can-ai-substitute-for-a-meta-analyst/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://meta-analysis.cz/komentare/posts/2026-12-23-history-of-europe-through-litomysl/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://meta-analysis.cz/komentare/preziji-papirove-penize-pandemii/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://meta-analysis.cz/komentare/pristi-prezident-inflacni-fiasko/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://meta-analysis.cz/komentare/pro-a-proti-zvlada-cnb-boj-s-inflaci/</loc><lastmod>2026-12-18</lastmod></url>
@@ -673,7 +674,7 @@
   <url><loc>https://meta-analysis.cz/teaching/stockholm-2025/slides/</loc><lastmod>2026-10-12</lastmod></url>
   <url><loc>https://meta-analysis.cz/api/v1/datasets.json</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://meta-analysis.cz/api/v1/papers.json</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://meta-analysis.cz/api/v1/search-index.json</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://meta-analysis.cz/api/v1/search-index.json</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://meta-analysis.cz/api/v1/datapackage.json</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://meta-analysis.cz/api/v1/croissant.json</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://meta-analysis.cz/data/v1/estimates_harmonised.csv</loc><lastmod>2026-12-04</lastmod></url>
