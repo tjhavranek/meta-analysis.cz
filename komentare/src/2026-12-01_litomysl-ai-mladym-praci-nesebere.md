@@ -9,6 +9,15 @@ headline: "Umělá inteligence mladým práci nesebere"
 byline: "Tomáš Havránek"
 word_count: "401"
 related: "litomysl-ai-za-me-udela-vetsinu-prace | litomysl-proc-vsechny-ctyri-deti-na-gymnazium"
+youtube: "ddieq949l2Y"
+youtube_seconds: "2817"
+youtube_upload: "2026-11-21T13:57:04+01:00"
+youtube_play_at: "11% 86%"
+youtube_title: "AI za mě udělá většinu práce. Mám se bát o místo? | Tomáš Havránek"
+youtube_description: "Přednáška pro studenty Gymnázia Aloise Jiráska v Litomyšli z 19. listopadu 2026."
+youtube_heading: "Záznam přednášky (19. 11. 2026)"
+youtube_lead: "Sloupek vychází z přednášky pro studenty litomyšlského gymnázia. Video má české a anglické titulky, celý [český přepis přednášky](/komentare/litomysl-ai-za-me-udela-vetsinu-prace/) je na samostatné stránce."
+youtube_anchor: "zaznam-prednasky"
 ---
 
 # Umělá inteligence mladým práci nesebere
