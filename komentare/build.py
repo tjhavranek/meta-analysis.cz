@@ -3272,10 +3272,12 @@ def main():
     # "files" holds hosted documents (the CNB advisor-opinion PDFs); static, not
     # slug-backed, so the sweep must spare it like the other generated directories.
     # "ask" is the hand-written "Zeptejte se AI" question page; web_meta/ask_worker answers it.
+    # "stromy" (later "koruna", "rezervy") are the hand-built answer pages to the YouTube videos.
     # "video" is the recordings page from write_media_page; unnamed, it was swept and rebuilt
     # on every run.
     live = ({a["slug"] for a in items if has_page(a)} | set(SECTIONS)
-            | {"data", "posts", "ze-siti", "social-img", "item-img", "files", "ask", "video"}
+            | {"data", "posts", "ze-siti", "social-img", "item-img", "files", "ask", "video",
+               "rezervy", "koruna", "stromy"}
             | set(SHORT))
     orphans = [d for d in KDIR.iterdir()
                if d.is_dir() and d.name not in live and d.name not in ("src", "__pycache__")]
