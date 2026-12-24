@@ -23,6 +23,11 @@ Frontmatter
     genre                  "press_release" — files under celostatni but is not an
                            op-ed: Article rather than OpinionNewsArticle, and its
                            provenance line reads "rozeslaná redakcím"
+    genre                  "host" — an interview Tomáš Havránek himself led elsewhere (Doma v
+                           Litomyšli), kept here only as his own questions and comments: he is
+                           the author, `guest:` names the other person, and `url` leads to the
+                           whole interview. Stays media text: it is a selection, not a transcript
+    guest                  for genre "host": who he talked to
     media                  text | video | audio                (default text)
     url                    link to the original
     byline                 comma-separated; every name is credited
@@ -164,7 +169,7 @@ SECTIONS = {
     "rozhovory": dict(
         title="Rozhovory",
         short="Rozhovory",
-        desc="Rozhovory pro česká média. U audio a video rozhovorů vede archiv odkaz "
+        desc="Rozhovory pro česká média a výběry z rozhovorů, které Tomáš Havránek sám vede. U audio a video rozhovorů vede archiv odkaz "
              "na původní zdroj, a tam, kde přepis existuje, i přepis řeči.",
         lang="cs",
     ),
@@ -230,6 +235,7 @@ OUTLET_IN = {
     "Be the Best": "v magazínu Be the Best",
     "Lilie": "v Lilii, měsíčníku města Litomyšle",
     "CzechCrunch": "na CzechCrunch",
+    "Doma v Litomyšli": "na webu Doma v Litomyšli",
     "Forbes": "ve Forbesu",
     "E15": "na E15",
     "iDNES.cz": "na iDNES.cz",
@@ -250,8 +256,8 @@ MEDIA_LABEL = {"video": "video", "audio": "audio"}
 YT_CHANNEL = "https://www.youtube.com/@TomasHavranekCZ"
 YT_HANDLE = "@TomasHavranekCZ"
 # The interviews he makes with people from his home town have their own site, with its own
-# transcripts, so an episode is never an item here (the archive holds what the two authors wrote
-# or were asked). Three quiet links lead there: a line on the Litomyšl page, the Czech footer,
+# transcripts, so a whole episode is never an item here. What he himself asked and said in one
+# is: a page of genre "host" (owner, 24 Dec 2026). Three quiet links lead there: a line on the Litomyšl page, the Czech footer,
 # llms.txt; plus `after_note` under a column about a guest. No episode number, no "new": the
 # lines stay true whether or not another episode comes (owner, 23 Dec 2026).
 DOMA_URL = "https://domavlitomysli.cz/"
@@ -271,7 +277,7 @@ MEDIA_EXTRA = [
 # both, and a retrieval corpus should be able to tell them apart: an HN op-ed passed an
 # editor, a manifesto on the author's own site did not.
 SELF_PUBLISHED = re.compile(
-    r"(?i)^(LinkedIn|MAER\-Net|Zrušme inflaci|zrusme\-inflaci|SYRI|KdoVyhrajeVolby\.cz|vylet09\.blogspot\.com)$")
+    r"(?i)^(LinkedIn|MAER\-Net|Zrušme inflaci|zrusme\-inflaci|SYRI|KdoVyhrajeVolby\.cz|vylet09\.blogspot\.com|Doma v Litomyšli)$")
 
 # headlines carried by more than one item; filled in main(). Such items always show
 # their byline so that two rows never render as the same link text.
@@ -299,7 +305,7 @@ def has_page(a):
 
 def text_status(a):
     """published_full_text | author_manuscript | publisher_excerpt | link_only
-    | unpublished_manuscript"""
+    | unpublished_manuscript | host_selection"""
     # Written and sent to the outlet, but never printed. Not the same as
     # author_manuscript, which is the author's version of something that DID run.
     if a.get("genre") == "correspondence":
@@ -315,6 +321,8 @@ def text_status(a):
         # its name; one this archive made carries a machine's.
         return ("publisher_transcript" if a.get("transcript") == "publisher"
                 else "machine_transcript")
+    if a.get("genre") == "host":
+        return "host_selection"
     if _EXCERPT_RE.search(a.get("body_note") or ""):
         return "publisher_excerpt"
     if a.get("source") == "draft":
@@ -867,6 +875,8 @@ def item_row(a, show_cat, search=False):
     if a.get("interviewer"):
         bits.append(f'<span>{asked_by(a["interviewer"])}: '
                     f'{esc(a["interviewer"])}</span>')
+    if a.get("guest"):
+        bits.append(f'<span>host: {esc(a["guest"])}</span>')
     if a.get("row_note"):
         bits.append(f'<span>{esc(a["row_note"])}</span>')
     # A row that looks exactly like the published ones would imply this ran. It did not.
@@ -1260,7 +1270,10 @@ def write_item(a):
     canonical_link = f"{SITE}/notes/{mirror}/" if mirror else None
     lang = a.get("lang") or SECTIONS[a["category"]]["lang"]
     names = people(a.get("byline"))
-    is_iv = a["category"] == "rozhovory"
+    # In an interview he led himself the roles turn round: the words kept here are his, so he
+    # is the author, and the guest is who it is about.
+    is_host = a.get("genre") == "host"
+    is_iv = a["category"] == "rozhovory" and not is_host
     # schema.org has no PressRelease type, so a press release is an Article carrying
     # genre — never OpinionNewsArticle, which would claim it is the author's opinion
     # column when it is material written for newsrooms to quote.
@@ -1283,7 +1296,7 @@ def write_item(a):
     is_speech_transcript = is_speech and a["media"] in MEDIA_LABEL
 
     node = {
-        "@type": ("Article" if (is_iv or is_pr or unpub or is_report or is_speech)
+        "@type": ("Article" if (is_iv or is_host or is_pr or unpub or is_report or is_speech)
                   else "OpinionNewsArticle"),
         "@id": canonical + "#article",
         # A mirrored post's master copy lives at /notes/. The canonical link and og:url
@@ -1342,7 +1355,7 @@ def write_item(a):
         # empty stated the negative but never the positive.
         node["publisher"] = {"@type": "Organization", "name": "meta-analysis.cz",
                              "url": SITE + "/"}
-    elif is_speech_transcript:
+    elif is_speech_transcript or is_host:
         node["publisher"] = {"@type": "Organization", "name": "meta-analysis.cz",
                              "url": SITE + "/"}
     else:
@@ -1368,6 +1381,8 @@ def write_item(a):
             node["author"] = [{"@type": "Organization", "name": a["outlet"]}]
     else:
         node["author"] = persons
+        if is_host and a.get("guest"):
+            node["about"] = [{"@type": "Person", "name": a["guest"]}]
     if is_pr:
         node["genre"] = "press release"
     # isBasedOn names the work this one derives FROM. On a published piece that is the
@@ -1411,6 +1426,8 @@ def write_item(a):
     if a.get("interviewer"):
         meta.append(f'<span>{asked_by(a["interviewer"], lang == "en")}: '
                     f'{esc(a["interviewer"])}</span>')
+    if a.get("guest"):
+        meta.append(f'<span>host: {esc(a["guest"])}</span>')
     # A recording's own link used to be "Původní vydání" under the last paragraph, often
     # thousands of words down. It belongs at the top: a player where YouTube has the
     # recording (see yt_facade), otherwise a link beside the date. A text with a video of its
@@ -1440,6 +1457,12 @@ def write_item(a):
                 + (f' <a href="{esc(a["url"])}" rel="external">'
                    f'{esc(a.get("url_label", "Project site" if en else "Web projektu"))}</a>.'
                    if a.get("url") else ""))
+    elif is_host:
+        # "Poprvé vyšlo" would be false: the interview ran there, this selection did not
+        prov = (f'Výběr z rozhovoru, který vyšel {OUTLET_IN.get(a["outlet"], "v médiu " + a["outlet"])} '
+                f'{cs_date(a["date"], a.get("date_precision"), lang)}. '
+                f'<a href="{esc(a["url"])}" rel="external">'
+                f'{esc(a.get("url_label", "Celý rozhovor"))}</a>.')
     elif a.get("genre") == "correspondence":
         # A letter or memo he sent, never printed anywhere. "Nevyšlo … pro vydání" would
         # be wrong twice over: it was not written for an issue, and the date is real —
@@ -2035,6 +2058,9 @@ def write_feed(items, social=()):
             body = (f'<p><em>Nevyšlo. Text byl napsán pro otištění '
                     f'{OUTLET_IN.get(a["outlet"], "v " + a["outlet"])}; uvedené datum '
                     f"je zamýšlené, nikoli datum otištění.</em></p>\n" + body)
+        # the page's note says whose words these are; a feed shows only the text
+        elif a.get("genre") == "host" and a.get("body_note"):
+            body = f'<p><em>{_inline(a["body_note"])}</em></p>\n' + body
         # A translation's reader in a feed never sees the page's note, so the item says
         # itself that it is an AI translation and which original it renders.
         _tr_of = BY_SLUG.get(a.get("translation") or "") if a.get("translated") else None
@@ -2156,6 +2182,7 @@ def write_machine_readable(items, social=()):
                                  "publisher_excerpt": " (jen ukázka, zbytek je za paywallem)",
                                  "machine_transcript": " (strojový přepis nahrávky)",
                                  "publisher_transcript": " (přepis vydaný stanicí)",
+                                 "host_selection": " (jen otázky a komentáře Tomáše Havránka z rozhovoru, který vedl)",
                                  }.get(text_status(a), "")
             # Two of these lines can be one recording an outlet published twice. A
             # machine reading only this index sees two headlines a line apart and has
@@ -2201,7 +2228,7 @@ def write_machine_readable(items, social=()):
           "- [Osobní stránka](https://www.tomashavranek.cz/)",
           "- [meta-analysis.cz](https://meta-analysis.cz/)",
           "- [Zrušme inflaci](https://zrusme-inflaci.cz/) — autorova iniciativa k cenové stabilitě",
-          f"- [Doma v Litomyšli]({DOMA_URL}): rozhovory s lidmi z Litomyšle, které vede Tomáš Havránek; nejsou součástí tohoto archivu",
+          f"- [Doma v Litomyšli]({DOMA_URL}): rozhovory s lidmi z Litomyšle, které vede Tomáš Havránek; v tomto archivu jsou z nich jen jeho vlastní otázky a komentáře",
           "- [ORCID](https://orcid.org/0000-0002-3158-2539)",
           "- [Google Scholar](https://scholar.google.com/citations?user=BF0BvBkAAAAJ)",
           "- [RePEc](https://ideas.repec.org/f/pha418.html)",
@@ -2239,6 +2266,8 @@ def write_machine_readable(items, social=()):
             d["standfirst_note"] = "Written by the original outlet, not by the author."
         if a.get("interviewer"):
             d["interviewer"] = a["interviewer"]
+        if a.get("guest"):
+            d["guest"] = a["guest"]
         if a.get("audio_url"):
             d["audio_url"] = a["audio_url"]
         if a.get("video_url"):
@@ -2283,7 +2312,8 @@ def write_machine_readable(items, social=()):
         # the transcript without the paragraph that qualifies it. Kept as metadata, well
         # away from `text`: it is the archivist writing, not the person speaking.
         if a.get("body_note") and text_status(a) in ("machine_transcript",
-                                                     "publisher_transcript"):
+                                                     "publisher_transcript",
+                                                     "host_selection"):
             d["transcript_note"] = a["body_note"]
         if has_page(a):
             d["url"] = f"{BASE}/{a['slug']}/"
@@ -2392,7 +2422,9 @@ def write_machine_readable(items, social=()):
          f"({sum(1 for a in items if text_status(a) == 'publisher_excerpt')}), "
          f"kde je uložena jen volně dostupná ukázka, a author_manuscript "
          f"({sum(1 for a in items if text_status(a) == 'author_manuscript')}), "
-         f"kde jde o autorskou verzi, která se může lišit od otištěné. "
+         f"kde jde o autorskou verzi, která se může lišit od otištěné, a host_selection "
+         f"({sum(1 for a in items if text_status(a) == 'host_selection')}), "
+         f"kde jsou jen otázky a komentáře Tomáše Havránka z rozhovoru, který sám vedl. "
          f"Část položek je audio a video. Tam, kde archiv má přepis, je text v tomto "
          f"souboru a položka nese status machine_transcript "
          f"({sum(1 for a in items if text_status(a) == 'machine_transcript')}), "
@@ -2412,6 +2444,8 @@ def write_machine_readable(items, social=()):
               f"*{a['outlet']}, {cs_date(a['date'], a.get('date_precision'))}"
               + (f", {asked_by(a['interviewer'])} {a['interviewer']}"
                  if a.get("interviewer") else "")
+              + (f", host: {a['guest']}; jen otázky a komentáře Tomáše Havránka, kurzívou "
+                 f"doplněné redakční souvislosti" if a.get("guest") else "")
               + f". {', '.join(people(a.get('byline')))}.*", ""]
         # this file is the one an AI is most likely to ingest whole
         # The byline above names the outlet that published the ORIGINAL. On a translation
@@ -2495,6 +2529,8 @@ def write_machine_readable(items, social=()):
                                   "Editing normally preserves numbers, negations and hedges. An item note can identify "
                                   "an author-approved edited version",
             "publisher_transcript": "audio or video; the text is the transcript the broadcaster itself published, with the speakers as it named them",
+            "host_selection": "the author's own questions and comments from an interview he led; lightly "
+                              "edited, the guest's answers are left out and the record links to the whole interview",
             "correspondence": "a letter or memo the author sent — to a public body, to "
                                   "colleagues, to students — never published anywhere. The date "
                                   "is the day it was sent, and is exact",

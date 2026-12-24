@@ -10,6 +10,7 @@ headline: "Tomáš Janecký v nejlepší formě"
 byline: "Tomáš Havránek"
 source: "image"
 word_count: "452"
+related: "doma-v-litomysli-tomas-janecky"
 body_note: "Vyšlo v rubrice Z dopisů čtenářů."
 after_note: "K prvnímu telefonátu se Tomáš Havránek a Tomáš Janecký vrátili v prosinci 2026 v rozhovoru na webu [Doma v Litomyšli (od 20:11)](https://domavlitomysli.cz/janecky/#t=1211)."
 ---

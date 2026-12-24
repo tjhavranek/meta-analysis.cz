@@ -2,7 +2,7 @@
 
 > Publicistika Tomáše Havránka a Zuzany Havránkové: komentáře pro celostátní média, sloupky pro litomyšlskou Lilii, rozhovory, stanoviska poradce bankovní rady ČNB a kratší příspěvky ze sítí. Texty jsou zde archivovány v plném znění s odkazem na původní vydání.
 
-Publicistika: 255 položek a 33 kratších příspěvků ze sítí (288 záznamů celkem), 2009–2026. Plné znění každého textu je na uvedené adrese; zdrojový Markdown položek je v /komentare/src/ (příspěvky ze sítí zdrojový soubor nemají). Licence: CC BY 4.0, jako vše na meta-analysis.cz; u převzatých textů uveďte i původní vydání.
+Publicistika: 256 položek a 33 kratších příspěvků ze sítí (289 záznamů celkem), 2009–2026. Plné znění každého textu je na uvedené adrese; zdrojový Markdown položek je v /komentare/src/ (příspěvky ze sítí zdrojový soubor nemají). Licence: CC BY 4.0, jako vše na meta-analysis.cz; u převzatých textů uveďte i původní vydání.
 
 ## Celostátní komentáře
 
@@ -181,8 +181,9 @@ Především sloupky pro Lilii, měsíčník města Litomyšle — doprava, zele
 
 ## Rozhovory
 
-Rozhovory pro česká média. U audio a video rozhovorů vede archiv odkaz na původní zdroj, a tam, kde přepis existuje, i přepis řeči.
+Rozhovory pro česká média a výběry z rozhovorů, které Tomáš Havránek sám vede. U audio a video rozhovorů vede archiv odkaz na původní zdroj, a tam, kde přepis existuje, i přepis řeči.
 
+- [Postavit něco, co po tobě zbude](https://meta-analysis.cz/komentare/doma-v-litomysli-tomas-janecky/) — Doma v Litomyšli (jen otázky a komentáře Tomáše Havránka z rozhovoru, který vedl), 23. prosince 2026
 - [Co nás má naučit škola v době umělé inteligence?](https://meta-analysis.cz/komentare/litomysl-glitcast-skola-a-umela-inteligence/) — GLITCAST, 5. díl (strojový přepis nahrávky), 26. října 2026. V pátém dílu školního podcastu GLITCAST vzpomíná Tomáš Havránek na své učitele z Gymnázia Aloise Jiráska v Litomyšli, na Erasmus ve Finsku a na to, jak se díky své ženě dostal k vědě. Srovnává českou školu se zkušeností svých dětí na Novém Zélandu a s příkladem Koreje. Mluví o tom, proč číst knihy, nebát se klást otázky a něco znát i bez telefonu. Studentům by dovolil použít umělou inteligenci při psaní závěrečné práce. Zaujal ho také návrh historika Nialla Fergusona, aby samotná výuka probíhala bez počítačů a mobilů. Markdown: https://meta-analysis.cz/komentare/src/2026-10-26_litomysl-glitcast-skola-a-umela-inteligence.md
 - [Ekonom popisuje, jak se stát vyhne krachu veřejných financí](https://meta-analysis.cz/komentare/iv-sz-krach-verejnych-financi/) — Seznam Zprávy (strojový přepis nahrávky), 13. září 2026
 - [„Za inflaci může prezident.“ Vlivný profesor popsal, odkud Babiš získá 200 miliard](https://meta-analysis.cz/komentare/iv-aktualne-spotlight/) — Aktuálně.cz (strojový přepis nahrávky), 18. června 2026
@@ -322,7 +323,7 @@ Kratší příspěvky Zuzany Iršové Havránkové, publikované původně na Li
 - [Osobní stránka](https://www.tomashavranek.cz/)
 - [meta-analysis.cz](https://meta-analysis.cz/)
 - [Zrušme inflaci](https://zrusme-inflaci.cz/) — autorova iniciativa k cenové stabilitě
-- [Doma v Litomyšli](https://domavlitomysli.cz/): rozhovory s lidmi z Litomyšle, které vede Tomáš Havránek; nejsou součástí tohoto archivu
+- [Doma v Litomyšli](https://domavlitomysli.cz/): rozhovory s lidmi z Litomyšle, které vede Tomáš Havránek; v tomto archivu jsou z nich jen jeho vlastní otázky a komentáře
 - [ORCID](https://orcid.org/0000-0002-3158-2539)
 - [Google Scholar](https://scholar.google.com/citations?user=BF0BvBkAAAAJ)
 - [RePEc](https://ideas.repec.org/f/pha418.html)

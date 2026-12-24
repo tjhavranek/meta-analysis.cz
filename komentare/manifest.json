@@ -5,8 +5,9 @@
  "newest_record": "2026-12-23",
  "temporal_coverage": "2009-08-18/2026-12-23",
  "records": {
-  "total": 288,
+  "total": 289,
   "by_text_status": {
+   "host_selection": 1,
    "published_full_text": 227,
    "machine_transcript": 23,
    "correspondence": 9,
@@ -19,7 +20,7 @@
   "by_section": {
    "Celostátní komentáře": 95,
    "Litomyšlské sloupky": 70,
-   "Rozhovory": 55,
+   "Rozhovory": 56,
    "In English": 35,
    "Posts (ze sítí)": 33
   }
@@ -31,6 +32,7 @@
   "link_only": "audio or video; no text is stored, the record links to the source",
   "machine_transcript": "audio or video. The archive transcribes the recording or works from its captions. Editing normally preserves numbers, negations and hedges. An item note can identify an author-approved edited version",
   "publisher_transcript": "audio or video; the text is the transcript the broadcaster itself published, with the speakers as it named them",
+  "host_selection": "the author's own questions and comments from an interview he led; lightly edited, the guest's answers are left out and the record links to the whole interview",
   "correspondence": "a letter or memo the author sent — to a public body, to colleagues, to students — never published anywhere. The date is the day it was sent, and is exact",
   "unpublished_manuscript": "written for the outlet and submitted, but never printed; the date is the issue it was written for, not a publication date"
  },
@@ -45,28 +47,28 @@
  "files": {
   "corpus.jsonl": {
    "url": "https://meta-analysis.cz/komentare/corpus.jsonl",
-   "bytes": 2465786,
-   "sha256": "6a94c13f8a00961d53735fe37daf8a6e2cacbeace29b43dc73d7963af4bb4372"
+   "bytes": 2477605,
+   "sha256": "6f49d36cc9a2d1a5346e5bd6970e86e17c2936e366527c1bb46ad647a4b46bd6"
   },
   "index.json": {
    "url": "https://meta-analysis.cz/komentare/index.json",
-   "bytes": 2489990,
-   "sha256": "13ae9c494ea3e9551722e33ca49ad598bc23983d4bb9ae4a4b1b9dd14bb97750"
+   "bytes": 2501885,
+   "sha256": "a3fcaf20c0126318598a44ba4c5cf8b275b390f06663de3156f619b43aafd497"
   },
   "all.md": {
    "url": "https://meta-analysis.cz/komentare/all.md",
-   "bytes": 2209295,
-   "sha256": "859769f227df46453ea50948aa9d8fc4cf8c1e45146b41b01247cf48e3f10fc9"
+   "bytes": 2220288,
+   "sha256": "3521e0d9cd28981fe1b56694f2fd931914a42b3e3a09c3ac131bbd7c453ebf21"
   },
   "llms.txt": {
    "url": "https://meta-analysis.cz/komentare/llms.txt",
-   "bytes": 59123,
-   "sha256": "711af86274d4009194ac8ec666648c2c10229b883bc2947faeac45981caa4a56"
+   "bytes": 59436,
+   "sha256": "912e3662625ca1cfd968fb2f4c763eb5b2f4ae6308161c4faa10bea85dcefd28"
   },
   "feed.xml": {
    "url": "https://meta-analysis.cz/komentare/feed.xml",
-   "bytes": 2434785,
-   "sha256": "069df008e5fa97699f1305660bd8d847a22775ab57a891b9a717e9fd870849a9"
+   "bytes": 2447403,
+   "sha256": "aa854f8597c32fd013826e93729d2915f0dc692d6d0b5d49ed094e59baa24a5a"
   }
  },
  "generated_from": [
