@@ -58,6 +58,13 @@ Frontmatter
     video_url              a video of a text item, e.g. a speech the stored text was read
                            from; linked beside the date and listed on /video/. `media`
                            stays text: the words here are not a transcript of it
+    card_title, card_meta  the card on /video/: its title (default: headline) and what follows
+                           the date (default: outlet). A text item with card_meta gets a card
+                           there although its `media` is text: a video commentary, which is a
+                           whole work of his own. A genre "host" item with `youtube` gets one
+                           always and needs card_title, as its headline is his own thought and
+                           would read as an interview with him. Clips, Shorts and videos that
+                           only illustrate a text get none (owner, 25 Dec 2026)
     video_file             an .mp4 of that video on https; gets a player under the title
                            like a YouTube recording, with video_seconds (exact length),
                            video_upload (when the file went online there, ISO time; the
@@ -271,6 +278,13 @@ MEDIA_EXTRA = [
      "media": "audio", "url": "/teaching/osaka-2026/",
      "id": f"{SITE}/teaching/osaka-2026/#recording", "thumb": "osaka-2026", "spoken": "en",
      "row_note": "kurz, čtyři přednášky (3 h 31 min)"},
+    # A video commentary whose page (answers to objections, sources) is built by the YouTube
+    # project, not from src/. The next ones of the series get an entry like this.
+    {"slug": "", "headline": "Sázejme stromy: odpovědi na námitky", "date": "2026-12-24",
+     "outlet": "meta-analysis.cz", "byline": AUTHOR, "category": "celostatni",
+     "media": "video", "url": "/komentare/stromy/", "schema": "Article",
+     "id": f"{SITE}/komentare/stromy/#article", "thumb": "stromy",
+     "card_title": "Proč by Česko mělo sázet mnohem víc stromů", "card_meta": "videokomentář"},
 ]
 
 # Where a text was self-published rather than edited by an outlet. The archive mixes
@@ -1242,7 +1256,7 @@ def hub_video_html(items):
             f'{esc(a.get("hub_video_title") or a["headline"])}</a>'
             f'<span class="vyber-meta">{esc(topic) + " · " if topic else ""}{esc(when)} · '
             f'<a href="{yt_watch(a)}" rel="external">na&nbsp;YouTube</a></span>'
-            f'<a class="hub-video-all" href="{PATH}/video/">Všechna videa a audionahrávky '
+            f'<a class="hub-video-all" href="{PATH}/video/">Videa a audionahrávky '
             f'({n_av})</a></figcaption>\n'
             '      </figure>\n')
 
@@ -1942,9 +1956,11 @@ def write_index(items, key=None):
 
 
 def av_rows(items):
-    """The rows of /video/, newest first: recordings, texts with a video of their own and
-    MEDIA_EXTRA. The hub's link to the page counts the same list."""
-    sel = [a for a in items if a["media"] in MEDIA_LABEL or a.get("video_url")] + MEDIA_EXTRA
+    """The rows of /video/, newest first: recordings, texts with a video of their own, the
+    interviews he leads, his video commentaries (card_meta) and MEDIA_EXTRA. The hub's link to
+    the page counts the same list."""
+    sel = [a for a in items if a["media"] in MEDIA_LABEL or a.get("video_url")
+           or a.get("card_meta") or (a.get("genre") == "host" and a.get("youtube"))] + MEDIA_EXTRA
     return sorted(sel, key=lambda a: (a["date"], a["headline"]), reverse=True)
 
 
@@ -1963,12 +1979,17 @@ def media_grid(sel):
         # a recording in another language than the Czech page says so on its badge
         kind += ", anglicky" if a.get("spoken") == "en" else ""
         lang = a.get("lang") or SECTIONS[a["category"]]["lang"]
+        host = a.get("genre") == "host"
+        if host and not a.get("card_title"):
+            sys.exit(f'{a["file"]}: genre "host" with youtube: needs card_title for /video/')
+        # whose voice it mostly is: in an interview he leads, the guest's; the card says he asks
+        meta = a.get("card_meta") or a["outlet"] + (" · " + f"ptá se {AUTHOR}".replace(" ", "\u00a0") if host else "")
         out.append(f'      <li class="vcard"><a href="{url}"{ext}><span class="vcard-img">'
                    f'<img src="{PATH}/item-img/thumb/{key}.jpg" alt="" width="640" height="360" '
                    f'loading="lazy" decoding="async"><span class="vcard-k">{kind}</span></span>'
-                   f'<span class="vcard-t">{esc(a["headline"])}</span></a>'
+                   f'<span class="vcard-t">{esc(a.get("card_title") or a["headline"])}</span></a>'
                    f'<span class="vcard-m">{esc(cs_date(a["date"], a.get("date_precision"), lang))}'
-                   f' · {esc(a["outlet"])}'
+                   f' · {esc(meta)}'
                    + (f' · {esc(a["row_note"])}' if a.get("row_note") else "") + '</span></li>')
     out.append('    </ul>')
     return "\n".join(out) + "\n"
@@ -1979,14 +2000,14 @@ def media_grid(sel):
 # video caption, not from the nav. Not a SECTION: its rows belong to their own categories.
 def write_media_page(items):
     sel = av_rows(items)
-    nv = sum(1 for a in sel if a["media"] == "video" or a.get("video_url"))
-    na = len(sel) - nv
+    na = sum(1 for a in sel if a["media"] == "audio" and not a.get("video_url"))
+    nv = len(sel) - na
     cz = lambda n, one, few, many: one if n == 1 else few if 2 <= n <= 4 else many
     title = "Videa a audionahrávky"
-    desc = (f"Záznamy rozhovorů a dalších vystoupení: {nv} {cz(nv, 'video', 'videa', 'videí')} "
-            f"a {na} {cz(na, 'audionahrávka', 'audionahrávky', 'audionahrávek')}. Videa z "
-            f"YouTube lze přehrát přímo na stránce záznamu, k ostatním vede odkaz. "
-            f"Většinu doplňuje přepis.")
+    desc = (f"Rozhovory, přednášky a krátké videokomentáře. V pořadu Doma v Litomyšli "
+            f"se {AUTHOR} ptá svých hostů. Celkem {nv} {cz(nv, 'video', 'videa', 'videí')} "
+            f"a {na} {cz(na, 'audionahrávka', 'audionahrávky', 'audionahrávek')}. Řadu z nich "
+            f"pustíte přímo v archivu, k ostatním vede odkaz. U většiny je i přepis.")
     canonical = f"{BASE}/video/"
     og_url = f"{SITE}{PATH}/item-img/{HUB_IMG['file']}"
     ow, oh = _img_size(KDIR / "item-img" / HUB_IMG["file"])
@@ -1998,7 +2019,7 @@ def write_media_page(items):
                        **({"width": ow, "height": oh} if ow else {}),
                        "creator": {"@type": "Person", "name": HUB_IMG["creator"]},
                        "creditText": HUB_IMG["credit"]["cs"], "license": HUB_IMG["license"]}],
-            "hasPart": [{"@type": "LearningResource", "@id": a["id"], "name": a["headline"],
+            "hasPart": [{"@type": a.get("schema", "LearningResource"), "@id": a["id"], "name": a["headline"],
                          "url": SITE + a["url"]} if a.get("id") else
                         {"@type": "Article", "headline": a["headline"],
                          "@id": (f"{BASE}/{a['slug']}/#article" if has_page(a) else a.get("url", "")),
@@ -2021,7 +2042,9 @@ def write_media_page(items):
             '<svg class="ytch-go" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" '
             'focusable="false"><path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" '
             'stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>\n')
-    body = (f'    <div class="lede">\n      <h1>{title}</h1>\n      <p>{esc(desc)}</p>\n'
+    # no lone preposition, number or first name at the end of a line
+    lede = re.sub(r"(?<=\s)([ksvzouaiKSVZOUAI]|\d+|Tomáš) (?=\w)", "\\1\u00a0", desc)
+    body = (f'    <div class="lede">\n      <h1>{title}</h1>\n      <p>{esc(lede)}</p>\n'
             + ytch + '    </div>\n' + media_grid(sel))
     page = shell(f"{title} — {SITE_AUTHORS}", desc, canonical,
                  {"@context": "https://schema.org", "@graph": [node]},
@@ -2232,7 +2255,7 @@ def write_machine_readable(items, social=()):
           "- [ORCID](https://orcid.org/0000-0002-3158-2539)",
           "- [Google Scholar](https://scholar.google.com/citations?user=BF0BvBkAAAAJ)",
           "- [RePEc](https://ideas.repec.org/f/pha418.html)",
-          f"- [YouTube]({YT_CHANNEL}): autorův kanál s klipy z přednášek a krátkými videi",
+          f"- [YouTube]({YT_CHANNEL}): autorův kanál s videokomentáři, rozhovory Doma v Litomyšli, klipy z přednášek a krátkými videi",
           f"- [Posts]({BASE}/posts/) — {n_social} short posts by Zuzana Irsova "
           f"Havrankova, mostly English, in full",
           f"- [RSS]({BASE}/feed.xml)",

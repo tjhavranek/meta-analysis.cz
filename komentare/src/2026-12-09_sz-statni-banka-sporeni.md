@@ -9,15 +9,16 @@ byline: "Tomáš Havránek"
 word_count: "507"
 perex: "Státní banka by místo hypoték měla nabízet spořicí účty. Kdyby si domácnosti mohly ukládat za podobných podmínek jako obce, pomohlo by to střadatelům a hypotéky by mohly zlevnit, píše v komentáři ekonom a profesor Univerzity Karlovy Tomáš Havránek."
 body_note: "Autorská verze textu, jak odešla redakci. Seznam Zprávy ji vydaly redakčně upravenou pod titulkem „Očima byznysu: Státní banka? Proč ne, ale jen na spoření. Pomohlo by to všem“."
+card_meta: "videokomentář k textu pro Seznam Zprávy"
 youtube: "qFDWLKcBcbY"
 youtube_seconds: "183"
 youtube_upload: "2026-12-09T07:26:02-08:00"
-youtube_play_at: "89% 78%"
+youtube_play_at: "88% 62%"
 youtube_title: "Státní banka? Možná, ale jenom pro spoření"
 youtube_description: "Tříminutové video k mému komentáři pro Seznam Zprávy z 9. prosince 2026."
 youtube_anchor: "video"
 youtube_heading: "Video ke komentáři"
-youtube_lead: "Ve třech minutách vysvětluji, proč bych státní banku omezil na spoření. Komentář vyšel 9. 12. 2026 [na Seznam Zprávách](https://www.seznamzpravy.cz/clanek/ekonomika-ocima-byznysu-ocima-byznysu-statni-banka-proc-ne-ale-jen-na-sporeni-pomohlo-by-to-vsem-322441)."
+youtube_lead: "Ve třech minutách vysvětluji, proč bych státní banku omezil na spoření. Komentář vyšel 9. 12. 2026 [na Seznam Zprávách](https://www.seznamzpravy.cz/clanek/ekonomika-ocima-byznysu-ocima-byznysu-statni-banka-proc-ne-ale-jen-na-sporeni-pomohlo-by-to-vsem-322441). Text i myšlenky jsou moje, čte je klon mého hlasu."
 ---
 
 # Státní banka? Možná, ale jenom pro spoření

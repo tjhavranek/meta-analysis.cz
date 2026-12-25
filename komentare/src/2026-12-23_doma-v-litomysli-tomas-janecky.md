@@ -13,6 +13,7 @@ description: "Na co se Tomáš Havránek ptal stavaře Tomáše Janeckého a co 
 body_note: "Tomáš Havránek si v prosinci 2026 hodinu povídal se stavařem Tomášem Janeckým. Tady jsou jen otázky a komentáře Tomáše Havránka, pro čtení upravené, zkrácené a místy spojené. Kurzívou je doplněno, o čem byla řeč. Odpovědi a vyprávění Tomáše Janeckého najdete v [celém rozhovoru na webu Doma v Litomyšli](https://domavlitomysli.cz/janecky/), kam vedou i uvedené časy."
 related: "litomysl-tomas-janecky | litomysl-schovejme-auta-pod-zemi | litomysl-miroslav-brydl"
 word_count: "1564"
+card_title: "Tomáš Janecký: Jak se stavěla Litomyšl"
 youtube: "3saJ_AduLn8"
 youtube_seconds: "3546"
 youtube_upload: "2026-12-23T01:45:36-08:00"
