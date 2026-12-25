@@ -12,7 +12,7 @@ guest: "Tomáš Janecký"
 description: "Na co se Tomáš Havránek ptal stavaře Tomáše Janeckého a co k tomu sám řekl: o stavění a řemesle, Klášterních zahradách, parkování pod náměstím, Litomyšli a dětech."
 body_note: "Tomáš Havránek si v prosinci 2026 hodinu povídal se stavařem Tomášem Janeckým. Tady jsou jen otázky a komentáře Tomáše Havránka, pro čtení upravené, zkrácené a místy spojené. Kurzívou je doplněno, o čem byla řeč. Odpovědi a vyprávění Tomáše Janeckého najdete v [celém rozhovoru na webu Doma v Litomyšli](https://domavlitomysli.cz/janecky/), kam vedou i uvedené časy."
 related: "litomysl-tomas-janecky | litomysl-schovejme-auta-pod-zemi | litomysl-miroslav-brydl"
-word_count: "1550"
+word_count: "1564"
 youtube: "3saJ_AduLn8"
 youtube_seconds: "3546"
 youtube_upload: "2026-12-23T01:45:36-08:00"
@@ -33,7 +33,7 @@ Vždycky se snažím říct Michalovi, tvému vnukovi a mému kamarádovi, že b
 
 *Do strany Tomáše Janeckého nechtěli, a přesto to v Pozemních stavbách dotáhl z mistra až na výrobního náměstka podniku ([19:10](https://domavlitomysli.cz/janecky/#t=1150)).*
 
-Nakonec to pro tebe bylo vlastně hrozně dobré. Mohl jsi dělat práci, která tě baví, stavět věci. Spousta lidí, když mají to štěstí a schopnosti, je využije k tomu, aby si vydělali peníze. Ale ty celý život něco stavíš a buduješ. Zvolil jsi cestu, že radši něco postavíš a uděláš to pořádně.
+Nakonec to pro tebe bylo vlastně hrozně dobré. Mohl jsi dělat práci, která tě baví, stavět věci. Spousta lidí, když mají to štěstí a schopnosti, je využije k tomu, aby si vydělali peníze. Ale ty celý život něco stavíš a buduješ. A vím, že v řadě situací v životě bys mohl vydělat mnohem víc, ale zvolil jsi cestu, že radši něco postavíš a uděláš to pořádně.
 
 Ty jsi nám stavěl dům. Když jsme si poprvé telefonovali, chtěl jsem po tobě původně jenom stavební dozor a ty ses mě rovnou zeptal: „A chceš to postavit?“ Byl jsem mladý kluk a říkal jsem si: Jo, to je ještě lepší.
 

@@ -26,7 +26,7 @@ Vždycky se snažím říct Michalovi, tvému vnukovi a mému kamarádovi, že b
 
 *Do strany Tomáše Janeckého nechtěli, a přesto to v Pozemních stavbách dotáhl z mistra až na výrobního náměstka podniku ([19:10](https://domavlitomysli.cz/janecky/#t=1150)).*
 
-Nakonec to pro tebe bylo vlastně hrozně dobré. Mohl jsi dělat práci, která tě baví, stavět věci. Spousta lidí, když mají to štěstí a schopnosti, je využije k tomu, aby si vydělali peníze. Ale ty celý život něco stavíš a buduješ. Zvolil jsi cestu, že radši něco postavíš a uděláš to pořádně.
+Nakonec to pro tebe bylo vlastně hrozně dobré. Mohl jsi dělat práci, která tě baví, stavět věci. Spousta lidí, když mají to štěstí a schopnosti, je využije k tomu, aby si vydělali peníze. Ale ty celý život něco stavíš a buduješ. A vím, že v řadě situací v životě bys mohl vydělat mnohem víc, ale zvolil jsi cestu, že radši něco postavíš a uděláš to pořádně.
 
 Ty jsi nám stavěl dům. Když jsme si poprvé telefonovali, chtěl jsem po tobě původně jenom stavební dozor a ty ses mě rovnou zeptal: „A chceš to postavit?“ Byl jsem mladý kluk a říkal jsem si: Jo, to je ještě lepší.
 
