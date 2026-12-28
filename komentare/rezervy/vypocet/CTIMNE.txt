@@ -1,0 +1,86 @@
+REZERVY ČESKÉ NÁRODNÍ BANKY SE 70 % VE SVĚTOVÝCH AKCIÍCH
+Výpočet k videu „Bilion korun, který jsme mohli mít“
+Tomáš Havránek, https://meta-analysis.cz/komentare/rezervy/
+Licence CC BY 4.0: používejte, upravujte a šiřte, stačí uvést zdroj. Data třetích stran
+(ČNB, MSCI, NBIM, ceny fondů) patří jejich autorům, tady jsou jen roční a čtvrtletní hodnoty
+potřebné k výpočtu.
+
+JAK VÝPOČET ZOPAKOVAT
+Rozbalte složku a spusťte:   python vypocet.py
+Jiný podíl akcií:            python vypocet.py --podil 50
+Stačí Python 3.8 nebo novější, bez dalších balíčků a bez internetu. Co má vyjít, je
+v souboru vysledky.txt.
+
+HLAVNÍ VÝPOČET
+Rozdíl za rok = (rezervy + rozdíl z minulých let) x (70 % x výnos akcií + 30 % x výnos zbytku)
+                - rezervy x skutečný výnos rezerv
+Rozdíl se přičte k rozdílu z minulých let a znovu se investuje. Podíl akcií se jednou ročně
+vyrovná na 70 %. Nákupy a prodeje eur jsou stejné jako ve skutečnosti, takže se v rozdílu
+ruší. Vše je v korunách podle kurzu ČNB z posledního dne období.
+
+DRUHÝ PŘEPOČET
+Jiný postup a jiné vstupy: zveřejněné stavy akcií a dluhopisů, základem jsou celé devizové
+rezervy. Akcie se dají kupovat jen za dluhopisy, které banka opravdu měla, proto podíl
+začíná na 57 % a na 70 % se dostane až v roce 2022.
+
+CO JE ODHAD (tyhle údaje ČNB v potřebné podobě nezveřejňuje)
+- Do roku 2020 počítám s tím, že banka aktivně spravovala 98,7 % rezerv.
+- Říjen až prosinec 2019: podíl akcií 10 % (zveřejněný ke konci roku), složení měn podle
+  zpráv ČNB a mého odhadu, výnos dluhopisů a hotovosti -0,3 % v cizích měnách. Mezi 0
+  a -0,8 % se výsledek změní asi o 15 miliard.
+- Výnos akcií ČNB v letech 2020 až 2025: zisk z akcií dělený jejich průměrným stavem.
+- Druhý přepočet: stav k 30. 9. 2019 leží mezi zveřejněnými stavy z konce let 2018 a 2019.
+- Poplatky za nákup akcií a vliv nákupů na ceny ve výpočtu nejsou.
+
+DATA (složka data, desetinná tečka, oddělovač čárka, kódování UTF-8)
+
+cnb_rocni.csv
+  rok
+  rezervy_konec_mld_czk       devizové rezervy na konci roku, mld. Kč [1]
+  spravovane_konec_mld_eur    aktivně spravované rezervy na konci roku, mld. EUR [2]
+  vynos_v_menach_pct          výnos rezerv za rok bez vlivu kurzu koruny, % [2]
+  vynos_v_korunach_pct        výnos rezerv za rok v korunách, % [2]
+  podil_akcii_konec_pct       podíl akcií na konci roku, % [2]
+  vynos_akcii_mld_czk         zisk z akcií za rok bez vlivu kurzu, mld. Kč [2]
+  vysledek_cnb_mld_czk        zisk nebo ztráta celé banky za rok, mld. Kč [2]
+
+kurzy_cnb.csv
+  datum                       poslední den období, kdy ČNB vyhlásila kurz
+  EUR až NOK                  koruny za jednotku cizí měny [3]
+
+vynosy_akcii.csv
+  obdobi                      rok, 2019Q4 = říjen až prosinec 2019
+  acwi_eur_pct, acwi_usd_pct  index MSCI ACWI s čistými dividendami, výnos v EUR a USD, % [4]
+  world_eur_pct               index MSCI World s čistými dividendami, výnos v EUR, % [4]
+  etf_acwi_czk_pct            fond iShares MSCI ACWI (IUSQ), výnos z tržních cen v Kč, % [5]
+  etf_world_czk_pct           fond iShares Core MSCI World (IWDA), totéž, % [5]
+  norsky_fond_nok_pct         norský státní fond, výnos v norských korunách, % [6]
+  akcie_cnb_czk_pct           výnos akcií ČNB v Kč za říjen až prosinec 2019, odhad podle
+                              regionálních indexů MSCI a zemí, ve kterých ČNB akcie měla [2][4]
+
+druhy_prepocet.csv
+  rok
+  akcie_konec_mld_czk, dluhopisy_konec_mld_czk              stav na konci roku, mld. Kč [2]
+  akcie_vynos_bez_kurzu_mld_czk, dluhopisy_vynos_bez_...    zisk za rok bez kurzu, mld. Kč [2]
+  akcie_vynos_v_menach_pct, dluhopisy_vynos_v_menach_pct    výnos za rok bez kurzu, %
+                                                            (zveřejněný od roku 2023) [2]
+  akcie_EUR_pct až dluhopisy_CNY_pct                        složení podle měn na konci roku, % [2]
+
+ZDROJE
+[1] ČNB, časová řada devizových rezerv
+    https://www.cnb.cz/cs/statistika/platebni_bilance_stat/devizove_rezervy/drs_rada.htm
+[2] ČNB, roční zprávy o výsledku hospodaření, účetní závěrky, výroční zprávy a čtvrtletní
+    informace o devizových rezervách
+    https://www.cnb.cz/cs/o_cnb/hospodareni/rocni-zpravy-o-vysledku-hospodareni-cnb/index.html
+[3] ČNB, kurzy devizového trhu
+    https://www.cnb.cz/cs/financni-trhy/devizovy-trh/kurzy-devizoveho-trhu/kurzy-devizoveho-trhu/
+[4] MSCI, vyhledávání indexů (ACWI, World, varianta Net)
+    https://app2.msci.com/products/index-data-search/
+[5] Yahoo Finance, ceny fondů IUSQ.DE a IWDA.AS a kurz EUR/CZK
+    https://finance.yahoo.com/quote/IUSQ.DE/history/
+    https://finance.yahoo.com/quote/IWDA.AS/history/
+[6] NBIM, výroční zprávy 2024 (rok 2020) a 2025 (roky 2021 až 2025)
+    https://www.nbim.no/en/news-and-insights/reports/2024/annual-report-2024/web-report-annual-report-2024/
+    https://www.nbim.no/en/news-and-insights/reports/2025/annual-report-2025/web-report-annual-report-2025/
+
+Našli jste chybu? Napište mi: tomas.havranek@fsv.cuni.cz
