@@ -8,7 +8,7 @@ Tento soubor obsahuje text všech položek, u nichž archiv text drží (256 z c
 
 ---
 
-## Díky tobě jsem se začal zajímat o historii
+## Rozhovor s tátou o pradědečkovi, květnu 1945 a Litomyšli
 
 *Doma v Litomyšli, 28. prosince 2026, host: Jiří Havránek; jen otázky a komentáře Tomáše Havránka, kurzívou doplněné redakční souvislosti. Tomáš Havránek.*
 
