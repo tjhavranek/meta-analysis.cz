@@ -58,6 +58,7 @@ Frontmatter
     video_url              a video of a text item, e.g. a speech the stored text was read
                            from; linked beside the date and listed on /video/. `media`
                            stays text: the words here are not a transcript of it
+    card_badge    "top" puts the VIDEO badge of that card in the upper right corner
     card_title, card_meta  the card on /video/: its title (default: headline) and what follows
                            the date (default: outlet). A text item with card_meta gets a card
                            there although its `media` is text: a video commentary, which is a
@@ -985,6 +986,9 @@ YT_SRCDOC_CSS = ("*{margin:0;padding:0;box-sizing:border-box}"
                  "html,body{height:100%;overflow:hidden;background:#000}"
                  "a{position:absolute;inset:0;display:block;color:#fff}"
                  "img{display:block;width:100%;height:100%;object-fit:contain}"
+                 # the frame's 1px border leaves a box a hair off 16:9, which showed as black
+                 # lines at the sides; on a phone the box is taller and contain must stay
+                 "@media (min-aspect-ratio:7/4){img{object-fit:cover}}"
                  ".p{position:absolute;width:56px;height:56px;margin:-28px 0 0 -28px;"
                  "border-radius:50%;background:rgba(17,17,17,.9);"
                  "box-shadow:0 0 0 2px rgba(255,255,255,.85);transition:background .15s}"
@@ -1685,7 +1689,7 @@ def write_item(a):
 
     body = f"""    <article>
       <div class="article-head">
-        <h1>{esc(a["headline"])}</h1>
+        <h1>{esc(no_orphans(a["headline"]) if a.get("genre") == "host" else a["headline"])}</h1>
         <div class="byline">{"".join(meta)}</div>
       </div>
 {flag}{player}{note}{perex}      <div class="prose reading">
@@ -1964,6 +1968,11 @@ def av_rows(items):
     return sorted(sel, key=lambda a: (a["date"], a["headline"]), reverse=True)
 
 
+def no_orphans(text):
+    """Czech text with no lone preposition, number or first name left at the end of a line."""
+    return re.sub(r"(?<=\s)([ksvzouaiKSVZOUAI]|\d+|Tomáš) (?=\w)", "\\1\u00a0", text)
+
+
 def media_grid(sel):
     """/video/ as a gallery: each recording's picture (item-img/thumb/<slug>.jpg, 640 x 360,
     cut from its poster), title, date and outlet, linking its page. A recording without a
@@ -1984,10 +1993,12 @@ def media_grid(sel):
             sys.exit(f'{a["file"]}: genre "host" with youtube: needs card_title for /video/')
         # whose voice it mostly is: in an interview he leads, the guest's; the card says he asks
         meta = a.get("card_meta") or a["outlet"] + (" · " + f"ptá se {AUTHOR}".replace(" ", "\u00a0") if host else "")
+        # a picture with its own text in the lower right corner gets the badge in the upper one
+        badge = ' style="top:0.45rem;bottom:auto"' if a.get("card_badge") == "top" else ""
         out.append(f'      <li class="vcard"><a href="{url}"{ext}><span class="vcard-img">'
                    f'<img src="{PATH}/item-img/thumb/{key}.jpg" alt="" width="640" height="360" '
-                   f'loading="lazy" decoding="async"><span class="vcard-k">{kind}</span></span>'
-                   f'<span class="vcard-t">{esc(a.get("card_title") or a["headline"])}</span></a>'
+                   f'loading="lazy" decoding="async"><span class="vcard-k"{badge}>{kind}</span></span>'
+                   f'<span class="vcard-t">{esc(no_orphans(a.get("card_title") or a["headline"]) if lang == "cs" else a.get("card_title") or a["headline"])}</span></a>'
                    f'<span class="vcard-m">{esc(cs_date(a["date"], a.get("date_precision"), lang))}'
                    f' · {esc(meta)}'
                    + (f' · {esc(a["row_note"])}' if a.get("row_note") else "") + '</span></li>')
@@ -2043,7 +2054,7 @@ def write_media_page(items):
             'focusable="false"><path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" '
             'stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>\n')
     # no lone preposition, number or first name at the end of a line
-    lede = re.sub(r"(?<=\s)([ksvzouaiKSVZOUAI]|\d+|Tomáš) (?=\w)", "\\1\u00a0", desc)
+    lede = no_orphans(desc)
     body = (f'    <div class="lede">\n      <h1>{title}</h1>\n      <p>{esc(lede)}</p>\n'
             + ytch + '    </div>\n' + media_grid(sel))
     page = shell(f"{title} — {SITE_AUTHORS}", desc, canonical,

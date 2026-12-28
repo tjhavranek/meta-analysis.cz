@@ -14,6 +14,7 @@ body_note: "Tomáš Havránek si na Boží hod vánoční 2026 skoro dvě hodiny
 related: "doma-v-litomysli-tomas-janecky | litomysl-miroslav-brydl"
 word_count: "1565"
 card_title: "Jiří Havránek: Můj děda mluvil s maršálem Schörnerem"
+card_badge: "top"
 youtube: "pJOEgVSxpno"
 youtube_seconds: "6750"
 youtube_upload: "2026-12-28T10:00:14+01:00"
