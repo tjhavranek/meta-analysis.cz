@@ -65,7 +65,8 @@ Frontmatter
                            whole work of his own. A genre "host" item with `youtube` gets one
                            always and needs card_title, as its headline is his own thought and
                            would read as an interview with him. Clips, Shorts and videos that
-                           only illustrate a text get none (owner, 25 Dec 2026)
+                           only illustrate a text get none (owner, 25 Dec 2026), except the
+                           clip on May 1945, which he asked for (28 Dec; see MEDIA_EXTRA)
     video_file             an .mp4 of that video on https; gets a player under the title
                            like a YouTube recording, with video_seconds (exact length),
                            video_upload (when the file went online there, ISO time; the
@@ -286,6 +287,12 @@ MEDIA_EXTRA = [
      "media": "video", "url": "/komentare/stromy/", "schema": "Article",
      "id": f"{SITE}/komentare/stromy/#article", "thumb": "stromy",
      "card_title": "Proč by Česko mělo sázet mnohem víc stromů", "card_meta": "videokomentář"},
+    # A clip from an interview he leads; it plays inside that interview's page.
+    {"slug": "", "headline": "Litomyšl 1945: od zničení ji možná dělily dva dny", "date": "2026-12-28",
+     "outlet": "Doma v Litomyšli", "byline": AUTHOR, "category": "rozhovory",
+     "media": "video", "url": "/komentare/doma-v-litomysli-jiri-havranek/#video-pOUUWPxJQUg",
+     "schema": "CreativeWork", "id": f"{SITE}/komentare/doma-v-litomysli-jiri-havranek/#video-pOUUWPxJQUg",
+     "thumb": "litomysl-1945", "card_meta": "Doma v\u00a0Litomyšli · klip z\u00a0rozhovoru"},
 ]
 
 # Where a text was self-published rather than edited by an outlet. The archive mixes
@@ -1096,7 +1103,7 @@ def inline_players(a, en=False):
     watch = yt_watch(b)
     # `inline_youtube_shape: "portrait"` for a Short: an upright 9:16 player, narrow and centred
     tall = " yt-tall" if a.get("inline_youtube_shape") == "portrait" else ""
-    html = (f'<div class="yt-item yt-inline{tall}">{yt_facade(b, en)}<p class="yt-alt">'
+    html = (f'<div class="yt-item yt-inline{tall}" id="video-{yid}" style="scroll-margin-top:6rem">{yt_facade(b, en)}<p class="yt-alt">'
             f'<a href="{esc(watch)}" rel="external">'
             f'{"Open on YouTube" if en else "Otevřít na YouTube"}</a></p></div>')
     return {yid: html}

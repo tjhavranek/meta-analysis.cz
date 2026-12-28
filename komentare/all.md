@@ -50,6 +50,10 @@ Ještě 2. května dával Schörner rozkazy, že se bude bojovat a že se má ja
 
 Kdyby kapitulace přišla o dva dny později, v Litomyšli by se pravděpodobně bojovalo a město mohlo být do velké míry zničené. To jsem třeba nevěděl, jaké jsme měli štěstí.
 
+*Z téhle části rozhovoru vznikl i krátký klip.*
+
+[Litomyšl 1945: od zničení ji možná dělily dva dny](https://www.youtube.com/watch?v=pOUUWPxJQUg)
+
 *O tom, co byl Schörner zač ([40:23](https://domavlitomysli.cz/havranek/#t=2423), [41:09](https://domavlitomysli.cz/havranek/#t=2469)).*
 
 Hitler ho v závěti ustanovil vrchním velitelem pozemních jednotek wehrmachtu. Tehdy už se to sice všechno rozpadalo, ale tím velitelem vlastně byl, když mluvil s tvým dědečkem.

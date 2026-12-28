@@ -47,18 +47,18 @@
  "files": {
   "corpus.jsonl": {
    "url": "https://meta-analysis.cz/komentare/corpus.jsonl",
-   "bytes": 2490366,
-   "sha256": "b9279ebadea19396c23485623e22e97cd255f3df8b99089ffcc5654aa8c442e6"
+   "bytes": 2490528,
+   "sha256": "e5b0474fa2e94990da3713beee6702c0c1722aba6ebbbd649e725069ea7ebaeb"
   },
   "index.json": {
    "url": "https://meta-analysis.cz/komentare/index.json",
-   "bytes": 2514722,
-   "sha256": "ba7aa7851f4ffdf591fc8b694b2bf50347810b01970f45d7c89f593011f35cc4"
+   "bytes": 2514884,
+   "sha256": "0e7dd8c5702a814240aae668d54d8ccf5243778e1afe600b0de45a5958e846dd"
   },
   "all.md": {
    "url": "https://meta-analysis.cz/komentare/all.md",
-   "bytes": 2231998,
-   "sha256": "2af384255e92fb41fa65cc8c0f08872e357a074c19e04c6179c36226091bf247"
+   "bytes": 2232156,
+   "sha256": "6c29a3f23a69d35e784b436a5a3d3bb35a942316d1a1148858c77cd4571563d0"
   },
   "llms.txt": {
    "url": "https://meta-analysis.cz/komentare/llms.txt",
@@ -67,8 +67,8 @@
   },
   "feed.xml": {
    "url": "https://meta-analysis.cz/komentare/feed.xml",
-   "bytes": 2460923,
-   "sha256": "fd12f6fde51ce7081f082532238043ad40a944007dcda724c4a1c5c119c34743"
+   "bytes": 2461111,
+   "sha256": "e5eab22dcc0deb7f0e15f7b90ebc5b41fc57fdaf10e41388255e98c83b744106"
   }
  },
  "generated_from": [

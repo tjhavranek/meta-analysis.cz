@@ -12,7 +12,7 @@ guest: "Jiří Havránek"
 description: "Na co se Tomáš Havránek ptal svého táty Jiřího Havránka a co k tomu sám řekl: o pradědečkovi a maršálu Schörnerovi, květnu 1945 v Litomyšli, sedlákovi mimo JZD, rektoru Stříteském a Charitě."
 body_note: "Tomáš Havránek si na Boží hod vánoční 2026 skoro dvě hodiny povídal se svým tátou Jiřím Havránkem. Karel Havránek, o kterém je řeč nejvíc, byl Jiřího děda a Tomášův pradědeček. Tady jsou jen otázky a komentáře Tomáše Havránka, pro čtení upravené, zkrácené a místy spojené. Kurzívou je doplněno, o čem byla řeč. Odpovědi a vyprávění Jiřího Havránka najdete v [celém rozhovoru na webu Doma v Litomyšli](https://domavlitomysli.cz/havranek/), kam vedou i uvedené časy."
 related: "doma-v-litomysli-tomas-janecky | litomysl-miroslav-brydl"
-word_count: "1565"
+word_count: "1582"
 card_title: "Jiří Havránek: Můj děda mluvil s maršálem Schörnerem"
 card_badge: "top"
 youtube: "pJOEgVSxpno"
@@ -20,6 +20,10 @@ youtube_seconds: "6750"
 youtube_upload: "2026-12-28T10:00:14+01:00"
 youtube_play_at: "58% 27%"
 youtube_title: "Jiří Havránek: Můj děda mluvil v květnu 1945 s maršálem Schörnerem | Doma v Litomyšli, 2. díl"
+inline_youtube: "pOUUWPxJQUg"
+inline_youtube_seconds: "166"
+inline_youtube_upload: "2026-12-28T11:30:18+01:00"
+inline_youtube_play_at: "90% 72%"
 youtube_description: "Rozhovor Tomáše Havránka s jeho tátou Jiřím Havránkem, natočený 25. prosince 2026 v Litomyšli."
 ---
 
@@ -58,6 +62,10 @@ Ono je to strašně zajímavé, protože Litomyšl měla hrozné štěstí, že 
 Ještě 2. května dával Schörner rozkazy, že se bude bojovat a že se má jakákoli známka odporu od Čechů nemilosrdně trestat. Až potom, když se blížila kapitulace, začal naopak organizovat urychlení ústupu, vlastně úprk před Rudou armádou. V době, kdy mluvil s pradědečkem, někdy po obědě toho 7. května, to muselo být úplně čerstvé.
 
 Kdyby kapitulace přišla o dva dny později, v Litomyšli by se pravděpodobně bojovalo a město mohlo být do velké míry zničené. To jsem třeba nevěděl, jaké jsme měli štěstí.
+
+*Z téhle části rozhovoru vznikl i krátký klip.*
+
+[Litomyšl 1945: od zničení ji možná dělily dva dny](https://www.youtube.com/watch?v=pOUUWPxJQUg)
 
 *O tom, co byl Schörner zač ([40:23](https://domavlitomysli.cz/havranek/#t=2423), [41:09](https://domavlitomysli.cz/havranek/#t=2469)).*
 
