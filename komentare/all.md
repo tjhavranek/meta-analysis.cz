@@ -125,7 +125,7 @@ Dobře, tak děkuju ti moc a jdeme domů.
 
 ---
 
-## Postavit něco, co po tobě zbude
+## Rozhovor s Tomášem Janeckým o stavění, řemesle a Litomyšli
 
 *Doma v Litomyšli, 23. prosince 2026, host: Tomáš Janecký; jen otázky a komentáře Tomáše Havránka, kurzívou doplněné redakční souvislosti. Tomáš Havránek.*
 
