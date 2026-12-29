@@ -223,7 +223,7 @@ main { padding: 2.75rem 0 4rem; }
 
 /* ------------------------------------------------------------- about block */
 
-.foot { padding: 2.25rem 0 2.5rem; }
+.foot { padding: 1.5rem 0 1.6rem; }
 .foot .about { display: block; }
 .about-bio {
   margin: 0 0 1.1rem; max-width: 46rem;
@@ -238,6 +238,16 @@ main { padding: 2.75rem 0 4rem; }
 .about-links a { color: var(--muted); text-decoration: none;
                  border-bottom: 1px solid var(--rule); padding-bottom: 1px; }
 .about-links a:hover { color: var(--accent); border-bottom-color: currentColor; }
+/* two short lines for a reader; the biographies, profiles and full terms open on a click */
+.foot-line { margin: 0 0 0.35rem; line-height: 1.6; }
+.foot-line a, .foot-line .nw { white-space: nowrap; }
+.foot-more { margin-top: 0.35rem; }
+.foot-more > summary { display: inline-block; cursor: pointer; padding: 0.3rem 0; color: var(--muted); }
+.foot-more > summary::before { content: "+"; content: "+" / ""; display: inline-block; width: 1em; }
+.foot-more[open] > summary::before { content: "\2212"; content: "\2212" / ""; }
+.foot-more > summary::-webkit-details-marker { display: none; }
+.foot-more > summary:hover { color: var(--accent); }
+.foot-more[open] > summary { margin-bottom: 0.9rem; }
 .about-machine { margin: 1rem 0 0; font-size: 0.82rem; color: var(--faint); max-width: 46rem; }
 .about-machine a { color: var(--muted); }
 .about-rights { margin: 0.7rem 0 0; font-size: 0.82rem; color: var(--faint); max-width: 46rem; }

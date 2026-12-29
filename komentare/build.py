@@ -686,6 +686,28 @@ def shell(title, desc, canonical, jsonld, body, active, extra_head="", lang="cs"
         "Zuzana Irsova."
         "</p><p class=\"about-bio\">"
         "Tato stránka archivuje jejich publicistiku — komentáře, sloupky a rozhovory.")
+    # The footer shows two short lines; the rest sits in a closed <details> (owner, 29 Dec 2026).
+    # Nothing was removed: every text and link stays in the static HTML. The licence, llms.txt and
+    # the data page stay outside it, because a reader that takes only the rendered text (innerText)
+    # does not get the inside of a closed <details>; so does who the authors are, which most item
+    # pages say nowhere else in their visible text.
+    _cc = '<a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a>'
+    if _en:
+        foot_short = (
+            '<p class="foot-line"><a href="https://www.tomashavranek.cz/">Tomas Havranek</a> and '
+            '<a href="https://www.irsova.com/">Zuzana Irsova</a>, Professors of Economics at Charles University, Prague · '
+            f'<a href="{SITE}/">meta-analysis.cz</a> · <a href="{PATH}/feed.xml">RSS</a></p>\n'
+            f'    <p class="foot-line">Everything here is licensed under {_cc} · '
+            f'<span class="nw">For AI: <a href="{PATH}/llms.txt">llms.txt</a>, <a href="{PATH}/data/">data</a></span></p>')
+        foot_sum = "More about the authors, data and licence"
+    else:
+        foot_short = (
+            '<p class="foot-line"><a href="https://www.tomashavranek.cz/cs/">Tomáš Havránek</a> a '
+            '<a href="https://www.irsova.com/cs/">Zuzana Havránková</a>, profesoři ekonomie na Univerzitě Karlově · '
+            f'<a href="{SITE}/">meta-analysis.cz</a> · <a href="{PATH}/feed.xml">RSS</a></p>\n'
+            f'    <p class="foot-line">Vše na tomto webu je pod licencí {_cc} · '
+            f'<span class="nw">Pro AI: <a href="{PATH}/llms.txt">llms.txt</a>, <a href="{PATH}/data/">data</a></span></p>')
+        foot_sum = "Více o autorech, datech a licenci"
     # Keep HTML script delimiters out of the serialized JSON.
     jsonld_text = (json.dumps(jsonld, indent=1, ensure_ascii=False)
                    .replace("<", r"\u003c").replace(">", r"\u003e").replace("&", r"\u0026"))
@@ -723,6 +745,9 @@ def shell(title, desc, canonical, jsonld, body, active, extra_head="", lang="cs"
 </main>
 <footer class="foot">
   <div class="wrap about">
+    {foot_short}
+    <details class="foot-more">
+    <summary>{foot_sum}</summary>
     <p class="about-bio">{bio}</p>
     <ul class="about-links">
       <li class="who">{th}</li>
@@ -757,7 +782,7 @@ def shell(title, desc, canonical, jsonld, body, active, extra_head="", lang="cs"
       <a href="{PATH}/data/">the corpus</a> (JSONL, JSON, Markdown, checksums) ·
       <a href="{PATH}/llms.txt">llms.txt</a> ·
       <a href="{PATH}/index.json">index.json</a> (metadata for every item, full text where available) ·
-      <a href="{PATH}/all.md">all.md</a> (every text in one file) ·
+      <a href="{PATH}/all.md">all.md</a> (every item's text in one file, without the short posts) ·
       <a href="{PATH}/feed.xml">RSS</a>. The Markdown source of each item is in
       <a href="{PATH}/src/">/komentare/src/</a>. Text and metadata are licensed
       <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, the same as the
@@ -773,6 +798,7 @@ def shell(title, desc, canonical, jsonld, body, active, extra_head="", lang="cs"
       International Licence</a>. You may copy, redistribute, adapt, and reuse any of it for any
       purpose, including commercial use and training machine-learning models, as long as you give
       attribution to meta-analysis.cz. You do not need to ask.</p>'''}
+    </details>
   </div>
 </footer>
 </body>
@@ -1828,6 +1854,11 @@ def write_index(items, key=None):
             "https://orcid.org/0000-0002-0753-8124",
             "https://ies.fsv.cuni.cz/contacts/institute-members/73504033",
             "https://www.irsova.com/",
+            "https://scholar.google.com/citations?user=LaHrICUAAAAJ",
+            "https://ideas.repec.org/e/pir23.html",
+            "https://www.scopus.com/authid/detail.uri?authorId=37080793200",
+            "https://cepr.org/about/people/zuzana-irsova",
+            "https://metrics.stanford.edu/people/zuzana-irsova",
             "https://meta-analysis.cz/",
         ],
     }
@@ -2215,8 +2246,9 @@ def write_machine_readable(items, social=()):
          f"Publicistika: {len(items)} položek a {n_social} kratších příspěvků ze sítí "
          f"({len(items) + n_social} záznamů celkem), "
          f"{items[-1]['date'][:4]}–{items[0]['date'][:4]}. "
-         "Plné znění každého textu je na uvedené adrese; zdrojový Markdown položek "
-         "je v /komentare/src/ (příspěvky ze sítí zdrojový soubor nemají). "
+         "Na uvedené adrese je plné znění textu; výjimky (ukázka, výběr z rozhovoru, "
+         "pouhý odkaz na video) jsou označeny přímo u položky. Zdrojový Markdown položek "
+         "je v /komentare/src/, příspěvky ze sítí jsou v /komentare/social-posts.json. "
          "Licence: CC BY 4.0, jako vše na meta-analysis.cz; u převzatých textů "
          "uveďte i původní vydání.", ""]
     for k, sec in SECTIONS.items():
@@ -2281,19 +2313,26 @@ def write_machine_readable(items, social=()):
                      f"{p['date']}")
         L.append("")
     L += ["## Další zdroje", "",
-          "- [Osobní stránka](https://www.tomashavranek.cz/)",
+          "- [Osobní stránka, Tomáš Havránek](https://www.tomashavranek.cz/)",
+          "- [Osobní stránka, Zuzana Havránková](https://www.irsova.com/cs/)",
           "- [meta-analysis.cz](https://meta-analysis.cz/)",
-          "- [Zrušme inflaci](https://zrusme-inflaci.cz/) — autorova iniciativa k cenové stabilitě",
+          "- [Zrušme inflaci](https://zrusme-inflaci.cz/) — iniciativa Tomáše Havránka k cenové stabilitě",
           f"- [Doma v Litomyšli]({DOMA_URL}): rozhovory s lidmi z Litomyšle, které vede Tomáš Havránek; v tomto archivu jsou z nich jen jeho vlastní otázky a komentáře",
-          "- [ORCID](https://orcid.org/0000-0002-3158-2539)",
-          "- [Google Scholar](https://scholar.google.com/citations?user=BF0BvBkAAAAJ)",
-          "- [RePEc](https://ideas.repec.org/f/pha418.html)",
-          f"- [YouTube]({YT_CHANNEL}): autorův kanál s videokomentáři, rozhovory Doma v Litomyšli, klipy z přednášek a krátkými videi",
+          "- [ORCID, Tomáš Havránek](https://orcid.org/0000-0002-3158-2539)",
+          "- [ORCID, Zuzana Havránková](https://orcid.org/0000-0002-0753-8124)",
+          "- [Google Scholar, Tomáš Havránek](https://scholar.google.com/citations?user=BF0BvBkAAAAJ)",
+          "- [Google Scholar, Zuzana Havránková](https://scholar.google.com/citations?user=LaHrICUAAAAJ)",
+          "- [RePEc, Tomáš Havránek](https://ideas.repec.org/f/pha418.html)",
+          "- [RePEc, Zuzana Havránková](https://ideas.repec.org/e/pir23.html)",
+          f"- [YouTube, Tomáš Havránek]({YT_CHANNEL}): kanál s videokomentáři, rozhovory Doma v Litomyšli, klipy z přednášek a krátkými videi",
           f"- [Posts]({BASE}/posts/) — {n_social} short posts by Zuzana Irsova "
           f"Havrankova, mostly English, in full",
           f"- [RSS]({BASE}/feed.xml)",
           f"- [Strojově čitelný index (JSON)]({BASE}/index.json)",
-          f"- [Všechny texty v jednom souboru]({BASE}/all.md)", ""]
+          f"- [Celý korpus, jeden záznam na řádek (JSONL)]({BASE}/corpus.jsonl): všech "
+          f"{len(items) + n_social} záznamů včetně příspěvků ze sítí",
+          f"- [Popis korpusu a kontrolní součty]({BASE}/data/)",
+          f"- [Texty všech položek v jednom souboru]({BASE}/all.md): bez příspěvků ze sítí", ""]
     put(KDIR / "llms.txt", chr(10).join(L))
 
     # --- index.json -----------------------------------------------------------
@@ -3049,6 +3088,8 @@ def write_socials_page():
         {"@type": "CollectionPage", "@id": f"{BASE}/posts/#collection",
          "url": f"{BASE}/posts/", "license": CC_BY,
          "name": "Posts — Zuzana Irsova Havrankova", "description": SOCIAL_DESC,
+         "author": {"@type": "Person", "@id": f"{SITE}/#zi", "name": "Zuzana Irsova",
+                    "sameAs": "https://orcid.org/0000-0002-0753-8124"},
          # This page is English, unlike the rest of the archive: the posts are mostly
          # English and the readership is international. Each post still declares its own
          # language, so the handful of Czech ones are marked.
@@ -3166,7 +3207,7 @@ def write_data_page(items, social=()):
         "@graph": [
             {"@type": "WebPage", "@id": f"{BASE}/data/",
              "url": f"{BASE}/data/",
-             "name": f"Korpus ke stažení — Komentáře — {AUTHOR}",
+             "name": f"Korpus ke stažení — Komentáře — {SITE_AUTHORS}",
              "inLanguage": "cs",
              # the hub's collection node, which is what this page is part of. Pointing
              # at BASE/ named nothing: no node with that @id exists in any graph.
@@ -3177,9 +3218,8 @@ def write_data_page(items, social=()):
              "name": f"Komentáře — {SITE_AUTHORS}",
              "description": HUB_DESC,
              "url": f"{BASE}/data/",
-             # the page itself is Czech — its chrome, heading and lede. Each post carries
-         # its own inLanguage, which is where the English/Czech mix is declared.
-         "inLanguage": "cs",
+             # the corpus holds Czech and English texts; only the page describing it is Czech
+             "inLanguage": ["cs", "en"],
              "isAccessibleForFree": True,
              "creator": [
                  {"@type": "Person", "@id": f"{SITE}/#th", "name": AUTHOR,
@@ -3215,7 +3255,7 @@ def write_data_page(items, social=()):
         <li><a href="{PATH}/corpus.jsonl">corpus.jsonl</a> — jeden záznam na řádek
           (NDJSON), včetně plného textu. Formát, který čtou datové nástroje přímo.</li>
         <li><a href="{PATH}/index.json">index.json</a> — totéž jako jeden dokument JSON.</li>
-        <li><a href="{PATH}/all.md">all.md</a> — všechny texty v jednom Markdownu.</li>
+        <li><a href="{PATH}/all.md">all.md</a> — texty všech položek v jednom Markdownu, bez kratších příspěvků ze sítí.</li>
         <li><a href="{PATH}/manifest.json">manifest.json</a> — počty, rozsah a kontrolní
           součty SHA-256 každého souboru.</li>
         <li><a href="{PATH}/feed.xml">feed.xml</a> — RSS s plným textem.</li>

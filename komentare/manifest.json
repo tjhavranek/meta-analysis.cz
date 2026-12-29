@@ -62,8 +62,8 @@
   },
   "llms.txt": {
    "url": "https://meta-analysis.cz/komentare/llms.txt",
-   "bytes": 60168,
-   "sha256": "913a36bab1d9138768ad8ec35357e564c7d56649a229bb797a71516975aa6510"
+   "bytes": 60939,
+   "sha256": "43b06d33a899cefa165169b063fbb602bc285c00e0c1654e4f62c6fcdd3053e4"
   },
   "feed.xml": {
    "url": "https://meta-analysis.cz/komentare/feed.xml",
