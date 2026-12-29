@@ -11,6 +11,7 @@ interviewer: "Václav Moravec"
 body_note: "V Otázkách Václava Moravce na ČT z 1. září 2024 vystoupili Tomáš Havránek, vicepremiér Marian Jurečka a předseda ČMKOS Josef Středula. Přepis zachycuje jen pasáže s Tomášem Havránkem. Základem je strojový přepis nahrávky pořízený modelem Whisper large-v3-turbo a ověřený nezávislým modelem Whisper large-v3. Text jsme porovnali také s titulky ČT. Mluvčí jsme určili podle titulků a hlasu. V odpovědích Tomáše Havránka jsme pro snazší čtení vypustili slovní výplně, opakování a nedokončené začátky vět. Místy jsme rozdělili souvětí nebo upravili slovosled. Repliky ostatních mluvčích jsme upravili jen lehce. Čísla, zápory a míra jistoty odpovídají nahrávce. Hranaté závorky označují vynechané části s ostatními hosty. Tři tečky na začátku nebo konci repliky označují přerušení nebo místo, které se nepodařilo spolehlivě přepsat."
 description: "Tomáš Havránek v Otázkách Václava Moravce na ČT o rozpočtu na volební rok, platech zaměstnanců státu, investování rezerv ČNB a rozpočtovém carry-over."
 word_count: "2238"
+related: "rezervy"
 ---
 
 **Václav Moravec:** …ekonoma z Institutu ekonomických studií Fakulty sociálních věd Univerzity Karlovy a výzkumníka Centra inovací metavýzkumu Stanfordovy univerzity Tomáše Havránka. Pane profesore, děkuji, že jste po čase v Otázkách.

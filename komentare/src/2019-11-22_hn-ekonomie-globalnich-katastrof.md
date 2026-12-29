@@ -9,6 +9,7 @@ byline: "Tomáš Havránek"
 source: "draft"
 word_count: "629"
 body_note: "Autorská verze textu, jak ji autor 15. listopadu 2019 poslal redakci (na její žádost rozšířenou pro páteční vydání), včetně odkazů, které dodal pro webovou verzi. Redakce text upravila jen minimálně. Vydaná verze v Hospodářských novinách je za placenou zdí; volně přístupný první odstavec se s touto verzí shoduje až na pravopis „megavirů“ (v rukopisu „mega-virů“)."
+related: "stromy"
 ---
 
 # Ekonomie globálních katastrof

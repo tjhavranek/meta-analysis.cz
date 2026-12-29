@@ -8,7 +8,7 @@ headline: "ČNB by měla prodat miliardy eur a více investovat do akcií"
 byline: "Tomáš Havránek"
 word_count: "1673"
 interviewer: "Jan Novotný"
-related: "rezervy"
+related: "rezervy | koruna"
 ---
 
 # ČNB by měla prodat miliardy eur a více investovat do akcií

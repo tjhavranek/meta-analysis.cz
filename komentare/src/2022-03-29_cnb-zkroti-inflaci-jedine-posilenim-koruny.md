@@ -7,6 +7,7 @@ status: full
 byline: "Tomáš Havránek"
 word_count: "681"
 perex: "Pokud chce ČNB opravdu bojovat proti inflaci, měla by místo zvedání úroků spíše svými devizovými rezervami posílit korunu. To by totiž neomezilo tahouna hospodářství – spotřebu, tvrdí ve svém komentáři ekonom Tomáš Havránek."
+related: "koruna"
 ---
 
 # ČNB zkrotí inflaci jedině posílením koruny

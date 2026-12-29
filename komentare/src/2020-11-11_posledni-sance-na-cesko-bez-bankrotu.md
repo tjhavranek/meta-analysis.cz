@@ -6,6 +6,7 @@ headline: "Poslední šance na Česko bez bankrotu"
 status: full
 byline: "Tomáš Havránek"
 word_count: "578"
+related: "rezervy"
 ---
 
 # Poslední šance na Česko bez bankrotu

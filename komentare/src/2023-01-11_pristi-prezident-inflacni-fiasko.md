@@ -6,6 +6,7 @@ headline: "Zvyšme odpovědnost ČNB za inflaci. Platy bankéřů ať jsou váz�
 status: full
 byline: "Tomáš Havránek"
 word_count: "561"
+related: "koruna"
 ---
 
 # Zvyšme odpovědnost ČNB za inflaci. Platy bankéřů ať jsou vázány na stabilitu cen
