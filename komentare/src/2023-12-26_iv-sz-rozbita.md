@@ -8,6 +8,7 @@ headline: "ČNB je rozbitá. Nezvládla inflaci a bojí se správně investovat"
 byline: "Tomáš Havránek"
 word_count: "2911"
 interviewer: "Jiří Nádoba"
+related: "rezervy | koruna"
 ---
 
 # ČNB je rozbitá. Nezvládla inflaci a bojí se správně investovat

@@ -6,6 +6,7 @@ headline: "Proč cenová stabilita neznamená stabilitu průměrných cen? Infla
 status: full
 byline: "Tomáš Havránek"
 word_count: "598"
+related: "koruna"
 ---
 
 # Proč cenová stabilita neznamená stabilitu průměrných cen? Inflace je historický přežitek

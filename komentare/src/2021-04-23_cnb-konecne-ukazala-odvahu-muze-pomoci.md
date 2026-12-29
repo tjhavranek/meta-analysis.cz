@@ -6,6 +6,7 @@ headline: "ČNB konečně ukázala odvahu. Pomůže to českému rozpočtu?"
 status: full
 byline: "Tomáš Havránek"
 word_count: "580"
+related: "rezervy"
 ---
 
 # ČNB konečně ukázala odvahu. Pomůže to českému rozpočtu?

@@ -14,6 +14,7 @@ youtube_upload: "2024-03-18T08:00:37-07:00"
 youtube_play_at: "50% 50%"
 description: "Tomáš Havránek v podcastu Kryptoplebs o nulové inflaci, mírné deflaci a možné roli zlata a bitcoinu v rezervách České národní banky."
 word_count: "12168"
+related: "rezervy | koruna"
 ---
 
 **Moderátor:** Co vy a bitcoin? Jak jste na tom? Na to téma samozřejmě dojde.

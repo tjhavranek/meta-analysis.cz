@@ -9,6 +9,7 @@ genre: "correspondence"
 word_count: "1349"
 context: "Dopis adresovaný prezidentu republiky do Kanceláře prezidenta republiky, datovaný 20. 12. 2021, s přílohou výňatků z autorových článků. Autor v něm prezidentovi děkuje za jmenování profesorem a navrhuje, jak při obměně bankovní rady ČNB v roce 2022 dosáhnout skutečné cenové stability."
 body_note: "Dopis, nikoli publikovaný text, proto je uveden jako korespondence a datum je datum dopisu. Titulek je popisný, předmět dopisu zněl „Pan prezident může v roce 2022 rozhodnout o trvalém zrušení inflace“. Text je otištěn tak, jak byl odeslán, včetně přílohy; vynechány jsou jen adresní bloky, místo a datum. Výňatky v příloze vycházejí z komentářů [Když nenajdeme nového Rašína, ochutnáme dvojcifernou inflaci](/komentare/kdyz-nenajdeme-rasina-dvojciferna-inflace/) a [Klimatický extremismus škodí víc než globální oteplování](/komentare/klimaticky-extremismus/) z Hospodářských novin (2021), pro dopis místy upravených."
+related: "koruna"
 ---
 
 # Trvalé zrušení inflace a nová bankovní rada ČNB: dopis prezidentu Zemanovi

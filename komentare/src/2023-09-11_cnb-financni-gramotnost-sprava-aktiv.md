@@ -6,6 +6,7 @@ headline: "ČNB může dělat pro finanční gramotnost víc. Ve správě aktiv 
 status: full
 byline: "Tomáš Havránek"
 word_count: "646"
+related: "rezervy"
 ---
 
 # ČNB může dělat pro finanční gramotnost víc. Ve správě aktiv má jít příkladem

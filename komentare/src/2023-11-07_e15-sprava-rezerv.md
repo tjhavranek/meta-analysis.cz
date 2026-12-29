@@ -7,6 +7,7 @@ date: "2023-11-07"
 headline: "Správa rezerv ČNB: Jak jsme za čtyři roky přišli o bilion"
 byline: "Tomáš Havránek"
 word_count: "829"
+related: "rezervy"
 ---
 
 # Správa rezerv ČNB: Jak jsme za čtyři roky přišli o bilion

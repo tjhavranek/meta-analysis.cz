@@ -10,6 +10,7 @@ interviewer: "Milan Eisenhammer"
 word_count: "7418"
 perex: "Zažíváme nejhorší ekonomickou situaci od sametové revoluce. „Na vysoké inflaci má podíl nejen válka na Ukrajině a vysoké ceny energií, ale i naše vlády, které všechny problémy řeší rozdáváním peněz,“ tvrdí profesor Tomáš Havránek (37), nejcitovanější český ekonom ve světě. „Místo ideologie potřebujeme zpátky racionalitu,“ dodává. Jaké jsou jeho recepty na ozdravení ekonomiky? Přehodnotit program Green Deal, vsadit na jádro a posílit korunu, abychom se úplně zbavili inflace a zase se vyplatilo šetřit. Co můžeme podle něj čekat od Ruska a od Číny? A jak podle něj skončí konflikt na Ukrajině?"
 body_note: "Autorizovaná verze rozhovoru pro týdeník Téma, kterou autor schválil 20. 9. 2022. Otázky jsou v původním dokumentu bez zvýraznění, zde je uvádíme tučně. iDNES.cz text 28. 10. 2022 republikoval s drobnými redakčními úpravami; ta verze je za paywallem."
+related: "rezervy | koruna"
 ---
 
 # Evropa odchází od rozumu k ideologii. Kvůli sociálním sítím, říká ekonom

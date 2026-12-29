@@ -6,6 +6,7 @@ headline: "Zlato do trezorů ČNB patří"
 status: full
 byline: "Tomáš Havránek"
 word_count: "310"
+related: "rezervy"
 ---
 
 # Zlato do trezorů ČNB patří

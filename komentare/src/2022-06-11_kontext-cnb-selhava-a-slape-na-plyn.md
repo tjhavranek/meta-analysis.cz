@@ -11,6 +11,7 @@ interviewer: "Marek Zavřel"
 body_note: "Díl podcastu Kontext serveru iDNES.cz, ptá se Marek Zavřel. Vynechána je znělka s upoutávkou a pasáž, kde se archivní záznam prolíná s řečí ve studiu. Text je strojový přepis nahrávky (Whisper large-v3-turbo) ověřený nezávislým modelem Whisper large-v3. Mluvčí jsou určeni podle hlasu. V odpovědích Tomáše Havránka jsou místy zkrácena souvětí, upraven slovosled a vypuštěna výplňová slova, opakování a nedokončené začátky vět. Řeč ostatních mluvčích prošla lehkou jazykovou úpravou. Čísla, zápory ani míra opatrnosti se neměnily, jen zjevná přeřeknutí u úrovně inflace a sazby jsou opravena na procenta v místech, kde zaznělo „16 procentních bodů“, „k sedmi procentním bodům“, „na sedmi procentních bodech“ nebo „jen pět procentních bodů“. Údaj „mezi 20 a 25 %“ v záznamu Jiřího Rusnoka je ověřen poslechem. Označení „ze záznamu“ patří archivním výrokům. Poznámky v hranatých závorkách označují vynechané úseky."
 description: "Tomáš Havránek v podcastu Kontext iDNES.cz o nové bankovní radě ČNB, příčinách inflace a o tom, proč by banka měla posílit korunu prodejem devizových rezerv."
 word_count: "4233"
+related: "rezervy | koruna"
 ---
 **Miloš Zeman (ze záznamu):** Chtěl bych dosavadním členům bankovní rady poděkovat za jejich práci a novým členům popřát, aby v jejich nelehké práci měli v zájmu všech občanů, zatížených inflací, plný úspěch a taky trochu toho štěstí.
 

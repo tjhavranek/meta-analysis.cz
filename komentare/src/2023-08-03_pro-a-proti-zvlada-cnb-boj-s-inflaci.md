@@ -12,6 +12,7 @@ body_note: "Debatu Pro a proti na Českém rozhlase Plus moderuje Lukáš Matoš
 description: "Debata Tomáše Havránka s Miroslavem Singerem v pořadu Pro a proti na ČRo Plus: zvládá ČNB boj s inflací a je lepší dvouprocentní cíl, nebo cenová stabilita?"
 cro_embed: "https://plus.rozhlas.cz/cro_soundmanager/files/9045261/field_main_audio"
 word_count: "3079"
+related: "koruna"
 ---
 
 **Lukáš Matoška:** Inflace v Česku sice postupně klesá, pořád se ale drží hodně vysoko, těsně pod 10 %. Bankovní rada České národní banky dnes rozhoduje, jak bude s inflací bojovat dál. Všeobecně se očekává, že úrokové sazby nezmění. Nechává je na stejné úrovni už přes rok.

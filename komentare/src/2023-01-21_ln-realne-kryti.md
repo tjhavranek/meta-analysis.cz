@@ -7,6 +7,7 @@ date: "2023-01-21"
 headline: "Místo každoroční inflace cenovou stabilitu. České koruně pomůže reálné krytí"
 byline: "Tomáš Havránek"
 word_count: "480"
+related: "koruna"
 ---
 
 # Místo každoroční inflace cenovou stabilitu. České koruně pomůže reálné krytí

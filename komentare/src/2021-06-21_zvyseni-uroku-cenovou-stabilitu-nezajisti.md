@@ -6,6 +6,7 @@ headline: "Zvýšení úroků cenovou stabilitu nezajistí"
 status: full
 byline: "Tomáš Havránek"
 word_count: "643"
+related: "koruna"
 ---
 
 # Zvýšení úroků cenovou stabilitu nezajistí

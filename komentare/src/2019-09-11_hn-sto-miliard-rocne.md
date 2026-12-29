@@ -8,6 +8,7 @@ headline: "Jak přicházíme o sto miliard korun ročně"
 byline: "Tomáš Havránek"
 source: "draft"
 body_note: "Autorská verze textu, jak ji autor rozeslal po vydání. Originál v Hospodářských novinách je za placenou zdí."
+related: "rezervy"
 ---
 
 # Jak přicházíme o sto miliard korun ročně

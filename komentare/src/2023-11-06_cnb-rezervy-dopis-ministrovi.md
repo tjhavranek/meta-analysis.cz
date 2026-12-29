@@ -9,6 +9,7 @@ genre: "correspondence"
 word_count: "248"
 context: "Odesláno ráno po společné debatě v Otázkách Václava Moravce 5. 11. 2023. Autor v závěru sám uvedl, že e-mail je možné sdílet dál. Obdobný text téhož rána dostala i kancelář místopředsedy Poslanecké sněmovny."
 body_note: "Dopis, nikoli publikovaný text — proto je uveden jako korespondence a datum je datum odeslání. Titulek je popisný, e-mail měl v předmětu jen „Využití rezerv ČNB (k naší debatě v OVM)“. Text je otištěn tak, jak byl odeslán; opraveny jsou pouze dva zjevné překlepy („částu“ na „částku“, „dlouhodbě“ na „dlouhodobě“). Odkazovaný starší článek vyšel v Hospodářských novinách v roce 2019. Argument autor rozvedl veřejně v komentářích pro E15 a HN a v rozhovorech, které jsou v tomto archivu."
+related: "rezervy"
 ---
 
 # Využití rezerv ČNB: dopis po debatě v Otázkách Václava Moravce

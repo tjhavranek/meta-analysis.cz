@@ -11,6 +11,7 @@ vyber: "2"
 vyber_titulek: "Jak ČNB udělala z triumfu debakl"
 body_note: "Anglický překlad pořízený pomocí AI: [How the Czech National Bank turned a triumph into a debacle: 10 years since the koruna was weakened](/komentare/how-the-cnb-turned-triumph-into-debacle/)."
 translation: "how-the-cnb-turned-triumph-into-debacle"
+related: "koruna"
 ---
 
 # Jak ČNB udělala z triumfu debakl. 10 let od oslabení koruny

@@ -6,6 +6,7 @@ headline: "Klimatický extremismus škodí víc než globální oteplování"
 status: full
 byline: "Tomáš Havránek"
 word_count: "602"
+related: "stromy"
 ---
 
 # Klimatický extremismus škodí víc než globální oteplování

@@ -11,6 +11,7 @@ perex: "Czechs regard apartments, houses and land as the safest investment. Yet 
 translated: "2026-10-05"
 translation: "sz-nemovitosti"
 body_note: "An English translation of the Czech original, made with AI. The Czech text remains the record of what was written: [Očima byznysu: Nemovitosti jsou pro většinu Čechů špatná investice](/komentare/sz-nemovitosti/)."
+related: "stromy"
 ---
 
 # Real estate is a bad investment for most Czechs

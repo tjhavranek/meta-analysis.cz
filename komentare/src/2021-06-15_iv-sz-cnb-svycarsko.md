@@ -11,6 +11,7 @@ interviewer: "Jiří Zatloukal"
 perex: "Kdybychom naše devizové rezervy investovali jako Švýcaři, tak jen za poslední dva roky bychom vydělali 300 miliard korun navíc, říká ekonom z Karlovy univerzity Tomáš Havránek."
 body_note: "Rozhovor pro Seznam Zprávy, ptá se Jiří Zatloukal. Zde je celý dvanáctiminutový videorozhovor. Strojový přepis nahrávky (Whisper large-v3-turbo) je ověřen nezávislým modelem Whisper large-v3 a porovnán s titulky Seznam Zpráv. Mluvčí jsou určeni podle hlasu a titulky to potvrzují. V odpovědích Tomáše Havránka jsou místy zkrácena souvětí, upraven slovosled a vypuštěna výplňová slova, opakování a nedokončené začátky vět. Otázky prošly lehkou jazykovou úpravou. Čísla, zápory ani míra opatrnosti se neměnily. Seznam Zprávy vydaly také [redakčně zkrácenou psanou verzi](https://www.seznamzpravy.cz/clanek/kdyby-se-cnb-nebala-mohla-by-vydelavat-stovky-miliard-rocne-rika-ekonom-167293), v níž chybí mimo jiné pasáž o změně zákona o ČNB a závěr o deflaci. Tři tečky na začátku nebo konci repliky značí přerušení nebo úsek, který nešlo ze zvuku spolehlivě zachytit."
 word_count: "1661"
+related: "rezervy | koruna"
 ---
 
 **Jiří Zatloukal:** Tomáš Havránek, nejcitovanější český ekonom v zahraničí, dlouholetý pracovník České národní banky, který dnes působí na Karlově univerzitě. Dobrý den.

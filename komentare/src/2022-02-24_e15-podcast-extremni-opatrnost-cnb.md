@@ -10,6 +10,7 @@ byline: "Tomáš Havránek"
 body_note: "Díl podcastu E15cast, ptá se Nikita Poljakov. Závěr pořadu čte hlasatel. Vynechán je úvodní zpravodajský blok, který se rozhovoru netýká, a reklamní vstup. Text je strojový přepis nahrávky (Whisper large-v3-turbo) ověřený nezávislým modelem Whisper large-v3. Mluvčí jsou určeni podle hlasu. V odpovědích Tomáše Havránka jsou místy zkrácena souvětí, upraven slovosled a vypuštěna výplňová slova, opakování a nedokončené začátky vět. Řeč ostatních mluvčích prošla lehkou jazykovou úpravou. Čísla, zápory ani míra opatrnosti se neměnily."
 description: "Tomáš Havránek v podcastu E15 o tom, proč by ČNB měla provést revizi inflačního cílování, k čemu má devizové rezervy a proč by inflační cíl mohl být nula."
 word_count: "1888"
+related: "koruna"
 ---
 **Nikita Poljakov:** A teď už tu vítám ekonoma, akademika Tomáše Havránka. Tomáši, krásný den.
 

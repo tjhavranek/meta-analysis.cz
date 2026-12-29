@@ -11,6 +11,7 @@ perex: "The interventions against the koruna did help revive the economy after 2
 translated: "2026-10-05"
 translation: "jak-cnb-udelala-z-triumfu-debakl"
 body_note: "An English translation of the Czech original, made with AI. The Czech text remains the record of what was written: [Jak ČNB udělala z triumfu debakl. 10 let od oslabení koruny](/komentare/jak-cnb-udelala-z-triumfu-debakl/)."
+related: "koruna"
 ---
 
 # How the Czech National Bank turned a triumph into a debacle: 10 years since the koruna was weakened

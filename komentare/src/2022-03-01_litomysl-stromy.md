@@ -9,6 +9,7 @@ headline: "Těšme se na víc stromů v Litomyšli"
 byline: "Tomáš Havránek"
 source: "draft"
 word_count: "974"
+related: "stromy"
 ---
 
 # Těšme se na víc stromů v Litomyšli

@@ -8,6 +8,7 @@ headline: "Zrušme inflaci: časté dotazy"
 byline: "Tomáš Havránek"
 word_count: "6402"
 body_note: "Sekce Časté dotazy z webu autorovy iniciativy zrusme-inflaci.cz. Otázky a odpovědi jsou převzaty v pořadí, v jakém na webu stojí."
+related: "koruna"
 ---
 
 # Zrušme inflaci: časté dotazy

@@ -10,6 +10,7 @@ byline: "Tomáš Havránek"
 word_count: "492"
 perex: "Co mi v Litomyšli chybí, jsou lesy a stromy. Společně můžeme podpořit vznik zeleného pásu kolem města a smíšených parků. Máme příležitost vybudovat něco, co po nás zůstane pro naše děti a vnoučata. Zelený pás přiblíží Litomyšl nejpříjemnějším místům pro život v Evropě. Přidáte se?"
 body_note: "Návrh podaný do participativního rozpočtu města Litomyšle, doprovozený autorovým textem pro hlasující. Datum podání (18. 2. 2022) potvrdila e-mailem kancelář vedení městského úřadu; stránka projektu je neuvádí. Text je na stránce města otištěn v uvozovkách jako vyjádření autora, zde je uveden bez nich. Projekt uspěl; autor za něj poděkoval v Lilii 2022/8 a znovu v Lilii 2023/2."
+related: "stromy"
 ---
 
 # Zelený pás kolem Litomyšle

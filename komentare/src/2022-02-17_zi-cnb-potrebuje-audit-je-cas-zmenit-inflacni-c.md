@@ -7,6 +7,7 @@ date: "2022-02-17"
 headline: "ČNB potřebuje audit. Je čas změnit inflační cíl i správu rezerv"
 byline: "Tomáš Havránek"
 word_count: "541"
+related: "rezervy | koruna"
 ---
 
 # ČNB potřebuje audit. Je čas změnit inflační cíl i správu rezerv

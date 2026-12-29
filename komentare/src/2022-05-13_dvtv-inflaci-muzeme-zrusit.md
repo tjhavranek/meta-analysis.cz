@@ -12,6 +12,7 @@ same_recording: "dvtv-zemetreseni-v-cnb"
 body_note: "Rozhovor pro DVTV, ptá se Martin Veselovský. Text je strojový přepis nahrávky (Whisper large-v3-turbo) ověřený nezávislým modelem Whisper large-v3. Mluvčí jsou určeni podle hlasu. V odpovědích Tomáše Havránka jsou místy zkrácena souvětí, upraven slovosled a vypuštěna výplňová slova, opakování a nedokončené začátky vět. Řeč moderátora prošla lehkou jazykovou úpravou. Čísla, zápory i míra opatrnosti odpovídají nahrávce, včetně údaje o dovážené inflaci, kde poslech potvrzuje 9 % a strojový přepis mylně uvádí 90 %. Tři tečky na začátku nebo konci repliky značí přerušení, nedokončenou větu nebo úsek, který nešlo ze zvuku spolehlivě zachytit."
 description: "Tomáš Havránek v DVTV po jmenování Aleše Michla guvernérem ČNB: co čekat od nového vedení, proč má ČNB posílit korunu a proč lze inflaci dlouhodobě zrušit."
 word_count: "2722"
+related: "koruna"
 ---
 **Martin Veselovský:** Hostem DVTV je ekonom a bývalý poradce viceguvernéra České národní banky Tomáš Havránek. Dobrý den.
 

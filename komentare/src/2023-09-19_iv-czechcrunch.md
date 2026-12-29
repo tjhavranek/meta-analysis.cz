@@ -8,6 +8,7 @@ headline: "Kdyby ČNB začala pořádně kupovat akcie, zaplatí nám reformu d�
 byline: "Tomáš Havránek"
 word_count: "3779"
 interviewer: "Luboš Kreč"
+related: "rezervy | koruna"
 ---
 
 # Kdyby ČNB začala pořádně kupovat akcie, zaplatí nám reformu důchodů

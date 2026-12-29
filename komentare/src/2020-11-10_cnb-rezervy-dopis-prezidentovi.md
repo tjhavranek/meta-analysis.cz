@@ -9,6 +9,7 @@ genre: "correspondence"
 word_count: "890"
 context: "Dopis adresovaný prezidentu republiky do Kanceláře prezidenta republiky, elektronicky podepsaný 10. 11. 2020, s přiloženým krátkým textem."
 body_note: "Dopis, nikoli publikovaný text, proto je uveden jako korespondence a datum je datum odeslání. Titulek je popisný, předmět dopisu zněl „ČNB neinvestuje devizové rezervy České republiky“. Text je otištěn tak, jak byl odeslán, včetně přílohy; vynechány jsou jen adresní bloky, místo a datum a údaje elektronického podpisu. Příloha je aktualizovaná verze komentáře [Jak přicházíme o sto miliard korun ročně](/komentare/hn-sto-miliard-rocne/) z Hospodářských novin (2019) s čísly z podzimu 2020."
+related: "rezervy"
 ---
 
 # ČNB neinvestuje devizové rezervy: dopis prezidentu Zemanovi

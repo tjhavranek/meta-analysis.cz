@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 122">
-<rect x="8.0" y="34.0" width="127.2" height="26.0" fill="var(--muted,#6a6660)" opacity="0.6"/>
+<rect x="8.0" y="34.0" width="127.2" height="26.0" fill="var(--muted,#6a6660)"/>
 <text x="141.2" y="52.0" text-anchor="start" fill="var(--text,#1b1a18)" font-size="14.2" font-weight="400">dluhopisy</text>
 <text x="16.0" y="52.0" text-anchor="start" fill="var(--surface,#fff)" font-size="15.0" font-weight="600">−108 mld.</text>
 <rect x="135.2" y="88.0" width="216.8" height="26.0" fill="var(--accent,#8c2f27)"/>

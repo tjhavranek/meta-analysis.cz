@@ -11,6 +11,7 @@ interviewer: "Jiří Zatloukal"
 perex: "Je třeba masivní posílení koruny. Ideálně prodat všechna eura, co nakoupila ČNB během intervencí mezi roky 2013 a 2017, říká ekonom z Karlovy univerzity Tomáš Havránek, který působil jako poradce guvernéra Aleše Michla."
 body_note: "Rozhovor pro Seznam Zprávy, ptá se Jiří Zatloukal. Zde je přepis celého dvacetiminutového videorozhovoru. Text je strojový přepis nahrávky (Whisper large-v3-turbo) ověřený nezávislým modelem Whisper large-v3 a porovnaný s titulky Seznam Zpráv. Mluvčí jsou určeni podle hlasu a titulky to potvrzují. V odpovědích Tomáše Havránka jsou místy zkrácena souvětí, upraven slovosled a vypuštěna výplňová slova, opakování a nedokončené začátky vět. Otázky prošly lehkou jazykovou úpravou. Čísla, zápory ani míra opatrnosti se neměnily, jen zjevné přeřeknutí „mzdy“ je opraveno na „ceny“ v odpovědi o návratu cen na původní hladinu. Seznam Zprávy vydaly také [redakčně upravenou psanou verzi](https://www.seznamzpravy.cz/clanek/ekonomika-finance-zrusme-inflaci-rika-exporadce-guvernera-michla-211296), v níž jsou odpovědi uhlazené, místy zkrácené a přeskládané. Tři tečky na začátku nebo konci repliky značí přerušení nebo úsek, který nešlo ze zvuku spolehlivě zachytit."
 word_count: "2517"
+related: "koruna"
 ---
 
 **Jiří Zatloukal:** Ve studiu vítám Tomáše Havránka, profesora Karlovy univerzity a také iniciátora akce Zrušme inflaci. Dobrý den.

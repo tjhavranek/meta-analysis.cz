@@ -10,6 +10,7 @@ word_count: "867"
 translated: "2026-10-05"
 translation: "je-inflace-neustavni-aneb-budoucnost-menove"
 body_note: "An English translation of the Czech original, made with AI. The Czech text remains the record of what was written: [Je inflace neústavní? Aneb budoucnost měnové politiky](/komentare/je-inflace-neustavni-aneb-budoucnost-menove/)."
+related: "rezervy | koruna"
 ---
 
 # Is inflation unconstitutional? Or, the future of monetary policy

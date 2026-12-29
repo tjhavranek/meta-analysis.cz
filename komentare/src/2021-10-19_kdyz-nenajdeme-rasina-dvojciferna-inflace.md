@@ -6,6 +6,7 @@ headline: "Když nenajdeme nového Rašína, ochutnáme dvojcifernou inflaci"
 status: full
 byline: "Tomáš Havránek"
 word_count: "608"
+related: "koruna"
 ---
 
 # Když nenajdeme nového Rašína, ochutnáme dvojcifernou inflaci

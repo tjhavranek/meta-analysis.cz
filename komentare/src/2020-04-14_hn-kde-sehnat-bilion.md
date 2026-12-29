@@ -9,6 +9,7 @@ byline: "Tomáš Havránek"
 source: "draft"
 word_count: "388"
 body_note: "Autorská verze textu, jak ji autor 14. dubna 2020 poslal redakci. Redakce komentář zveřejnila na webu Hospodářských novin (tehdy iHNed.cz); volně přístupný první odstavec se s touto verzí shoduje, zbytek vydané verze je za placenou zdí."
+related: "rezervy"
 ---
 
 # Kde sehnat bilion na obnovu ekonomiky

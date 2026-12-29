@@ -12,6 +12,7 @@ vyber: "4"
 vyber_titulek: "Nemovitosti jsou pro většinu Čechů špatná investice"
 body_note: "Anglický překlad pořízený pomocí AI: [Real estate is a bad investment for most Czechs](/komentare/sz-real-estate-bad-investment/)."
 translation: "sz-real-estate-bad-investment"
+related: "stromy"
 ---
 
 # Očima byznysu: Nemovitosti jsou pro většinu Čechů špatná investice

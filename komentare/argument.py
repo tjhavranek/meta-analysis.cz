@@ -25,54 +25,93 @@ IMG = re.compile(r'^!\[([^\]]+)\]\(' + re.escape(CHART_URL) + r'([a-z0-9-]+)\.sv
 
 CSS = """<style>
   .arg-note { margin: 0.35rem 0 0; font-size: 0.85rem; color: var(--muted); }
-  .prose > .arg { --wide: 46rem; max-width: none; }
+  .prose > .arg { --wide: 45rem; max-width: none; }
   .arg > * { max-width: var(--measure); }
+  .arg .teze, .arg summary, .arg .cisla li, .arg .graf .zdroj { text-wrap: pretty; }
+  .arg h2, .arg h3, .arg figcaption, .arg caption { text-wrap: balance; }
+  .article-head h1 { max-width: 46rem; text-wrap: balance; }
+  .arg > .uvod { max-width: none; }
+  .uvod > * { max-width: var(--measure); }
+  .arg .yt-item { display: grid; grid-template-columns: 1fr auto; column-gap: 1.25rem; margin: 0 0 1.6rem; }
+  .arg .yt-item > .yt, .arg .yt-item > .vf { grid-column: 1 / -1; }
+  .arg .yt-cred, .arg .yt-alt { grid-row: 2; margin: 0.5rem 0 0; font-size: 0.85rem; line-height: 1.45; }
+  .arg .yt-cred { grid-column: 1; }
+  .arg .yt-alt { grid-column: 2; }
+  .arg .yt-alt a { padding: 0 0 0.35rem; }
+  .arg .vf-cover img { object-fit: cover; }
+  .arg .vf, .arg .vf-cover { background: var(--rule); }
   .arg .teze { font-size: 1.22rem; line-height: 1.5; margin-bottom: 1.2em; }
-  .arg .cisla { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.9rem; max-width: var(--wide); list-style: none; padding: 0; margin: 0 0 1.6rem; }
-  .arg .cisla li { margin: 0; padding: 0.95rem 1.05rem 1rem; background: var(--surface); border: 1px solid var(--rule); border-top: 3px solid var(--accent); border-radius: 4px; font-size: 0.95rem; line-height: 1.45; color: var(--muted); }
-  .arg .cisla b { display: block; margin-bottom: 0.25rem; font-size: 1.75rem; line-height: 1.15; font-weight: 600; letter-spacing: -0.02em; color: var(--accent); font-variant-numeric: lining-nums; }
+  .arg .cisla { list-style: none; padding: 0; margin: 0 0 1.6rem; border-top: 3px solid var(--accent); border-bottom: 1px solid var(--rule); }
+  .arg .cisla li { margin: 0; padding: 0.75rem 0 0.8rem; font-size: 0.95rem; line-height: 1.45; color: var(--muted); }
+  .arg .cisla li + li { border-top: 1px solid var(--rule); }
+  .arg .cisla b { display: block; margin-bottom: 0.15rem; font-size: 1.75rem; line-height: 1.2; font-weight: 600; letter-spacing: -0.02em; color: var(--accent); font-variant-numeric: lining-nums; }
   .arg .obsah { max-width: var(--wide); margin: 0 0 1.6rem; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 0 1.3rem; font-size: 0.95rem; }
   .arg > nav { max-width: var(--wide); }
   .arg .obsah li { margin: 0; }
   .arg .obsah a { display: inline-block; padding: 0.4rem 0; }
   .arg h2 { font-size: 1.45rem; margin-top: 2.1em; padding-top: 0.9em; border-top: 1px solid var(--rule); scroll-margin-top: 0.5rem; }
-  .arg h3 { scroll-margin-top: 0.8rem; }
+  .arg h3 { font-size: 1.2rem; line-height: 1.35; scroll-margin-top: 0.8rem; }
+  .arg .skup { margin: 2.2rem 0 0.6rem; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
   .arg details { border-bottom: 1px solid var(--rule); scroll-margin-top: 0.5rem; }
   .arg summary { min-height: 44px; padding: 0.7rem 0 0.7rem 1.3rem; text-indent: -1.15rem; font-weight: 600; line-height: 1.4; cursor: pointer; list-style-position: inside; }
   .arg summary::marker { color: var(--accent); }
+  @media (hover: hover) { .arg summary:hover { color: var(--accent); } }
   .arg details:target > summary { color: var(--accent); }
   .arg details > :not(summary) { margin-left: 1.3rem; }
   .arg details > p { margin-bottom: 0.8em; }
   .arg .prepis { border: 1px solid var(--rule); border-radius: 4px; background: var(--surface); padding: 0 1.05rem; margin: 0 0 1.4rem; }
   .arg .prepis[open] { padding-bottom: 0.5rem; }
   .arg .prepis > :not(summary) { margin-left: 0; }
-  .arg .nam { border-top: 1px solid var(--rule); margin: 0.6rem 0 1.8rem; }
+  .arg .nam { border-top: 1px solid var(--rule); margin: 0 0 1.8rem; }
+  .arg .nam:has(+ h2) > details:last-child { border-bottom: 0; }
   .arg .kotva { font-size: 0.85rem; }
   .arg .kotva a { display: inline-block; min-height: 44px; padding: 0.6rem 0; color: var(--muted); }
   .arg .graf { max-width: var(--wide); margin: 1.5rem 0 1.9rem; padding: 1.1rem 1.15rem 0.9rem; background: var(--surface); border: 1px solid var(--rule); border-radius: 4px; }
   .arg .graf svg { display: block; width: 100%; height: auto; font-family: inherit; }
   .arg .graf figcaption { margin-bottom: 0.7rem; font-weight: 600; line-height: 1.4; }
   .arg .graf .zdroj { margin: 0.6rem 0 0; font-size: 0.83rem; line-height: 1.45; color: var(--muted); }
-  .arg .graf .uzky { display: none; }
+  .arg .graf .uzky { display: none; max-width: 29rem; margin-inline: auto; }
   .arg .tab { max-width: var(--wide); margin: 1.2rem 0 1.4rem; overflow-x: auto; }
   .arg table { width: 100%; border-collapse: collapse; font-size: 0.95rem; line-height: 1.35; font-variant-numeric: tabular-nums lining-nums; }
   .arg caption { text-align: left; font-weight: 600; padding-bottom: 0.5rem; }
   .arg th, .arg td { padding: 0.45rem 0.5rem; border-bottom: 1px solid var(--rule); text-align: right; vertical-align: top; }
   .arg th:first-child { text-align: left; padding-left: 0; font-weight: 600; }
+  .arg td.t, .arg th.t { text-align: left; }
   .arg thead th { font-size: 0.83rem; font-weight: 400; color: var(--muted); vertical-align: bottom; }
   .arg .zdroje { font-size: 0.93rem; line-height: 1.55; }
   @media (max-width: 40rem) {
-    .arg .cisla { grid-template-columns: 1fr; gap: 0.6rem; }
-    .arg .cisla li { display: grid; grid-template-columns: 7.2rem 1fr; gap: 0.7rem; align-items: center; border-top: 1px solid var(--rule); border-left: 3px solid var(--accent); padding: 0.7rem 0.8rem; }
-    .arg .cisla b { margin: 0; font-size: 1.35rem; }
-    .arg .graf { padding: 0.9rem 0.7rem 0.7rem; }
     .arg .graf .siroky { display: none; }
     .arg .graf .uzky { display: block; }
     .arg table { font-size: 0.82rem; }
     .arg th, .arg td { padding: 0.4rem 0.22rem; }
-    .arg thead th { font-size: 0.7rem; }
+    .arg thead th { font-size: 0.72rem; }
   }
-  @media print { .arg details > * { display: block; } }
+  @media (max-width: 34rem) {
+    .arg .cisla b { font-size: 1.5rem; }
+    .arg .yt-item > .yt, .arg .yt-item > .vf { width: calc(100% + 3rem); margin-inline: -1.5rem; border-width: 1px 0; }
+    .arg .graf { margin-inline: -1.5rem; padding: 1rem 1.5rem 0.9rem; border-width: 1px 0; border-radius: 0; }
+    .arg .tab { margin-right: -1rem; }
+    .arg .graf .uzky { width: calc(100% + 1.2rem); max-width: none; margin-inline: -0.6rem; }
+  }
+  @media (max-width: 24rem) { .arg table { font-size: 0.78rem; } .arg thead th { font-size: 0.67rem; } .arg th, .arg td { padding-inline: 0.18rem; } }
+  @media (min-width: 40.01rem) and (max-width: 61.99rem) {
+    .arg .cisla { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 1.6rem; max-width: var(--wide); border: 0; }
+    .arg .cisla li { border-top: 3px solid var(--accent) !important; }
+  }
+  @media (min-width: 62rem) {
+    .uvod { display: grid; grid-template-columns: var(--measure) minmax(0, 1fr); grid-template-rows: auto 1fr; column-gap: 2.75rem; }
+    .uvod > * { grid-column: 1; }
+    .uvod > .cisla { grid-column: 2; grid-row: 1 / span 2; align-self: start; }
+    .arg > nav { float: right; position: sticky; top: 1.5rem; width: 10rem; margin: 0.3rem 0 2rem; padding-top: 0.6rem; border-top: 1px solid var(--rule); }
+    .arg .obsah { display: block; margin: 0; font-size: 0.88rem; line-height: 1.35; }
+    .arg .obsah a { display: block; color: var(--muted); text-decoration: none; }
+    .arg .obsah a:hover { color: var(--accent); text-decoration: underline; }
+  }
+  @media print {
+    .arg details > * { display: block; }
+    .arg details::details-content { content-visibility: visible; }
+    .arg .graf, .arg .tab { break-inside: avoid; }
+  }
 </style>
 """
 # Without JavaScript everything works; the script only opens the fold a link points to.
@@ -103,8 +142,10 @@ def table(rows, caption, inline):
     cells = [[c.strip() for c in r.strip().strip("|").split("|")] for r in rows]
     if len(cells) < 3 or not all(re.fullmatch(r":?-{2,}:?", c) for c in cells[1]) or len({len(c) for c in cells}) != 1:
         raise SystemExit("argument: a table needs a header, a |---| line and rows of one length: " + rows[0])
-    head = "".join(f'<th scope="col">{inline(c)}</th>' for c in cells[0]) if any(cells[0]) else ""
-    body = "\n".join(f'<tr><th scope="row">{inline(c[0])}</th>' + "".join(f"<td>{inline(x)}</td>" for x in c[1:]) + "</tr>"
+    # a column with words in it reads from the left; a header breaks only after a comma
+    cls = [' class="t"' if any(not re.match(r"[-+−–]?\d", r[j]) for r in cells[2:]) else "" for j in range(len(cells[0]))]
+    head = "".join(f'<th scope="col"{k}>{re.sub(r"(?<!,) ", chr(160), inline(c))}</th>' for c, k in zip(cells[0], cls)) if any(cells[0]) else ""
+    body = "\n".join(f'<tr><th scope="row">{inline(c[0])}</th>' + "".join(f"<td{k}>{inline(x)}</td>" for x, k in zip(c[1:], cls[1:])) + "</tr>"
                      for c in cells[2:])
     return ('<div class="tab"><table>' + (f"<caption>{inline(caption)}</caption>" if caption else "")
             + (f"\n<thead><tr>{head}</tr></thead>" if head else "") + f"\n<tbody>\n{body}\n</tbody></table></div>")
@@ -201,6 +242,7 @@ def render(a, md_to_html, inline):
     facts = [tuple(x.strip() for x in f.split("|")) for f in a.get("facts", "").split("||") if f.strip()]
     if facts:
         lead += '\n<ul class="cisla">' + "".join(f"<li><b>{inline(n)}</b> <span>{inline(t)}</span></li>" for n, t in facts) + "</ul>"
+    lead = f'<div class="uvod"><!--player-->{lead}</div>'
     folded = ""
     toc = []
     for title, sid, lines in secs[1:]:
@@ -215,7 +257,7 @@ def render(a, md_to_html, inline):
             h, last, first = [blocks(intro, md_to_html, inline)], None, True
             for group, q, oid, ans in obs:
                 if group != last:
-                    h.append(("" if last is None else "</div>\n") + (f"<h3>{inline(group)}</h3>\n" if group else "") + '<div class="nam">')
+                    h.append(("" if last is None else "</div>\n") + (f'<h3 class="skup">{inline(group)}</h3>\n' if group else "") + '<div class="nam">')
                     last = group
                 h.append(f'<details id="{oid}"{" open" if first else ""}>\n<summary>{inline(q)}</summary>\n'
                          f'{blocks(ans, md_to_html, inline)}\n<p class="kotva"><a href="#{oid}">Odkaz na tuto otázku</a></p>\n</details>')

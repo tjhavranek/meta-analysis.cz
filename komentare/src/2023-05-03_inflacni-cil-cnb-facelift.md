@@ -6,6 +6,7 @@ headline: "Inflační cíl ČNB potřebuje po 13 letech facelift"
 status: full
 byline: "Tomáš Havránek"
 word_count: "313"
+related: "koruna"
 ---
 
 # Inflační cíl ČNB potřebuje po 13 letech facelift

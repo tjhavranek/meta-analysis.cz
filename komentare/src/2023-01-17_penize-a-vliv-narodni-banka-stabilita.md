@@ -15,6 +15,7 @@ description: "Tomáš Havránek v pořadu Peníze a vliv na ČRo Plus o cenové 
 cro_embed: "https://plus.rozhlas.cz/cro_soundmanager/files/8911524/field_main_audio"
 audio_start: "444"
 word_count: "1816"
+related: "koruna"
 ---
 
 **Jana Klímová:** Případný růst daní není zdaleka jediným problémem, který by mohl dopadnout na firmy i na lidi. Loni to bylo zdražování, které žene vzhůru inflaci. Co se v ekonomice děje a kdo za to může? Otázky pro profesora ekonomie na Univerzitě Karlově a člena Národní ekonomické rady vlády Tomáše Havránka.

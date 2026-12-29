@@ -21,8 +21,8 @@
 <text x="175.5" y="118.6" text-anchor="start" fill="var(--accent,#8c2f27)" font-size="15.8" font-weight="600">303</text>
 <text x="175.5" y="231.6" text-anchor="start" fill="var(--text,#1b1a18)" font-size="15.8" font-weight="600">115</text>
 <line x1="61.6" y1="280.0" x2="61.6" y2="200.5" stroke="var(--text,#1b1a18)" stroke-width="1.2" stroke-dasharray="4 4"/>
-<text x="13.0" y="170.2" text-anchor="start" fill="var(--text,#1b1a18)" font-size="12.9" font-weight="400">kolem 16. roku</text>
-<text x="13.0" y="187.2" text-anchor="start" fill="var(--text,#1b1a18)" font-size="12.9" font-weight="400">les vede</text>
+<text x="13.0" y="175.2" text-anchor="start" fill="var(--text,#1b1a18)" font-size="12.9" font-weight="400">kolem 16. roku</text>
+<text x="13.0" y="192.2" text-anchor="start" fill="var(--text,#1b1a18)" font-size="12.9" font-weight="400">les vede</text>
 <text x="8.0" y="301.0" text-anchor="start" fill="var(--muted,#6a6660)" font-size="13.2" font-weight="400">0</text>
 <text x="75.0" y="301.0" text-anchor="middle" fill="var(--muted,#6a6660)" font-size="13.2" font-weight="400">20</text>
 <text x="142.0" y="301.0" text-anchor="middle" fill="var(--muted,#6a6660)" font-size="13.2" font-weight="400">40</text>

@@ -1273,9 +1273,16 @@ def related_html(a, en=False):
     rel = [BY_SLUG[x] for x in _split(a.get("related", "")) if x in BY_SLUG and has_page(BY_SLUG[x])]
     if not rel:
         return ""
-    links = ", ".join(f'<a href="{PATH}/{r["slug"]}/">{esc(r.get("title_tag") or r["headline"])}</a>' for r in rel)
-    return (f'      <div class="provenance related"><p>{"Related" if en else "Související"}: '
-            f'{links}.</p></div>\n')
+    # an older text names the page that sums up what he says on the topic today (genre "argument") first
+    now = [r for r in rel if r.get("genre") == "argument" and a.get("genre") != "argument"]
+    rest = [r for r in rel if r not in now]
+    out = ""
+    for label, items in (("Latest summary (in Czech)" if en else "Nejnovější shrnutí tématu", now),
+                         ("Related" if en else "Související", rest)):
+        if items:
+            links = ", ".join(f'<a href="{PATH}/{r["slug"]}/">{esc(r.get("title_tag") or r["headline"])}</a>' for r in items)
+            out += f"<p>{label}: {links}.</p>"
+    return f'      <div class="provenance related">{out}</div>\n'
 
 
 def write_item(a):
@@ -1695,6 +1702,8 @@ def write_item(a):
                        f'<meta name="twitter:image" content="{poster_url}" />\n'
                        '<meta name="robots" content="max-image-preview:large" />\n')
 
+    if is_arg:  # the player stands beside the key numbers (argument.py)
+        body_html, player = body_html.replace("<!--player-->", player.strip()), ""
     body = f"""    <article>
       <div class="article-head">
         <h1>{esc(no_orphans(a["headline"]) if a.get("genre") in ("host", "argument") else a["headline"])}</h1>

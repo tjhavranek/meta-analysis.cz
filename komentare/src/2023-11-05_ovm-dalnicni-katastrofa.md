@@ -11,6 +11,7 @@ interviewer: "Václav Moravec"
 body_note: "V Otázkách Václava Moravce na ČT z 5. listopadu 2023 vystoupili Tomáš Havránek, ministr dopravy Martin Kupka a exministr Karel Havlíček. Přepis zachycuje jen pasáže s Tomášem Havránkem. Základem je strojový přepis nahrávky pořízený modelem Whisper large-v3-turbo a ověřený nezávislým modelem Whisper large-v3. Text jsme porovnali také s titulky ČT. Mluvčí jsme určili podle titulků a hlasu. V odpovědích Tomáše Havránka jsme pro snazší čtení vypustili slovní výplně, opakování a nedokončené začátky vět. Místy jsme rozdělili souvětí nebo upravili slovosled. Repliky ostatních mluvčích jsme upravili jen lehce. Čísla, zápory a míra jistoty odpovídají nahrávce. Ironicky míněné „optimální“ je v uvozovkách. Hranaté závorky označují vynechané části s ostatními hosty. Tři tečky na začátku nebo konci repliky označují přerušení nebo místo, které se nepodařilo spolehlivě přepsat."
 description: "Tomáš Havránek v Otázkách Václava Moravce s Martinem Kupkou a Karlem Havlíčkem o dostavbě dálnic, investování devizových rezerv ČNB a návratnosti rychlovlaků."
 word_count: "2070"
+related: "rezervy"
 ---
 
 **Václav Moravec:** …Institutu ekonomických studií Fakulty sociálních věd Univerzity Karlovy a výzkumníka z Centra inovací metavýzkumu Stanfordovy univerzity, profesora Tomáše Havránka. I vám přeji hezký dobrý den.
