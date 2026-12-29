@@ -1417,8 +1417,9 @@ def main():
            f"- [Dataset index / data API]({BASE}/api/v1/datasets.json): every dataset on this site "
            f"as machine-readable JSON — paper, DOI, row counts, file URLs, and which columns hold "
            f"the effect estimate and its standard error",
-           f"- [Harmonised estimate-level table]({BASE}/data/v1/estimates_harmonised.csv): all "
-           f"literatures pooled into one table, one row per harmonised observation (some "
+           f"- [Harmonised estimate-level table]({BASE}/data/v1/estimates_harmonised.csv): the "
+           f"comparable literatures pooled into one table (those with `in_harmonised_table` "
+           f"true in datasets.json), one row per harmonised observation (some "
            f"literatures contribute one row per impulse-response horizon), with effect, standard error, "
            f"t-statistic, sample size, and shared study characteristics "
            # the maturity label is DERIVED; it read "; beta)" beside a link to the 1.0.0 file

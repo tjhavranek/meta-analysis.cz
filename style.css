@@ -701,12 +701,12 @@ table.catalogue li{ margin-bottom:var(--s2); font-size:var(--f-1); line-height:1
    invisible to tag-stripping crawlers (it lived only in <meta> and JSON-LD),
    there was no visible ORCID / Scholar / RePEc link on the whole domain, no
    contact route at all, and no "how to cite the collection" outside /datasets/.
-   Deliberately plain text with inline links, so it survives extraction to WET. */
+   Deliberately plain text and plain lists, all of it visible, so it survives
+   extraction to WET. */
 .site-foot{
   max-width:var(--shell);
   margin:var(--s6) auto var(--s7);
-  padding:var(--s5) var(--s4) 0;
-  border-top:1px solid var(--rule);
+  padding:0 var(--s6);         /* in line with the text of the page above */
   font-family:var(--sans);
   font-size:var(--f-1);
   line-height:1.6;
@@ -724,30 +724,49 @@ table.catalogue li{ margin-bottom:var(--s2); font-size:var(--f-1); line-height:1
    six blue ones. The de-promotion there was about the field links' weight against the tool
    links above, so `.fieldnav b` still mutes the standalone "Browse by field:" label. */
 .site-foot a b, .post.estimates .entry p a b, .fieldnav a b{ color:inherit; }
-/* One measure for the whole block. The lede was on --measure (36rem) while the licence
-   ran to 52rem, so the footer had two different line lengths for no reason and read as a
-   stack of unrelated paragraphs. The opening statement is set in the page's serif, and a
-   hairline separates who-we-are from the metadata beneath it. */
-.foot-lede{
-  max-width:46rem;
-  font-family:var(--serif);
-  font-size:1.1875rem;
-  line-height:1.5;
-  color:var(--ink);
-  margin-bottom:var(--s5);
-  padding-bottom:var(--s4);
-  border-bottom:1px solid var(--rule);
+/* The opening statement is set in the page's serif; a hairline separates who-we-are from
+   the rest. Most first visits land on a PAPER page from Scholar or an LLM answer, not on
+   the homepage, and those pages carry only paper-specific navigation (Paper / Data / Code).
+   The footer is the one block on every page, so the site's own map stays in view here.
+
+   Until December 2026 everything was in view at once: 465px on a laptop, 889px on a phone.
+   What a reader needs now takes a few lines, and the profiles, citation, data files and full
+   licence open on a click, as on /komentare/. They stay in the static HTML. Text taken from
+   a RENDERED page leaves out a closed <details>, so the licence, the data DOI and llms.txt
+   are also named outside it. */
+.site-foot{ --foot-rule:#cfd6dd; }   /* --rule all but vanishes on the grey canvas */
+.site-foot .foot-lede{ color:var(--ink); margin-bottom:var(--s3); }
+.site-foot ul{ list-style:none; margin:0; padding:0; }
+.site-foot li{ margin:0; padding:.1875rem 0; line-height:1.4; }
+/* A link standing alone in a list needs no underline to be found; in running text it
+   keeps one. */
+.site-foot li a{ text-decoration:none; }
+.site-foot li a:hover, .site-foot li a:focus{ text-decoration:underline; }
+.foot-nav{ margin-bottom:var(--s3); }
+.foot-nav ul{ display:flex; flex-wrap:wrap; column-gap:1.375rem; }
+.site-foot .foot-short{ margin-bottom:var(--s2); }
+.foot-short .nw{ white-space:nowrap; }
+.foot-more > summary{ display:inline-block; padding:var(--s1) 0; cursor:pointer; color:var(--ink-soft); }
+/* the second value keeps the sign out of the label a screen reader speaks */
+.foot-more > summary::before{ content:"+"; content:"+" / ""; display:inline-block; width:1em; }
+.foot-more[open] > summary::before{ content:"\2212"; content:"\2212" / ""; }
+.foot-more > summary::-webkit-details-marker{ display:none; }
+.foot-more > summary:hover{ color:var(--accent-dark); }
+.foot-cols{
+  display:grid;
+  grid-template-columns:auto auto auto minmax(0,1fr);
+  gap:var(--s5) var(--s6);
+  margin-top:var(--s3);
+  padding-top:var(--s4);
+  border-top:1px solid var(--foot-rule);
 }
-/* Most first visits land on a PAPER page from Scholar or an LLM answer, not on the
-   homepage, and those pages carry only paper-specific navigation (Paper / Data / Code).
-   Before this line a visitor arriving at /armington/ had no route anywhere -- not to the
-   pooled dataset, the guide, MAIVE or the notes. The footer is the one block on every
-   page, so the site's own map belongs here. */
-.foot-nav{ font-size:var(--f-1); max-width:46rem; margin-bottom:var(--s4); }
-.foot-nav a{ white-space:nowrap; }
-.foot-who{ font-size:var(--f-1); max-width:46rem; margin-bottom:var(--s2); }
-.foot-cite, .foot-licence{ max-width:46rem; }
-.foot-machine{ font-size:var(--f-2); color:var(--ink-soft); }
+.site-foot .foot-h{ margin-bottom:var(--s2); }
+@media (max-width:52rem){
+  .foot-cols{ grid-template-columns:1fr 1fr; }
+  .foot-machine, .foot-terms{ grid-column:1 / -1; }
+  .foot-machine ul{ display:flex; flex-wrap:wrap; column-gap:var(--s4); }
+}
+@media print{ .foot-more{ display:none; } }
 @media (max-width:40rem){
   .site-foot{ padding-left:var(--s3); padding-right:var(--s3); }
   /* The masthead pills are the control every visitor taps on every page, and the /results/
