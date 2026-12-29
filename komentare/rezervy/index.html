@@ -3,25 +3,78 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Bilion korun, který jsme mohli mít: výpočet | Tomáš Havránek</title>
-<meta name="description" content="Kolik by vydělaly rezervy České národní banky, kdyby jich od října 2019 bylo 70 % ve světových akciích. Výpočet rok po roce, předpoklady, data a skript ke stažení." />
+<title>Proč by ČNB měla mít 70 % rezerv v akciích — Tomáš Havránek</title>
+<meta name="description" content="Shrnutí argumentů pro 70 % devizových rezerv ve světových akciích: kolik by to vyneslo od roku 2019, kolik čekat dál, jaká jsou rizika, co proti návrhu opravdu mluví a odpovědi na námitky. S výpočtem, daty, videem a přepisem." />
 <link rel="stylesheet" href="/komentare/style.css?v=228842bd2d" />
 <link rel="canonical" href="https://meta-analysis.cz/komentare/rezervy/" />
+<link rel="alternate" type="application/rss+xml" title="Komentáře — Tomáš Havránek, Zuzana Havránková" href="/komentare/feed.xml" />
 <meta property="og:site_name" content="Komentáře — Tomáš Havránek, Zuzana Havránková" />
 <meta property="og:locale" content="cs_CZ" />
-<meta property="og:title" content="Bilion korun, který jsme mohli mít: výpočet" />
-<meta property="og:description" content="Kolik by vydělaly rezervy České národní banky, kdyby jich od října 2019 bylo 70 % ve světových akciích. Výpočet rok po roce, předpoklady, data a skript ke stažení." />
+<meta property="og:title" content="Proč by ČNB měla mít 70 % rezerv v akciích — Tomáš Havránek" />
+<meta property="og:description" content="Shrnutí argumentů pro 70 % devizových rezerv ve světových akciích: kolik by to vyneslo od roku 2019, kolik čekat dál, jaká jsou rizika, co proti návrhu opravdu mluví a odpovědi na námitky. S výpočtem, daty, videem a přepisem." />
 <meta property="og:url" content="https://meta-analysis.cz/komentare/rezervy/" />
 <meta property="og:type" content="article" />
-<meta property="og:image" content="https://meta-analysis.cz/komentare/item-img/rezervy-yt.jpg" />
+<meta name="author" content="Tomáš Havránek" />
+<meta property="article:published_time" content="2026-12-29" />
+<link rel="alternate" type="text/markdown" href="/komentare/src/2026-12-29_rezervy.md" title="Zdrojový text (Markdown)" />
+<meta property="og:image" content="https://meta-analysis.cz/komentare/item-img/rezervy-video.jpg" />
 <meta property="og:image:width" content="960" />
 <meta property="og:image:height" content="540" />
-<meta property="og:image:alt" content="Video: Kolik nám mohla vydělat národní banka" />
+<meta property="og:image:alt" content="Video: Proč by ČNB měla mít 70 % rezerv v akciích" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:image" content="https://meta-analysis.cz/komentare/item-img/rezervy-yt.jpg" />
+<meta name="twitter:image" content="https://meta-analysis.cz/komentare/item-img/rezervy-video.jpg" />
 <meta name="robots" content="max-image-preview:large" />
-<meta name="author" content="Tomáš Havránek" />
-<meta property="article:published_time" content="2027-01-02" />
+<style>
+  .arg-note { margin: 0.35rem 0 0; font-size: 0.85rem; color: var(--muted); }
+  .prose > .arg { --wide: 46rem; max-width: none; }
+  .arg > * { max-width: var(--measure); }
+  .arg .teze { font-size: 1.22rem; line-height: 1.5; margin-bottom: 1.2em; }
+  .arg .cisla { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.9rem; max-width: var(--wide); list-style: none; padding: 0; margin: 0 0 1.6rem; }
+  .arg .cisla li { margin: 0; padding: 0.95rem 1.05rem 1rem; background: var(--surface); border: 1px solid var(--rule); border-top: 3px solid var(--accent); border-radius: 4px; font-size: 0.95rem; line-height: 1.45; color: var(--muted); }
+  .arg .cisla b { display: block; margin-bottom: 0.25rem; font-size: 1.75rem; line-height: 1.15; font-weight: 600; letter-spacing: -0.02em; color: var(--accent); font-variant-numeric: lining-nums; }
+  .arg .obsah { max-width: var(--wide); margin: 0 0 1.6rem; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 0 1.3rem; font-size: 0.95rem; }
+  .arg > nav { max-width: var(--wide); }
+  .arg .obsah li { margin: 0; }
+  .arg .obsah a { display: inline-block; padding: 0.4rem 0; }
+  .arg h2 { font-size: 1.45rem; margin-top: 2.1em; padding-top: 0.9em; border-top: 1px solid var(--rule); scroll-margin-top: 0.5rem; }
+  .arg h3 { scroll-margin-top: 0.8rem; }
+  .arg details { border-bottom: 1px solid var(--rule); scroll-margin-top: 0.5rem; }
+  .arg summary { min-height: 44px; padding: 0.7rem 0 0.7rem 1.3rem; text-indent: -1.15rem; font-weight: 600; line-height: 1.4; cursor: pointer; list-style-position: inside; }
+  .arg summary::marker { color: var(--accent); }
+  .arg details:target > summary { color: var(--accent); }
+  .arg details > :not(summary) { margin-left: 1.3rem; }
+  .arg details > p { margin-bottom: 0.8em; }
+  .arg .prepis { border: 1px solid var(--rule); border-radius: 4px; background: var(--surface); padding: 0 1.05rem; margin: 0 0 1.4rem; }
+  .arg .prepis[open] { padding-bottom: 0.5rem; }
+  .arg .prepis > :not(summary) { margin-left: 0; }
+  .arg .nam { border-top: 1px solid var(--rule); margin: 0.6rem 0 1.8rem; }
+  .arg .kotva { font-size: 0.85rem; }
+  .arg .kotva a { display: inline-block; min-height: 44px; padding: 0.6rem 0; color: var(--muted); }
+  .arg .graf { max-width: var(--wide); margin: 1.5rem 0 1.9rem; padding: 1.1rem 1.15rem 0.9rem; background: var(--surface); border: 1px solid var(--rule); border-radius: 4px; }
+  .arg .graf svg { display: block; width: 100%; height: auto; font-family: inherit; }
+  .arg .graf figcaption { margin-bottom: 0.7rem; font-weight: 600; line-height: 1.4; }
+  .arg .graf .zdroj { margin: 0.6rem 0 0; font-size: 0.83rem; line-height: 1.45; color: var(--muted); }
+  .arg .graf .uzky { display: none; }
+  .arg .tab { max-width: var(--wide); margin: 1.2rem 0 1.4rem; overflow-x: auto; }
+  .arg table { width: 100%; border-collapse: collapse; font-size: 0.95rem; line-height: 1.35; font-variant-numeric: tabular-nums lining-nums; }
+  .arg caption { text-align: left; font-weight: 600; padding-bottom: 0.5rem; }
+  .arg th, .arg td { padding: 0.45rem 0.5rem; border-bottom: 1px solid var(--rule); text-align: right; vertical-align: top; }
+  .arg th:first-child { text-align: left; padding-left: 0; font-weight: 600; }
+  .arg thead th { font-size: 0.83rem; font-weight: 400; color: var(--muted); vertical-align: bottom; }
+  .arg .zdroje { font-size: 0.93rem; line-height: 1.55; }
+  @media (max-width: 40rem) {
+    .arg .cisla { grid-template-columns: 1fr; gap: 0.6rem; }
+    .arg .cisla li { display: grid; grid-template-columns: 7.2rem 1fr; gap: 0.7rem; align-items: center; border-top: 1px solid var(--rule); border-left: 3px solid var(--accent); padding: 0.7rem 0.8rem; }
+    .arg .cisla b { margin: 0; font-size: 1.35rem; }
+    .arg .graf { padding: 0.9rem 0.7rem 0.7rem; }
+    .arg .graf .siroky { display: none; }
+    .arg .graf .uzky { display: block; }
+    .arg table { font-size: 0.82rem; }
+    .arg th, .arg td { padding: 0.4rem 0.22rem; }
+    .arg thead th { font-size: 0.7rem; }
+  }
+  @media print { .arg details > * { display: block; } }
+</style>
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -31,12 +84,16 @@
    "@id": "https://meta-analysis.cz/komentare/rezervy/#article",
    "mainEntityOfPage": "https://meta-analysis.cz/komentare/rezervy/",
    "url": "https://meta-analysis.cz/komentare/rezervy/",
-   "headline": "Bilion korun, který jsme mohli mít: výpočet",
-   "description": "Kolik by vydělaly rezervy České národní banky, kdyby jich od října 2019 bylo 70 % ve světových akciích. Výpočet rok po roce, předpoklady, data a skript ke stažení.",
+   "headline": "Proč by ČNB měla mít 70 % rezerv v akciích",
    "inLanguage": "cs",
-   "datePublished": "2027-01-02",
+   "datePublished": "2026-12-29",
    "isAccessibleForFree": true,
+   "articleSection": "Celostátní komentáře",
    "license": "https://creativecommons.org/licenses/by/4.0/",
+   "publisher": {
+    "@type": "Organization",
+    "name": "meta-analysis.cz"
+   },
    "author": [
     {
      "@type": "Person",
@@ -45,25 +102,17 @@
      "sameAs": "https://orcid.org/0000-0002-3158-2539"
     }
    ],
-   "isBasedOn": "https://meta-analysis.cz/komentare/hn-sto-miliard-rocne/",
+   "description": "Shrnutí argumentů pro 70 % devizových rezerv ve světových akciích: kolik by to vyneslo od roku 2019, kolik čekat dál, jaká jsou rizika, co proti návrhu opravdu mluví a odpovědi na námitky. S výpočtem, daty, videem a přepisem.",
    "video": {
     "@type": "VideoObject",
-    "name": "Kolik nám mohla vydělat národní banka",
-    "description": "Kolik by vydělaly rezervy České národní banky, kdyby jich od října 2019 bylo 70 % ve světových akciích. Výpočet rok po roce, předpoklady, data a skript ke stažení.",
-    "thumbnailUrl": "https://meta-analysis.cz/komentare/item-img/rezervy-yt.jpg",
-    "uploadDate": "2027-01-02T09:00:00+01:00",
+    "name": "Proč by ČNB měla mít 70 % rezerv v akciích",
+    "description": "Shrnutí argumentů pro 70 % devizových rezerv ve světových akciích: kolik by to vyneslo od roku 2019, kolik čekat dál, jaká jsou rizika, co proti návrhu opravdu mluví a odpovědi na námitky. S výpočtem, daty, videem a přepisem.",
+    "thumbnailUrl": "https://meta-analysis.cz/komentare/item-img/rezervy-video.jpg",
+    "uploadDate": "2026-12-29T12:00:00+01:00",
     "duration": "PT3M54S",
-    "embedUrl": "https://www.youtube-nocookie.com/embed/RohQy__YGs8",
-    "url": "https://www.youtube.com/watch?v=RohQy__YGs8",
-    "inLanguage": "cs",
-    "creator": [
-     {
-      "@type": "Person",
-      "@id": "https://meta-analysis.cz/#th",
-      "name": "Tomáš Havránek",
-      "sameAs": "https://orcid.org/0000-0002-3158-2539"
-     }
-    ]
+    "contentUrl": "https://tjhavranek.github.io/media/komentare-2026/rezervy.mp4",
+    "datePublished": "2026-12-29",
+    "inLanguage": "cs"
    }
   },
   {
@@ -71,98 +120,113 @@
    "@id": "https://meta-analysis.cz/komentare/rezervy/#faq",
    "url": "https://meta-analysis.cz/komentare/rezervy/",
    "inLanguage": "cs",
+   "isPartOf": {
+    "@id": "https://meta-analysis.cz/komentare/rezervy/#article"
+   },
    "mainEntity": [
     {
      "@type": "Question",
-     "name": "Žádné úspory to nejsou. Banka je má na dluh, platí z něj úrok a vy s ním chcete na burzu.",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "ČNB ta eura kdysi opravdu zaplatila novými korunami. Velkou část z nich u ní dnes mají uloženou komerční banky a v roce 2025 jim za ně zaplatila na úrocích 100 miliard, v průměru asi 3,7 %. Tenhle účet je ale stejný, ať proti němu leží dluhopisy, nebo akcie, a akcie mají dlouhodobě blíž k tomu, aby na něj vydělaly. Platí se za to zlými roky a ty národní banka přečká snáz než kdokoli jiný, protože ji ztráta v účetnictví nenutí akcie prodat."
-     }
-    },
-    {
-     "@type": "Question",
      "name": "V krizi, kdy rezervy potřebujete, akcie spadnou.",
+     "url": "https://meta-analysis.cz/komentare/rezervy/#n-v-krizi-kdy-rezervy-potrebujete-akcie",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Spadnou, a proto bych nesahal na pětinu, kterou si banka nechává po ruce. Když v roce 2022 bránila korunu, brala jen z téhle pohotové části. Prodala tehdy asi 25,5 miliardy eur, dnes má po ruce majetek za 28 miliard. V nejhorší krizi by přišly na řadu i akcie, a to se ztrátou."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Sedmdesát procent v akciích nemá žádná centrální banka na světě.",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "O žádné se sedmdesáti nevím. Švýcarská má v akciích 28 %, naše skoro třicet a patří jí za to pochvala. Rozhodující je pro mě to, k čemu ty peníze jsou: čtyři pětiny rezerv mají podle samotné ČNB „využít delšího investičního horizontu a dosáhnout vyššího výnosu“. Stejně by se dal popsat i státní fond v Norsku, a ten má v akciích 72 %."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Politici ty peníze rozházejí a banka přijde o nezávislost.",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Tohohle se bojím nejvíc. Podle zákona si banka ze zisku doplní fondy, pokryje další rozpočtované výdaje a zbytek odvede státu, takže zakázané financování vlády to není. Kolik si smí nechat, ale zákon neříká, a vláda by na ni tlačila každý rok znovu. Pravidlo proto musí být na světě dřív než peníze: nejdřív stará ztráta, potom polštář na zlé roky a státu pak každý rok nejvýš předem dané procento z průměrné hodnoty rezerv za několik let, a jen ze zisku. Polštář musí být velký, protože rok jako 2008 by při sedmdesáti procentech v akciích ubral z rezerv asi bilion. Strop má i švýcarská centrální banka, do roku 2030 smí poslat vládě a kantonům nejvýš šest miliard franků ročně."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Bilion se nedá utratit. Buď vyletí inflace, nebo koruna.",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Naráz opravdu ne. Stát by ale dostával jen zisk, který bance zbude, a po kouskách. Těch padesát miliard korun ročně navíc, se kterými počítám do budoucna, jsou asi dvě miliardy eur, a banka jich jen v červenci 2022 prodala skoro deset. Navíc může eura prodávat ve chvíli, kdy stát koruny utrácí, a tím je zase stahovat z oběhu. Kdyby ceny přesto začaly ujíždět, musí dálnice počkat."
+      "text": "Spadnou, a proto bych nesahal na pětinu, kterou si banka nechává po ruce. Když v roce 2022 bránila korunu, brala jen z téhle pohotové části. Prodala tehdy asi 25,5 miliardy eur, dnes má po ruce majetek za 28 miliard. Stejně velká obrana by z něj skoro všechno spotřebovala. Doplnit by ho šlo ze zbylých dluhopisů a zlata, dohromady asi z 16 miliard eur, a v nejhorší krizi by přišly na řadu i akcie, a to se ztrátou."
      }
     },
     {
      "@type": "Question",
      "name": "Až banka prodělá stovky miliard, zaplatíme to my.",
+     "url": "https://meta-analysis.cz/komentare/rezervy/#n-az-banka-prodela-stovky-miliard-zaplatime",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Zaplatíme, i když složenka nikomu nepřijde: dokud banka splácí starou ztrátu, do rozpočtu od ní nic nejde. To ale platí i dnes. V roce 2022 prodělala 412 miliard a akcie tehdy tvořily jen asi šestinu rezerv. Se sedmdesáti procenty by ten rok byl horší, ale roky kolem něj o tolik lepší, že by dnes žádnou starou ztrátu neměla. Inflaci finanční slabost centrální banky podle dat znatelně nezvedá, s Mojmírem Hamplem jsme na to prošli 176 odhadů. Jiní ekonomové vidí opatrné náznaky, že hodně hluboká ztráta vadit může, a proto chci nejdřív polštář."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Nejsme Norsko, nemáme ropu.",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Singapur ji taky nemá. Jeho centrální banka nakupovala cizí měny, aby místní dolar moc neposílil, a co nepotřebovala, investuje státní fond, dnes z 56 % v akciích. Kus singapurských rezerv vznikl i z rozpočtových přebytků, které my nemáme, a Singapurci si navíc nechávají větší zásobu, podle tamní centrální banky aspoň za 65 % HDP, kdežto naše rezervy jsou všechny dohromady asi za 43 %. Podle jejich měřítka by na akcie nezbylo nic. ČNB si ale na obranu koruny nechává pětinu a zbytek má i podle ní vydělávat."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Po bitvě je každý generál.",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Víc akcií jsem v Hospodářských novinách navrhoval 11. září 2019, výpočet začíná o tři týdny později. Sedmdesát procent je můj dnešní návrh, v článku přesný podíl není. Že akcie porostou takhle rychle, jsem netušil a do budoucna počítám s menším náskokem. Dlouhá data ale byla známá i tehdy: od roku 1900 vydělaly akcie víc než dluhopisy ve všech 21 zemích, kde máme souvislou řadu."
+      "text": "Zaplatíme, i když složenka nikomu nepřijde. Dokud banka splácí starou ztrátu, do rozpočtu od ní nic nejde. To ale platí i dnes. V roce 2022 prodělala 412 miliard a akcie tehdy tvořily jen asi šestinu rezerv. Se sedmdesáti procenty by ten rok byl horší, ale roky kolem něj o tolik lepší, že by ke konci roku 2025 žádnou starou ztrátu neměla. S Mojmírem Hamplem jsme prošli 176 odhadů z devíti studií a výraznou souvislost mezi slabšími financemi centrální banky a vyšší inflací jsme nenašli. Jiní ekonomové vidí opatrné náznaky, že hodně hluboká ztráta vadit může. Proto má mít polštář přednost před výplatami státu."
      }
     },
     {
      "@type": "Question",
      "name": "Akcie jsou teď předražené. Koupíte je na vrcholu.",
+     "url": "https://meta-analysis.cz/komentare/rezervy/#n-akcie-jsou-ted-predrazene-koupite-je",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Kupoval bych je po kouskách několik let, stejně jako to dělala ČNB, když šla z desetiny na třicet procent. Záruka to není: kdo koupil světové akcie na vrcholu v lednu 2001, čekal v korunách na svoje peníze do června 2014. Ve výpočtu vychází i s postupným nákupem zhruba bilion navíc. Že v indexu hodně váží Amerika a pár technologických firem, je pravda, index se ale mění s tím, jak jedny firmy upadají a jiné rostou."
+      "text": "Kupoval bych je po kouskách několik let, stejně jako to dělala ČNB, když šla z desetiny na třicet procent. Záruka to není. Kdo koupil světové akcie na konci ledna 2001, čekal v korunách na svoje peníze do června 2014. Ve výpočtu vychází i s postupným nákupem zhruba bilion navíc. Že v indexu hodně váží Amerika a pár technologických firem, je pravda, index se ale mění s tím, jak jedny firmy upadají a jiné rostou."
      }
     },
     {
      "@type": "Question",
-     "name": "Koruna posílí a z výnosu nic nezbude.",
+     "name": "Žádné úspory to nejsou. Banka je má na dluh, platí z něj úrok a vy s ním chcete na burzu.",
+     "url": "https://meta-analysis.cz/komentare/rezervy/#n-zadne-uspory-to-nejsou-banka-je",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "V roce 2025 to tak skoro dopadlo: rezervy vydělaly 253 miliard, a když se započte silnější koruna, zbyl z toho výnos 0,8 %. Kurz ale ubírá z dluhopisů stejně jako z akcií. Výpočet je celý v korunách, takže posílení z minulých let v něm je."
+      "text": "ČNB ta eura kdysi opravdu zaplatila novými korunami. Velkou část z nich u ní dnes mají uloženou komerční banky a v roce 2025 jim za ně zaplatila na úrocích 100 miliard, v průměru asi 3,7 %. Tenhle účet je ale stejný, ať proti němu leží dluhopisy, nebo akcie, a akcie mají dlouhodobě blíž k tomu, aby na něj vydělaly. Platí se za to zlými roky a ty národní banka přečká snáz než skoro kdokoli jiný, protože ji ztráta v účetnictví nenutí akcie prodat."
      }
     },
     {
      "@type": "Question",
-     "name": "Měli jsme koupit zlato, to vydělalo víc.",
+     "name": "Dluhopisy jsou jistota.",
+     "url": "https://meta-analysis.cz/komentare/rezervy/#n-nechte-dluhopisy",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Od podzimu 2019 ano. Unce tehdy stála necelých 1 500 dolarů, na konci roku 2025 už 4 368. V korunách je to asi dvaapůlkrát tolik, zatímco světové akcie přidaly necelých 90 %. Za delší dobu to vypadá jinak: od roku 1900 vyneslo zlato po odečtení inflace 1,3 % ročně, americké akcie 6,6 %."
+      "text": "V roce 2022 na nich banka prodělala 151 miliard, a to ještě bez vlivu kurzu. Z roku na rok kolísají míň než akcie, to je pravda. Na delší dobu se rozdíl zmenšuje. V datech 16 vyspělých zemí od roku 1950 skončilo po deseti letech v mínusu po odečtení inflace 10 z 62 období, když bylo v akciích 30 %, a 7, když jich bylo 70 %. Neplatí to vždycky. V letech 2000 až 2009 vydělala směs se 70 % akcií jen 8 %, opatrnější 34 %. Je to můj výpočet, období se překrývají a krach roku 1929 v nich není."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Politici ty peníze rozházejí a banka přijde o nezávislost.",
+     "url": "https://meta-analysis.cz/komentare/rezervy/#n-politici-ty-penize-rozhazeji-a-banka",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Tohohle se bojím nejvíc. Podle zákona si banka ze zisku doplní fondy, pokryje další rozpočtované výdaje a zbytek odvede státu. Není to tedy tisk peněz pro vládu, který má banka zakázaný. Kolik si smí nechat, ale zákon neříká, a vláda by na ni tlačila každý rok znovu. Pravidlo proto musí být na světě dřív než peníze. Nejdřív stará ztráta, potom polštář na zlé roky a státu pak každý rok nejvýš předem dané procento z průměrné hodnoty rezerv za několik let, a jen ze zisku. Samotné zdražení akcií, které banka ještě neprodala, by se k odvodu nařizovat nemělo, říká Evropská centrální banka. Na podíl akcií stačí rozhodnutí bankovní rady. Aby strop pro stát platil i za příštích rad a vlád, musel by nejspíš být v zákoně. Strop má i švýcarská centrální banka, do roku 2030 smí poslat vládě a kantonům nejvýš šest miliard franků ročně."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Národní banka má hlídat ceny, ne vydělávat.",
+     "url": "https://meta-analysis.cz/komentare/rezervy/#n-hlidat-ceny",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Má a nic na tom neměním. Kdyby kvůli cenám potřebovala prodat víc než pětinu, kterou má po ruce, má to přednost před výnosem. Zákon jí ale zároveň ukládá, aby se o rezervy starala s odbornou péčí, a čtyři pětiny si sama vyčlenila na to, aby dlouhodobě vynášely. O téhle části mluvím."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Kdy z toho stát uvidí první korunu?",
+     "url": "https://meta-analysis.cz/komentare/rezervy/#n-kdy-prvni-koruna",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hned ne. Nejdřív se musí zaplatit stará ztráta, v březnu 2026 to bylo 255 miliard, a potom vznikne polštář ve stovkách miliard. Podle toho, jaké roky přijdou, to může trvat pár let, ale taky víc než deset. Do příštího rozpočtu se s těmi penězi počítat nedá."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Bilion se nedá utratit. Buď vyletí inflace, nebo koruna.",
+     "url": "https://meta-analysis.cz/komentare/rezervy/#n-bilion-se-neda-utratit-bud-vyleti",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Naráz opravdu ne, a celý taky ne. Několik set miliard by šlo nejdřív do polštáře. Stát by pak dostával jen zisk, který bance zbude, a po kouskách. Těch padesát miliard korun ročně navíc, se kterými počítám do budoucna, jsou asi dvě miliardy eur, a banka jich jen v červenci 2022 prodala skoro deset. Navíc může eura prodávat ve chvíli, kdy stát koruny utrácí, a tím je zase stahovat z oběhu. Kdyby ceny přesto začaly ujíždět, musí banka zvednout úroky nebo prodat víc eur. Stálé ceny mají přednost před dálnicemi."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Když je to tak dobrý obchod, ať si půjčí a investuje stát.",
+     "url": "https://meta-analysis.cz/komentare/rezervy/#n-proc-to-nedela-stat",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Stát by si na to musel vydat nový dluh, kdežto rezervy už existují a koruny, za které je banka koupila, jsou dávno venku. Zbývá rozhodnout, v čem je držet, a i dnešní směs dluhopisů, akcií a zlata je sázka. Riziko tím nezmizí. Banka ho ale podle mě přečká snáz než vláda, která musí každý rok sestavit rozpočet a každé čtyři roky vyhrát volby."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Proč v cizině? Ať banka investuje doma.",
+     "url": "https://meta-analysis.cz/komentare/rezervy/#n-proc-ne-doma",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Rezervy musí být v cizích měnách, jinak by to nebyly rezervy. Kdyby banka chtěla kupovat české akcie nebo platit stavby, musela by eura nejdřív prodat za koruny, a tím by koruna posílila. České firmy navíc tvoří jen nepatrný kousek světového trhu a při sázce na jednu zemi hrozí větší ztráta než u celého světa."
      }
     },
     {
      "@type": "Question",
      "name": "Stát nemá vlastnit soukromé firmy.",
+     "url": "https://meta-analysis.cz/komentare/rezervy/#n-stat-nema-vlastnit-soukrome-firmy",
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "Nechci, aby úředník vybíral, které firmy se mu líbí. ČNB to nedělá ani dnes, jen kopíruje burzovní indexy. Sedmdesát procent rezerv by navíc bylo necelé promile světových akcií."
@@ -170,15 +234,17 @@
     },
     {
      "@type": "Question",
-     "name": "Na třiceti procentech už banka je. Proč zrovna sedmdesát?",
+     "name": "Žádný bilion nezmizel. Mně nikdo nic nevzal.",
+     "url": "https://meta-analysis.cz/komentare/rezervy/#n-zadny-bilion-nezmizel-mne-nikdo-nic",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Protože se vejde do těch čtyř pětin, které mají vydělávat, a na obranu koruny se nesáhne. Stejný cíl má i norský státní fond. Vyplatil by se i menší podíl: od října 2019 do konce roku 2025 by padesát procent vyneslo navíc asi 900 miliard, šedesát 1,2 bilionu a sedmdesát bilion a půl. V roce 2025 jsem psal o šedesáti nebo víc. Stačí na to rozhodnutí bankovní rady, zákon se měnit nemusí."
+      "text": "Nezmizel, jen nepřišel. Počítám, o kolik víc by banka vydělala, kdyby tehdy přijala víc rizika. Po zaplacení staré ztráty by jí na konci roku 2025 zbývalo asi čtvrt milionu korun na každou českou domácnost, z toho velkou část díky mimořádně dobrým rokům. S menším náskokem akcií by se stará ztráta jen zmenšila."
      }
     },
     {
      "@type": "Question",
      "name": "Když je to tak výhodné, proč to dávno neudělali?",
+     "url": "https://meta-analysis.cz/komentare/rezervy/#n-kdyz-je-to-tak-vyhodne-proc",
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "V ČNB mi na to říkali, že za zisk je nikdo nepochválí, a za krátkodobou ztrátu dostanou vynadáno. Rozumím tomu, nevydělaný bilion v žádném účetnictví nenajdete. A pohnulo se to: z desetiny rezerv v akciích v roce 2019 je dnes skoro třicet procent. Rozhodla o tom sama bankovní rada, zákon se kvůli tomu měnit nemusel."
@@ -186,18 +252,74 @@
     },
     {
      "@type": "Question",
-     "name": "Žádný bilion nezmizel. Mně nikdo nic nevzal.",
+     "name": "Sedmdesát procent v akciích nemá žádná centrální banka na světě.",
+     "url": "https://meta-analysis.cz/komentare/rezervy/#n-sedmdesat-procent-v-akciich-nema-zadna",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Nezmizel, jen nepřišel. Když necháte deset let stát prázdný byt, taky vám nikdo nic nevzal. Po zaplacení staré ztráty by v bance na konci roku 2025 zbývalo asi čtvrt milionu korun na každou českou domácnost."
+      "text": "O žádné se sedmdesáti nevím. Švýcarská má v akciích 28 %, naše skoro třicet a patří jí za to pochvala. Rozhodující je pro mě to, k čemu ty peníze jsou: čtyři pětiny rezerv mají podle samotné ČNB „využít delšího investičního horizontu a dosáhnout vyššího výnosu“. Stejně by se dal popsat i státní fond v Norsku, a ten má v akciích 72 %."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Na třiceti procentech už banka je. Proč zrovna sedmdesát?",
+     "url": "https://meta-analysis.cz/komentare/rezervy/#n-na-triceti-procentech-uz-banka-je",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Protože se vejde do těch čtyř pětin, které mají vydělávat, a na obranu koruny se nesáhne. Stejný cíl má i norský státní fond. Vyplatil by se i menší podíl. Od října 2019 do konce roku 2025 by padesát procent vyneslo navíc asi 900 miliard, šedesát 1,2 bilionu a sedmdesát bilion a půl. V roce 2025 jsem psal o šedesáti nebo víc. Na podíl akcií stačí rozhodnutí bankovní rady, zákon se kvůli němu měnit nemusí."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Nejsme Norsko, nemáme ropu.",
+     "url": "https://meta-analysis.cz/komentare/rezervy/#n-nejsme-norsko-nemame-ropu",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Singapur ji taky nemá. Jeho centrální banka nakupovala cizí měny, aby místní dolar moc neposílil, sama část rezerv drží v akciích, a co nepotřebuje, investuje státní fond, dnes z 56 % v akciích. Kus singapurských rezerv vznikl i z rozpočtových přebytků, které my nemáme, a Singapurci si navíc nechávají větší zásobu, podle tamní centrální banky aspoň za 65 % HDP, kdežto naše rezervy jsou všechny dohromady asi za 43 %. Podle jejich měřítka bychom do zvláštního fondu neměli co převést. ČNB si ale na obranu koruny nechává pětinu a zbytek má i podle ní vydělávat."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Po bitvě je každý generál.",
+     "url": "https://meta-analysis.cz/komentare/rezervy/#n-po-bitve-je-kazdy-general",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Víc akcií jsem v Hospodářských novinách navrhoval 11. září 2019, výpočet začíná o tři týdny později. Sedmdesát procent je můj dnešní návrh, v článku přesný podíl není. Že akcie porostou takhle rychle, jsem netušil a do budoucna počítám s menším náskokem. Dlouhá data ale byla známá i tehdy: od roku 1900 vydělaly akcie víc než dluhopisy ve všech 21 zemích, kde máme souvislou řadu."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Koruna posílí a z výnosu nic nezbude.",
+     "url": "https://meta-analysis.cz/komentare/rezervy/#n-koruna-posili-a-z-vynosu-nic",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "V roce 2025 to tak skoro dopadlo. Rezervy vydělaly 253 miliard, a když se započte silnější koruna, zbyl z toho výnos 0,8 %. Kurz ale ubírá z dluhopisů podobně jako z akcií, takže mluví spíš proti velkým rezervám než proti akciím v nich. Výpočet je celý v korunách a posílení z minulých let v něm je. Kdyby banka přešla na stálé ceny, které taky navrhuju, posilovala by koruna rychleji a rezervy by v korunách vynášely asi o 80 miliard ročně míň. O 55 miliard by ale klesly i úroky, které banka platí, takže by přišla asi o 25 miliard ročně. Je to můj hrubý výpočet."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Měli jsme koupit zlato, to vydělalo víc.",
+     "url": "https://meta-analysis.cz/komentare/rezervy/#n-meli-jsme-koupit-zlato-to-vydelalo",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Od podzimu 2019 ano. Unce tehdy stála necelých 1 500 dolarů, na konci roku 2025 už 4 368. V korunách je to asi dvaapůlkrát tolik, zatímco světové akcie přidaly necelých 90 %. Za delší dobu to vypadá jinak. Od roku 1900 vyneslo zlato po odečtení inflace 1,3 % ročně, americké akcie 6,6 %."
      }
     },
     {
      "@type": "Question",
      "name": "V roce 2022 jste radil ta eura prodat. Tak co platí?",
+     "url": "https://meta-analysis.cz/komentare/rezervy/#n-v-roce-2022-jste-radil-ta",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Obojí. Když inflace vyletěla, chtěl jsem eura prodávat, posílit korunu a zlevnit dovoz. Banka prodala asi šestinu rezerv. Co si nechala, má pořádně vydělávat, to jsem psal už v roce 2019."
+      "text": "Obojí, ale něco za něco. Když inflace vyletěla, chtěl jsem eura prodávat, posílit korunu a zlevnit dovoz. Banka prodala asi šestinu rezerv. Se sedmdesáti procenty v akciích by jí dnes mimo ně zbylo asi 44 miliard eur, 1,7krát tolik, kolik tehdy prodala. Kdyby chtěla prodat ještě víc, musela by sáhnout na akcie, a v takovém roce nejspíš se ztrátou. V srpnu 2022 jsem uznal, že jsem měl být kvůli tehdejší inflaci s investováním opatrnější. Co si banka dlouhodobě nechá, má ale pořádně vydělávat."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "V červnu 2026 jste mluvil o stovce až dvou stech miliardách ročně. Teď padesát.",
+     "url": "https://meta-analysis.cz/komentare/rezervy/#n-sto-az-dveste",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Platí padesát. V tom rozhovoru jsem mluvil o nejmíň sto miliardách. Akcie by na to musely vydělávat skoro o sedm bodů ročně víc než zbytek a s tím nepočítám. Se třemi až čtyřmi vychází 43 až 58 miliard. I z toho by se za dvacet let sešel zhruba bilion."
      }
     }
    ]
@@ -205,240 +327,462 @@
  ]
 }
 </script>
-<style>
-  .vysl { max-width: 34rem; margin: 0 0 1.6rem; padding: 1.1rem 1.25rem; background: var(--surface); border: 1px solid var(--rule); border-radius: 5px; }
-  .vysl p { margin: 0; }
-  .vysl .n { font-size: 1.75rem; line-height: 1.2; font-weight: 600; letter-spacing: -0.02em; color: var(--accent); }
-  .vysl .n + p { margin-bottom: 0.9rem; }
-  .prose .tab { max-width: 44rem; margin: 1.3rem 0 0.6rem; overflow-x: auto; }
-  .prose .tab + p:not(.pozn) { margin-top: 1.3rem; }
-  .tab table { width: 100%; border-collapse: collapse; font-size: 0.95rem; line-height: 1.35; font-variant-numeric: tabular-nums lining-nums; }
-  .tab caption { text-align: left; font-size: 0.85rem; color: var(--faint); padding-bottom: 0.4rem; }
-  .tab th, .tab td { padding: 0.42rem 0.5rem; border-bottom: 1px solid var(--rule); text-align: right; vertical-align: top; }
-  .tab th:first-child { text-align: left; padding-left: 0; font-weight: 600; }
-  .tab thead th { font-size: 0.8rem; font-weight: 400; color: var(--muted); vertical-align: bottom; }
-  .tab thead tr:first-child th { font-size: 0.87rem; font-weight: 600; color: var(--text); text-align: center; }
-  .tab .d { font-weight: 600; }
-  .tab .s { border-left: 1px solid var(--rule); }
-  .tab small { display: block; font-weight: 400; font-size: 0.83rem; color: var(--muted); }
-  .uzka { max-width: 34rem !important; }
-  .pozn { font-size: 0.87rem; line-height: 1.5; color: var(--muted); }
-  .stah { list-style: none; padding: 0 !important; }
-  @media (max-width: 34rem) {
-    .roky table { font-size: 0.8rem; }
-    .roky th, .roky td { padding: 0.4rem 0.18rem; }
-    .roky thead th { font-size: 0.66rem; }
-    .roky thead tr:first-child th { font-size: 0.74rem; }
-  }
-  .nam { border-top: 1px solid var(--rule); margin: 0.8rem 0 1.6rem; }
-  .nam details { border-bottom: 1px solid var(--rule); scroll-margin-top: 0.5rem; }
-  .nam summary { min-height: 44px; margin-left: 1.15em; padding: 0.7rem 0; font-weight: 600; line-height: 1.4; cursor: pointer; list-style-position: outside; }
-  .nam summary::marker { color: var(--accent); }
-  .nam details:target summary { color: var(--accent); }
-  .nam details > p, .nam details > ul { margin-left: 1.3rem; }
-  .prose .nam details > p { margin-bottom: 0.8em; }
-  .prose .nam details > .kotva { margin-bottom: 0; font-size: 0.85rem; }
-  .kotva a { display: inline-block; min-height: 44px; padding: 0.6rem 0; color: var(--muted); }
-</style>
+<script>document.documentElement.className+=" has-js";</script>
 </head>
 <body>
 <header class="masthead">
   <div class="wrap">
     <p class="site-name"><a href="/komentare/">Komentáře<small>Tomáš Havránek, Zuzana Iršová Havránková</small></a></p>
-    <nav class="nav"><a href="/komentare/celostatni/">Celostátní</a><a href="/komentare/litomysl/">Litomyšl</a><a href="/komentare/rozhovory/">Rozhovory</a><a href="/komentare/english/">English</a><a href="/komentare/posts/">Posts</a></nav>
+    <nav class="nav"><a href="/komentare/celostatni/" aria-current="page">Celostátní</a><a href="/komentare/litomysl/">Litomyšl</a><a href="/komentare/rozhovory/">Rozhovory</a><a href="/komentare/english/">English</a><a href="/komentare/posts/">Posts</a></nav>
   </div>
 </header>
 <main>
   <div class="wrap">
     <article>
       <div class="article-head">
-        <h1>Bilion korun, který jsme mohli mít: výpočet</h1>
-        <div class="byline"><span>2. ledna 2027</span><span>Tomáš Havránek</span></div>
+        <h1>Proč by ČNB měla mít 70 % rezerv v akciích</h1>
+        <div class="byline"><span>29. prosince 2026</span><span>meta-analysis.cz</span><span>Tomáš Havránek</span></div>
       </div>
-      <div class="yt-item"><iframe class="yt" src="https://www.youtube-nocookie.com/embed/RohQy__YGs8" srcdoc="&lt;!doctype html&gt;&lt;html lang=&quot;cs&quot;&gt;&lt;title&gt;Kolik nám mohla vydělat národní banka&lt;/title&gt;&lt;style&gt;*{margin:0;padding:0;box-sizing:border-box}html,body{height:100%;overflow:hidden;background:#000}a{position:absolute;inset:0;display:block;color:#fff}img{display:block;width:100%;height:100%;object-fit:contain}.p{position:absolute;width:56px;height:56px;margin:-28px 0 0 -28px;border-radius:50%;background:rgba(17,17,17,.9);box-shadow:0 0 0 2px rgba(255,255,255,.85);transition:background .15s}.p:after{content:&#x27;&#x27;;position:absolute;left:50%;top:50%;margin:-10px 0 0 -6px;border-style:solid;border-width:10px 0 10px 16px;border-color:transparent transparent transparent #fff}a:hover .p,a:focus-visible .p{background:#8c2f27}a:focus-visible{outline:3px solid #fff;outline-offset:-3px}.d{position:absolute;right:8px;bottom:8px;padding:2px 7px;border-radius:3px;font:600 13px/1.4 system-ui,-apple-system,&#x27;Segoe UI&#x27;,sans-serif;background:rgba(0,0,0,.72);font-variant-numeric:tabular-nums}&lt;/style&gt;&lt;a href=&quot;https://www.youtube-nocookie.com/embed/RohQy__YGs8?autoplay=1&amp;amp;rel=0&quot; referrerpolicy=&quot;strict-origin-when-cross-origin&quot; aria-label=&quot;Přehrát video (3 minuty 54 sekund): Kolik nám mohla vydělat národní banka&quot;&gt;&lt;img src=&quot;/komentare/item-img/rezervy-yt.jpg&quot; alt=&quot;&quot;&gt;&lt;span class=&quot;p&quot; style=&quot;left:14%;top:min(28%,calc(100% - 34px))&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;span class=&quot;d&quot; aria-hidden=&quot;true&quot;&gt;3:54&lt;/span&gt;&lt;/a&gt;" title="Video: Kolik nám mohla vydělat národní banka" allow="autoplay https://www.youtube-nocookie.com; encrypted-media https://www.youtube-nocookie.com; picture-in-picture https://www.youtube-nocookie.com; fullscreen https://www.youtube-nocookie.com; clipboard-write https://www.youtube-nocookie.com; web-share https://www.youtube-nocookie.com" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" loading="lazy"></iframe><p class="yt-alt"><a href="https://www.youtube.com/watch?v=RohQy__YGs8" rel="external">Otevřít na YouTube</a></p><p class="yt-cred">Text i&nbsp;myšlenky jsou moje, čte je klon mého hlasu.</p></div>
+      <div class="yt-item"><div class="vf"><video controls playsinline preload="none" poster="/komentare/item-img/rezervy-video.jpg" src="https://tjhavranek.github.io/media/komentare-2026/rezervy.mp4" aria-label="Video: Proč by ČNB měla mít 70 % rezerv v akciích"><a href="https://tjhavranek.github.io/media/komentare-2026/rezervy.mp4">Stáhnout video (MP4)</a></video><button type="button" class="vf-cover" aria-label="Přehrát video (3 minuty 54 sekund): Proč by ČNB měla mít 70 % rezerv v akciích" hidden><img src="/komentare/item-img/rezervy-video.jpg" alt=""><span class="p" style="left:14%;top:min(28%,calc(100% - 34px))" aria-hidden="true"></span><span class="d" aria-hidden="true">3:54</span></button></div><script>document.querySelectorAll('.vf').forEach(function(f){var v=f.querySelector('video'),c=f.querySelector('.vf-cover');function go(){c.hidden=true;v.inert=false;}v.inert=true;c.hidden=false;v.addEventListener('play',go);c.addEventListener('click',function(){go();v.play();v.focus();});});</script><p class="yt-alt"><a href="https://tjhavranek.github.io/media/komentare-2026/rezervy.mp4" rel="external">Otevřít video zvlášť</a></p><p class="yt-cred">Text i myšlenky jsou moje, čte je klon mého hlasu.</p></div>
       <div class="prose">
-<p>V&nbsp;září 2019 jsem v&nbsp;Hospodářských novinách <a href="/komentare/hn-sto-miliard-rocne/">navrhl</a>, aby Česká národní banka dala většinu devizových rezerv stranou a&nbsp;investovala je tak, aby co nejvíc vydělávaly. Jak by to dopadlo, kdyby od té doby bylo 70&nbsp;% rezerv ve světových akciích?</p>
-<div class="vysl">
-<p class="n">asi 1,5 bilionu korun navíc</p>
-<p>Přesně vychází 1&nbsp;492 miliard na konci roku 2025. To je v&nbsp;průměru 239 miliard ročně.</p>
-<p class="n">asi bilion po započtení staré ztráty</p>
-<p>Banka má z&nbsp;minulých let neuhrazenou ztrátu 350 miliard. S&nbsp;akciemi by místo ní měla 1&nbsp;141 miliard v&nbsp;plusu.</p>
-</div>
-<p>Při jiných předpokladech vychází rozdíl mezi 0,95 a&nbsp;1,67 bilionu. Celý výpočet je tady i&nbsp;s&nbsp;daty.</p>
+<div class="arg"><p class="teze">Česká národní banka drží skoro čtyři biliony korun v eurech, dolarech a dalších měnách. Navrhuju, aby podíl světových akcií postupně zvedla z dnešních 30 na 70 procent. V průměru to vynese víc, přijdou ale i velmi zlé roky. Proto bych nesahal na peníze na obranu koruny a státu nic neposílal, dokud banka nebude mít velký polštář.</p>
+<ul class="cisla"><li><b>1,5 bilionu</b> <span>korun by banka měla navíc na konci roku 2025, kdyby od října 2019 držela v akciích 70 %. Velkou část z toho udělaly mimořádně dobré roky</span></li><li><b>50 miliard</b> <span>korun ročně navíc čekám v průměru do budoucna</span></li><li><b>asi bilion</b> <span>korun by naopak na akciích ubral rok, jako byl 2008. Proto má polštář přednost před výplatami státu</span></li></ul>
 
-<h2>Z&nbsp;čeho počítám</h2>
+<details class="prepis" id="prepis"><summary>Přepis videa (4 minuty)</summary>
+<p>Přes bilion korun. Tolik jsme od podzimu 2019 mohli vydělat, a nevydělali. Česká republika má obrovský majetek v zahraničí, který ale vynáší drobné, napsal jsem tehdy v Hospodářských novinách. Ten majetek, to jsou devizové rezervy České národní banky, hlavně eura a dolary. Dnes skoro čtyři biliony korun.</p>
+<p>Kde se vzaly? Banka chtěla v letech 2013 až 2017 oslabit korunu, tak vymačkala na klávesnici nové koruny a nakoupila za ně eura. Předtím jí stačila necelá čtvrtina toho, co má dnes. Z přebytečných korun dodnes platí bankám úrok, takže by ta eura měla vydělávat.</p>
+<p>Nepotřebuje je na obranu koruny? Na tu si sama nechává po ruce asi pětinu. Zbylé čtyři pětiny mají podle ní přinášet výnos. V roce 2022 přišla nejvyšší inflace za skoro třicet let. Banka mohla prodat mnohem víc eur, posílit korunu a zlevnit dovoz. Prodala asi šestinu rezerv a všechno vzala z té části, kterou má po ruce. Zbytek měl buď srážet inflaci, nebo pořádně vydělávat. Nedělal ani jedno.</p>
+<p>Řekněme, že by od října 2019 bylo sedmdesát procent rezerv ve světových akciích. Patřil by nám malý kousek tisíců firem a jejich zisků. Na konci roku 2025 by banka měla asi o bilion a půl víc. Odhadoval jsem tehdy sto miliard ročně. Vyšlo by to na víc než dvojnásobek. Banka by zaplatila ztrátu z minulých let a asi bilion by zbyl. Co banka nedá do fondů, odvede podle zákona státu. Bilion, to jsou stovky kilometrů dálnic, onkologické centrum v každém kraji a sto velkých škol. A ještě by zbylo.</p>
+<p>A co když akcie spadnou? Spadnou. V roce 2022 banka prodělala přes čtyři sta miliard, s akciemi by to bylo skoro sedm set. Výpočet s tím počítá. A taky s obranou koruny, s jejím posilováním i s úroky, které banka platí. Bilion vychází i tak. Národní banka neumře, může počkat. A od roku 1900 vydělaly akcie víc než dluhopisy ve všech jednadvaceti zemích, kde máme souvislá data.</p>
+<p>Sedmdesát procent má v akciích norský státní fond. Norové mají ropu. Singapur ji nemá. Jeho centrální banka, podobně jako ta naše, kupovala cizí měny, aby singapurský dolar moc neposílil. A co nepotřebovala, investuje už přes čtyřicet let státní fond. A politici? V Norsku smějí z fondu brát v průměru jen tři procenta ročně.</p>
+<p>A proč tolik akcií nemáme i my? Centrální banku za zisk nikdo nepochválí, ale za ztrátu jí vynadají. Naše banka mezitím zvedla podíl akcií z deseti procent na třicet a za to si zaslouží pochvalu. Má smysl jít dál, na sedmdesát jako norský fond. Když se svět bude vyvíjet podobně jako od roku 1900, i s válkami a krizemi, je to v průměru asi padesát miliard ročně navíc. Z peněz na obranu koruny by přitom neubylo ani euro.</p>
+<p>Data i výpočet jsou pod videem. Zatím nám ty peníze leží na chodníku.</p>
+</details>
+
+<nav aria-label="Obsah stránky"><ul class="obsah"><li><a href="#navrh">Co přesně navrhuju</a></li><li><a href="#argumenty">Hlavní argumenty</a></li><li><a href="#slabiny">Co proti tomu opravdu mluví</a></li><li><a href="#namitky">Co lidé namítají (22)</a></li><li><a href="#vypocet">Celý výpočet</a></li><li><a href="#vyvoj">Co o tom píšu od roku 2017</a></li><li><a href="#zdroje">Zdroje</a></li></ul></nav>
+
+<h2 id="navrh">Co přesně navrhuju</h2>
 <ul>
-<li>Od 1. října 2019 je 70&nbsp;% rezerv ve světových akciích (index MSCI ACWI včetně dividend). Zbytek vydělává stejně jako skutečné dluhopisy, hotovost a&nbsp;zlato banky. Jednou ročně se podíl vyrovná zpátky na 70&nbsp;%.</li>
-<li><strong>Zisky zůstávají v&nbsp;bance a&nbsp;znovu se investují.</strong> Kdyby je banka průběžně odváděla státu, měla by na konci na účtu méně a&nbsp;stát by o&nbsp;ty peníze měl víc. Kdyby zisky navíc jen ležely stranou, vyšlo by 1&nbsp;243 miliard.</li>
-<li>Banka nakupuje a&nbsp;prodává eura úplně stejně jako ve skutečnosti, i&nbsp;při obraně koruny v&nbsp;roce 2022. Stejný je i&nbsp;úrok, který platí bankám za koruny, jimiž kdysi eura nakoupila.</li>
-<li>Všechno je v&nbsp;korunách podle kurzu ČNB, posílení koruny je tedy započtené.</li>
-<li>Poplatky za nákup akcií a&nbsp;vliv tak velkých nákupů na ceny započtené nejsou.</li>
+<li><strong>70 % rezerv ve světových akciích.</strong> Kupovat je po kouskách několik let a vždycky celý světový trh, bez vybírání jednotlivých firem. Procenta počítám z rezerv, které banka aktivně spravuje. Na konci září 2026 to bylo 147 miliard eur ze 158.</li>
+<li><strong>Pětina rezerv zůstane po ruce</strong> na obranu koruny, jako dnes.</li>
+<li><strong>Z výnosů se nejdřív zaplatí stará ztráta</strong>, kterou banka má z minulých let, a potom vznikne velký polštář na zlé roky.</li>
+<li><strong>Stát dostane až to, co zbude.</strong> Každý rok nejvýš předem dané procento z průměrné hodnoty rezerv za několik let, a jen ze zisku. Pravidlo musí být na světě dřív než peníze.</li>
 </ul>
-<p>Těch 70&nbsp;% je můj dnešní návrh. V&nbsp;článku z&nbsp;roku 2019 jsem psal o&nbsp;investování zhruba 100 miliard eur z&nbsp;tehdejších víc než 130 a&nbsp;přesný podíl akcií v&nbsp;něm není.</p>
 
-<h2>Rok po roce</h2>
-<p>Levá část tabulky ukazuje, co se stalo během jednoho roku. Pravá část ukazuje stav na konci roku, tedy všechny zisky a&nbsp;ztráty dohromady včetně těch starších.</p>
-<div class="tab roky"><table>
-<caption>Miliardy korun</caption>
-<thead>
-<tr><td></td><th colspan="3" scope="colgroup">Výsledek za rok</th><th colspan="3" scope="colgroup" class="s">Stav na konci roku</th></tr>
-<tr><th scope="col">Rok</th><th scope="col">skutečnost</th><th scope="col">se 70&nbsp;%</th><th scope="col">rozdíl</th><th scope="col" class="s">skutečnost</th><th scope="col">se 70&nbsp;%</th><th scope="col">rozdíl</th></tr>
-</thead>
-<tbody>
-<tr><th scope="row">2019*</th><td>58</td><td>193</td><td class="d">+136</td><td class="s">−126</td><td>10</td><td class="d">+136</td></tr>
-<tr><th scope="row">2020</th><td>92</td><td>261</td><td class="d">+170</td><td class="s">−34</td><td>271</td><td class="d">+305</td></tr>
-<tr><th scope="row">2021</th><td>−38</td><td>487</td><td class="d">+525</td><td class="s">−72</td><td>759</td><td class="d">+830</td></tr>
-<tr><th scope="row">2022</th><td>−412</td><td>−698</td><td class="d">−287</td><td class="s">−484</td><td>60</td><td class="d">+544</td></tr>
-<tr><th scope="row">2023</th><td>55</td><td>371</td><td class="d">+316</td><td class="s">−429</td><td>432</td><td class="d">+860</td></tr>
-<tr><th scope="row">2024</th><td>151</td><td>708</td><td class="d">+557</td><td class="s">−277</td><td>1&nbsp;140</td><td class="d">+1&nbsp;417</td></tr>
-<tr><th scope="row">2025</th><td>−73</td><td>2</td><td class="d">+75</td><td class="s">−350</td><td>1&nbsp;141</td><td class="d">+1&nbsp;492</td></tr>
-</tbody></table></div>
-<p class="pozn">* Výsledek banky za celý rok 2019, akcie až od října. Součty se mohou kvůli zaokrouhlení lišit o&nbsp;miliardu. Stavy do roku 2023 jsou po pozdější změně účtování pamětních mincí (3,4 miliardy), původně banka pro konec roku 2022 uváděla ztrátu 487 miliard. „Stav“ není hotovost, kterou by šlo hned rozdat.</p>
+<h2 id="argumenty">Hlavní argumenty</h2>
+<h3>1. Rezerv je mnohem víc, než potřebujeme</h3>
+<p>České rezervy <a href="https://mf.gov.cz/assets/attachments/2026-03-31_Czech-Republic-2026-Article-IV-Consultation-Press-Release-and-Staff-Report.pdf#page=25">přesahují trojnásobek</a> měřítka, podle kterého Mezinárodní měnový fond posuzuje, kolik jich země potřebuje. Většina vznikla v letech 2013 až 2017, když banka oslabovala korunu. I kdyby bylo 70 % v akciích, samotný zbytek by zhruba odpovídal celému měřítku. ČNB <a href="https://mf.gov.cz/assets/attachments/2026-03-31_Czech-Republic-2026-Article-IV-Consultation-Press-Release-and-Staff-Report.pdf#page=79">namítá</a>, že kvůli válce na Ukrajině nemusí běžné měřítko stačit a že velké rezervy v roce 2022 odradily spekulanty. I proto na pětinu po ruce nesahám. Dnes je v ní <a href="https://www.cnb.cz/cs/financni-trhy/devizovy-trh/ctvrtletni-informace-o-devizovych-rezervach-cnb/Informace-o-devizovych-rezervach-stav-k30.-9.-2026/">28 miliard eur</a> a mimo akcie by i podle mého návrhu zůstalo celkem asi 44 miliard. V roce 2022, při nejvyšší inflaci za skoro třicet let, jich banka na obranu koruny prodala 25,5.</p>
+<p>Princip uznává i člen bankovní rady Jan Kubíček. Když se ho v lednu 2024 <a href="https://www.cnb.cz/cs/verejnost/servis-pro-media/autorske-clanky-rozhovory-s-predstaviteli-cnb/Jan-Kubicek-Alokace-devizovych-rezerv-je-vzdy-volbou-mezi-vynosem-a-rizikem">ptali na 60 % akcií</a> v té části rezerv, která má vydělávat, řekl: „čím máme rezerv víc ve vztahu k našim potřebám, tím si můžeme dovolit agresivnější složení portfolia“. Tak vysoký podíl ale sám nenavrhuje. Vadí mu kolísání a o pár týdnů dřív <a href="https://www.cnb.cz/cs/verejnost/servis-pro-media/autorske-clanky-rozhovory-s-predstaviteli-cnb/Jan-Kubicek-Proc-devizove-rezervy-CNB-nyni-rozpoctu-nemohou-pomoci">napsal</a>, že banka by rezervy potřebovala nejspíš právě ve chvíli, kdy akcie padají.</p>
+<h3>2. Od roku 2019 by to vyneslo asi bilion a půl</h3>
+<p>V září 2019 jsem <a href="https://meta-analysis.cz/komentare/hn-sto-miliard-rocne/">v Hospodářských novinách navrhl</a> dát většinu rezerv stranou a investovat je tak, aby co nejvíc vydělávaly. Kdyby od října 2019 bylo 70 % rezerv ve světových akciích, měla by banka na konci roku 2025 o 1 492 miliard korun víc. Ve skutečnosti tehdy měla z minulých let neuhrazenou ztrátu 350 miliard. Místo ní by byla 1 141 miliard v plusu, a to i s rokem 2022, kdy by prodělala skoro 700 miliard.</p>
+<figure class="graf"><figcaption>Součet zisků a ztrát ČNB na konci roku, v miliardách korun</figcaption>
+<svg class="siroky" role="img" aria-label="Součet zisků a ztrát ČNB na konci roku v miliardách korun. Skutečnost: 2019 minus 126, 2020 minus 34, 2021 minus 72, 2022 minus 484, 2023 minus 429, 2024 minus 277, 2025 minus 350. Se 70 procenty v akciích: 2019 plus 10, 2020 plus 271, 2021 plus 759, 2022 plus 60, 2023 plus 432, 2024 plus 1 140, 2025 plus 1 141." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 390">
+<line x1="8.0" y1="339.6" x2="570.0" y2="339.6" stroke="var(--rule,#d8d3cb)" stroke-width="1"/>
+<text x="8.0" y="334.6" text-anchor="start" fill="var(--muted,#6a6660)" font-size="12.7" font-weight="400">−500</text>
+<line x1="8.0" y1="247.7" x2="570.0" y2="247.7" stroke="var(--muted,#6a6660)" stroke-width="1"/>
+<text x="8.0" y="242.7" text-anchor="start" fill="var(--muted,#6a6660)" font-size="12.7" font-weight="400">0</text>
+<line x1="8.0" y1="155.8" x2="570.0" y2="155.8" stroke="var(--rule,#d8d3cb)" stroke-width="1"/>
+<text x="8.0" y="150.8" text-anchor="start" fill="var(--muted,#6a6660)" font-size="12.7" font-weight="400">500</text>
+<line x1="8.0" y1="63.9" x2="570.0" y2="63.9" stroke="var(--rule,#d8d3cb)" stroke-width="1"/>
+<text x="8.0" y="58.9" text-anchor="start" fill="var(--muted,#6a6660)" font-size="12.7" font-weight="400">1 000 mld. Kč</text>
+<path d="M22.0,245.9L113.3,197.9L204.7,108.2L296.0,236.7L387.3,168.3L478.7,38.2L570.0,38.0L570.0,312.1L478.7,298.6L387.3,326.6L296.0,336.7L204.7,261.0L113.3,254.0L22.0,270.9Z" fill="var(--accent,#8c2f27)" opacity="0.1"/>
+<path d="M22.0,270.9L113.3,254.0L204.7,261.0L296.0,336.7L387.3,326.6L478.7,298.6L570.0,312.1" fill="none" stroke="var(--muted,#6a6660)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M22.0,245.9L113.3,197.9L204.7,108.2L296.0,236.7L387.3,168.3L478.7,38.2L570.0,38.0" fill="none" stroke="var(--accent,#8c2f27)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="22.0" cy="270.9" r="4.5" fill="var(--muted,#6a6660)"/>
+<circle cx="113.3" cy="254.0" r="4.5" fill="var(--muted,#6a6660)"/>
+<circle cx="204.7" cy="261.0" r="4.5" fill="var(--muted,#6a6660)"/>
+<circle cx="296.0" cy="336.7" r="4.5" fill="var(--muted,#6a6660)"/>
+<circle cx="387.3" cy="326.6" r="4.5" fill="var(--muted,#6a6660)"/>
+<circle cx="478.7" cy="298.6" r="4.5" fill="var(--muted,#6a6660)"/>
+<circle cx="570.0" cy="312.1" r="4.5" fill="var(--muted,#6a6660)"/>
+<circle cx="22.0" cy="245.9" r="4.5" fill="var(--accent,#8c2f27)"/>
+<circle cx="113.3" cy="197.9" r="4.5" fill="var(--accent,#8c2f27)"/>
+<circle cx="204.7" cy="108.2" r="4.5" fill="var(--accent,#8c2f27)"/>
+<circle cx="296.0" cy="236.7" r="4.5" fill="var(--accent,#8c2f27)"/>
+<circle cx="387.3" cy="168.3" r="4.5" fill="var(--accent,#8c2f27)"/>
+<circle cx="478.7" cy="38.2" r="4.5" fill="var(--accent,#8c2f27)"/>
+<circle cx="570.0" cy="38.0" r="4.5" fill="var(--accent,#8c2f27)"/>
+<text x="582.0" y="43.0" text-anchor="start" fill="var(--accent,#8c2f27)" font-size="18.6" font-weight="600">+1 141</text>
+<text x="582.0" y="62.0" text-anchor="start" fill="var(--accent,#8c2f27)" font-size="14.0" font-weight="400">se 70 % v akciích</text>
+<text x="582.0" y="317.1" text-anchor="start" fill="var(--text,#1b1a18)" font-size="18.6" font-weight="600">−350</text>
+<text x="582.0" y="336.1" text-anchor="start" fill="var(--muted,#6a6660)" font-size="14.0" font-weight="400">skutečnost</text>
+<text x="582.0" y="175.0" text-anchor="start" fill="var(--text,#1b1a18)" font-size="14.0" font-weight="400">rozdíl</text>
+<text x="582.0" y="195.0" text-anchor="start" fill="var(--text,#1b1a18)" font-size="16.3" font-weight="600">1,49 bilionu</text>
+<text x="22.0" y="381.0" text-anchor="middle" fill="var(--muted,#6a6660)" font-size="13.6" font-weight="400">2019</text>
+<text x="113.3" y="381.0" text-anchor="middle" fill="var(--muted,#6a6660)" font-size="13.6" font-weight="400">2020</text>
+<text x="204.7" y="381.0" text-anchor="middle" fill="var(--muted,#6a6660)" font-size="13.6" font-weight="400">2021</text>
+<text x="296.0" y="381.0" text-anchor="middle" fill="var(--muted,#6a6660)" font-size="13.6" font-weight="400">2022</text>
+<text x="387.3" y="381.0" text-anchor="middle" fill="var(--muted,#6a6660)" font-size="13.6" font-weight="400">2023</text>
+<text x="478.7" y="381.0" text-anchor="middle" fill="var(--muted,#6a6660)" font-size="13.6" font-weight="400">2024</text>
+<text x="570.0" y="381.0" text-anchor="middle" fill="var(--muted,#6a6660)" font-size="13.6" font-weight="400">2025</text>
+</svg>
+<svg class="uzky" role="img" aria-label="Součet zisků a ztrát ČNB na konci roku v miliardách korun. Skutečnost: 2019 minus 126, 2020 minus 34, 2021 minus 72, 2022 minus 484, 2023 minus 429, 2024 minus 277, 2025 minus 350. Se 70 procenty v akciích: 2019 plus 10, 2020 plus 271, 2021 plus 759, 2022 plus 60, 2023 plus 432, 2024 plus 1 140, 2025 plus 1 141." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 340">
+<line x1="8.0" y1="292.3" x2="286.0" y2="292.3" stroke="var(--rule,#d8d3cb)" stroke-width="1"/>
+<text x="8.0" y="287.3" text-anchor="start" fill="var(--muted,#6a6660)" font-size="12.3" font-weight="400">−500</text>
+<line x1="8.0" y1="213.9" x2="286.0" y2="213.9" stroke="var(--muted,#6a6660)" stroke-width="1"/>
+<text x="8.0" y="208.9" text-anchor="start" fill="var(--muted,#6a6660)" font-size="12.3" font-weight="400">0</text>
+<line x1="8.0" y1="135.6" x2="286.0" y2="135.6" stroke="var(--rule,#d8d3cb)" stroke-width="1"/>
+<text x="8.0" y="130.6" text-anchor="start" fill="var(--muted,#6a6660)" font-size="12.3" font-weight="400">500</text>
+<line x1="8.0" y1="57.2" x2="286.0" y2="57.2" stroke="var(--rule,#d8d3cb)" stroke-width="1"/>
+<text x="8.0" y="52.2" text-anchor="start" fill="var(--muted,#6a6660)" font-size="12.3" font-weight="400">1 000 mld. Kč</text>
+<path d="M22.0,212.4L66.0,171.5L110.0,95.0L154.0,204.5L198.0,146.2L242.0,35.2L286.0,35.1L286.0,268.8L242.0,257.4L198.0,281.2L154.0,289.8L110.0,225.2L66.0,219.3L22.0,233.7Z" fill="var(--accent,#8c2f27)" opacity="0.1"/>
+<path d="M22.0,233.7L66.0,219.3L110.0,225.2L154.0,289.8L198.0,281.2L242.0,257.4L286.0,268.8" fill="none" stroke="var(--muted,#6a6660)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M22.0,212.4L66.0,171.5L110.0,95.0L154.0,204.5L198.0,146.2L242.0,35.2L286.0,35.1" fill="none" stroke="var(--accent,#8c2f27)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="22.0" cy="233.7" r="4.5" fill="var(--muted,#6a6660)"/>
+<circle cx="66.0" cy="219.3" r="4.5" fill="var(--muted,#6a6660)"/>
+<circle cx="110.0" cy="225.2" r="4.5" fill="var(--muted,#6a6660)"/>
+<circle cx="154.0" cy="289.8" r="4.5" fill="var(--muted,#6a6660)"/>
+<circle cx="198.0" cy="281.2" r="4.5" fill="var(--muted,#6a6660)"/>
+<circle cx="242.0" cy="257.4" r="4.5" fill="var(--muted,#6a6660)"/>
+<circle cx="286.0" cy="268.8" r="4.5" fill="var(--muted,#6a6660)"/>
+<circle cx="22.0" cy="212.4" r="4.5" fill="var(--accent,#8c2f27)"/>
+<circle cx="66.0" cy="171.5" r="4.5" fill="var(--accent,#8c2f27)"/>
+<circle cx="110.0" cy="95.0" r="4.5" fill="var(--accent,#8c2f27)"/>
+<circle cx="154.0" cy="204.5" r="4.5" fill="var(--accent,#8c2f27)"/>
+<circle cx="198.0" cy="146.2" r="4.5" fill="var(--accent,#8c2f27)"/>
+<circle cx="242.0" cy="35.2" r="4.5" fill="var(--accent,#8c2f27)"/>
+<circle cx="286.0" cy="35.1" r="4.5" fill="var(--accent,#8c2f27)"/>
+<text x="298.0" y="40.1" text-anchor="start" fill="var(--accent,#8c2f27)" font-size="18.0" font-weight="600">+1 141</text>
+<text x="298.0" y="59.1" text-anchor="start" fill="var(--accent,#8c2f27)" font-size="13.5" font-weight="400">se 70 %</text>
+<text x="298.0" y="273.8" text-anchor="start" fill="var(--text,#1b1a18)" font-size="18.0" font-weight="600">−350</text>
+<text x="298.0" y="292.8" text-anchor="start" fill="var(--muted,#6a6660)" font-size="13.5" font-weight="400">skuteč.</text>
+<text x="298.0" y="151.9" text-anchor="start" fill="var(--text,#1b1a18)" font-size="13.5" font-weight="400">rozdíl</text>
+<text x="298.0" y="171.9" text-anchor="start" fill="var(--text,#1b1a18)" font-size="15.8" font-weight="600">1,49 bil.</text>
+<text x="22.0" y="331.0" text-anchor="middle" fill="var(--muted,#6a6660)" font-size="13.2" font-weight="400">2019</text>
+<text x="110.0" y="331.0" text-anchor="middle" fill="var(--muted,#6a6660)" font-size="13.2" font-weight="400">2021</text>
+<text x="198.0" y="331.0" text-anchor="middle" fill="var(--muted,#6a6660)" font-size="13.2" font-weight="400">2023</text>
+<text x="286.0" y="331.0" text-anchor="middle" fill="var(--muted,#6a6660)" font-size="13.2" font-weight="400">2025</text>
+</svg>
+<p class="zdroj">Zdroj: vlastní výpočet z údajů ČNB a indexu MSCI ACWI, data a skript jsou níž. Není to hotovost, kterou by šlo hned rozdat.</p></figure>
+<p>Akcie za tu dobu vynesly mimořádně hodně. Kdyby byly lepší než zbytek rezerv jen o 3 až 4 procentní body ročně, se kterými počítám do budoucna, vynesl by jejich vyšší podíl navíc 360 až 490 miliard místo bilionu a půl. Stará ztráta by se zmenšila, ale nezmizela.</p>
+<figure class="graf"><figcaption>Co když počítám jinak</figcaption>
+<svg class="siroky" role="img" aria-label="O kolik bilionů korun by banka měla na konci roku 2025 víc. Hlavní výpočet 1,49, druhý přepočet jiným postupem 1,57, index vyspělých zemí a dva běžné fondy 1,51 až 1,67, akcie v poměru, jaký má ČNB, 1,32, začátek až v lednu 2020 1,28, zisky se znovu neinvestují 1,24, postupný nákup do roku 2021 nebo 2023 0,95 až 1,24, výnosy celého norského fondu 1,04. Akcie lepší než zbytek jen o 3 až 4 body ročně 0,36 až 0,49. Jen 50 procent v akciích 0,90, jen 30 procent 0,36." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 375">
+<text x="266.0" y="23.0" text-anchor="end" fill="var(--text,#1b1a18)" font-size="14.7" font-weight="400">hlavní výpočet</text>
+<rect x="278.0" y="11.0" width="301.5" height="14.0" fill="var(--accent,#8c2f27)"/>
+<text x="586.5" y="23.0" text-anchor="start" fill="var(--text,#1b1a18)" font-size="14.7" font-weight="600">1,49</text>
+<text x="266.0" y="54.0" text-anchor="end" fill="var(--text,#1b1a18)" font-size="14.7" font-weight="400">druhý přepočet, jiný postup</text>
+<rect x="278.0" y="42.0" width="317.7" height="14.0" fill="var(--accent,#8c2f27)"/>
+<text x="602.7" y="54.0" text-anchor="start" fill="var(--text,#1b1a18)" font-size="14.7" font-weight="600">1,57</text>
+<text x="266.0" y="85.0" text-anchor="end" fill="var(--text,#1b1a18)" font-size="14.7" font-weight="400">index vyspělých zemí a dva fondy</text>
+<rect x="278.0" y="73.0" width="305.6" height="14.0" fill="var(--accent,#8c2f27)"/>
+<rect x="583.6" y="73.0" width="32.4" height="14.0" fill="var(--accent,#8c2f27)" opacity="0.4"/>
+<text x="622.9" y="85.0" text-anchor="start" fill="var(--text,#1b1a18)" font-size="14.7" font-weight="600">1,51 až 1,67</text>
+<text x="266.0" y="116.0" text-anchor="end" fill="var(--text,#1b1a18)" font-size="14.7" font-weight="400">akcie v poměru, jaký má ČNB</text>
+<rect x="278.0" y="104.0" width="267.1" height="14.0" fill="var(--accent,#8c2f27)"/>
+<text x="552.1" y="116.0" text-anchor="start" fill="var(--text,#1b1a18)" font-size="14.7" font-weight="600">1,32</text>
+<text x="266.0" y="147.0" text-anchor="end" fill="var(--text,#1b1a18)" font-size="14.7" font-weight="400">začátek až v lednu 2020</text>
+<rect x="278.0" y="135.0" width="259.0" height="14.0" fill="var(--accent,#8c2f27)"/>
+<text x="544.0" y="147.0" text-anchor="start" fill="var(--text,#1b1a18)" font-size="14.7" font-weight="600">1,28</text>
+<text x="266.0" y="178.0" text-anchor="end" fill="var(--text,#1b1a18)" font-size="14.7" font-weight="400">zisky se znovu neinvestují</text>
+<rect x="278.0" y="166.0" width="250.9" height="14.0" fill="var(--accent,#8c2f27)"/>
+<text x="535.9" y="178.0" text-anchor="start" fill="var(--text,#1b1a18)" font-size="14.7" font-weight="600">1,24</text>
+<text x="266.0" y="209.0" text-anchor="end" fill="var(--text,#1b1a18)" font-size="14.7" font-weight="400">postupný nákup do roku 2021 až 2023</text>
+<rect x="278.0" y="197.0" width="192.2" height="14.0" fill="var(--accent,#8c2f27)"/>
+<rect x="470.2" y="197.0" width="58.7" height="14.0" fill="var(--accent,#8c2f27)" opacity="0.4"/>
+<text x="535.9" y="209.0" text-anchor="start" fill="var(--text,#1b1a18)" font-size="14.7" font-weight="600">0,95 až 1,24</text>
+<text x="266.0" y="240.0" text-anchor="end" fill="var(--text,#1b1a18)" font-size="14.7" font-weight="400">výnosy celého norského fondu</text>
+<rect x="278.0" y="228.0" width="210.4" height="14.0" fill="var(--accent,#8c2f27)"/>
+<text x="495.4" y="240.0" text-anchor="start" fill="var(--text,#1b1a18)" font-size="14.7" font-weight="600">1,04</text>
+<text x="266.0" y="271.0" text-anchor="end" fill="var(--text,#1b1a18)" font-size="14.7" font-weight="400">akcie lepší jen o 3 až 4 body</text>
+<rect x="278.0" y="259.0" width="72.8" height="14.0" fill="var(--accent,#8c2f27)"/>
+<rect x="350.8" y="259.0" width="26.3" height="14.0" fill="var(--accent,#8c2f27)" opacity="0.4"/>
+<text x="384.2" y="271.0" text-anchor="start" fill="var(--text,#1b1a18)" font-size="14.7" font-weight="600">0,36 až 0,49</text>
+<text x="266.0" y="302.0" text-anchor="end" fill="var(--text,#1b1a18)" font-size="14.7" font-weight="400">jen 50 % v akciích</text>
+<rect x="278.0" y="290.0" width="182.1" height="14.0" fill="var(--muted,#6a6660)" opacity="0.55"/>
+<text x="467.1" y="302.0" text-anchor="start" fill="var(--text,#1b1a18)" font-size="14.7" font-weight="600">0,90</text>
+<text x="266.0" y="333.0" text-anchor="end" fill="var(--text,#1b1a18)" font-size="14.7" font-weight="400">jen 30 % v akciích</text>
+<rect x="278.0" y="321.0" width="72.8" height="14.0" fill="var(--muted,#6a6660)" opacity="0.55"/>
+<text x="357.8" y="333.0" text-anchor="start" fill="var(--text,#1b1a18)" font-size="14.7" font-weight="600">0,36</text>
+<line x1="278.0" y1="4.0" x2="278.0" y2="349.0" stroke="var(--muted,#6a6660)" stroke-width="1"/>
+<text x="278.0" y="368.0" text-anchor="start" fill="var(--muted,#6a6660)" font-size="13.6" font-weight="400">biliony korun navíc na konci roku 2025</text>
+</svg>
+<svg class="uzky" role="img" aria-label="O kolik bilionů korun by banka měla na konci roku 2025 víc. Hlavní výpočet 1,49, druhý přepočet jiným postupem 1,57, index vyspělých zemí a dva běžné fondy 1,51 až 1,67, akcie v poměru, jaký má ČNB, 1,32, začátek až v lednu 2020 1,28, zisky se znovu neinvestují 1,24, postupný nákup do roku 2021 nebo 2023 0,95 až 1,24, výnosy celého norského fondu 1,04. Akcie lepší než zbytek jen o 3 až 4 body ročně 0,36 až 0,49. Jen 50 procent v akciích 0,90, jen 30 procent 0,36." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 507">
+<text x="10.0" y="19.0" text-anchor="start" fill="var(--text,#1b1a18)" font-size="14.2" font-weight="400">hlavní výpočet</text>
+<rect x="6.0" y="23.0" width="227.9" height="14.0" fill="var(--accent,#8c2f27)"/>
+<text x="240.9" y="35.0" text-anchor="start" fill="var(--text,#1b1a18)" font-size="14.2" font-weight="600">1,49</text>
+<text x="10.0" y="62.0" text-anchor="start" fill="var(--text,#1b1a18)" font-size="14.2" font-weight="400">druhý přepočet, jiný postup</text>
+<rect x="6.0" y="66.0" width="240.1" height="14.0" fill="var(--accent,#8c2f27)"/>
+<text x="253.1" y="78.0" text-anchor="start" fill="var(--text,#1b1a18)" font-size="14.2" font-weight="600">1,57</text>
+<text x="10.0" y="105.0" text-anchor="start" fill="var(--text,#1b1a18)" font-size="14.2" font-weight="400">index vyspělých zemí a dva fondy</text>
+<rect x="6.0" y="109.0" width="230.9" height="14.0" fill="var(--accent,#8c2f27)"/>
+<rect x="236.9" y="109.0" width="24.5" height="14.0" fill="var(--accent,#8c2f27)" opacity="0.4"/>
+<text x="268.4" y="121.0" text-anchor="start" fill="var(--text,#1b1a18)" font-size="14.2" font-weight="600">1,51 až 1,67</text>
+<text x="10.0" y="148.0" text-anchor="start" fill="var(--text,#1b1a18)" font-size="14.2" font-weight="400">akcie v poměru, jaký má ČNB</text>
+<rect x="6.0" y="152.0" width="201.9" height="14.0" fill="var(--accent,#8c2f27)"/>
+<text x="214.9" y="164.0" text-anchor="start" fill="var(--text,#1b1a18)" font-size="14.2" font-weight="600">1,32</text>
+<text x="10.0" y="191.0" text-anchor="start" fill="var(--text,#1b1a18)" font-size="14.2" font-weight="400">začátek až v lednu 2020</text>
+<rect x="6.0" y="195.0" width="195.8" height="14.0" fill="var(--accent,#8c2f27)"/>
+<text x="208.8" y="207.0" text-anchor="start" fill="var(--text,#1b1a18)" font-size="14.2" font-weight="600">1,28</text>
+<text x="10.0" y="234.0" text-anchor="start" fill="var(--text,#1b1a18)" font-size="14.2" font-weight="400">zisky se znovu neinvestují</text>
+<rect x="6.0" y="238.0" width="189.6" height="14.0" fill="var(--accent,#8c2f27)"/>
+<text x="202.6" y="250.0" text-anchor="start" fill="var(--text,#1b1a18)" font-size="14.2" font-weight="600">1,24</text>
+<text x="10.0" y="277.0" text-anchor="start" fill="var(--text,#1b1a18)" font-size="14.2" font-weight="400">postupný nákup do roku 2021 až 2023</text>
+<rect x="6.0" y="281.0" width="145.3" height="14.0" fill="var(--accent,#8c2f27)"/>
+<rect x="151.3" y="281.0" width="44.4" height="14.0" fill="var(--accent,#8c2f27)" opacity="0.4"/>
+<text x="202.6" y="293.0" text-anchor="start" fill="var(--text,#1b1a18)" font-size="14.2" font-weight="600">0,95 až 1,24</text>
+<text x="10.0" y="320.0" text-anchor="start" fill="var(--text,#1b1a18)" font-size="14.2" font-weight="400">výnosy celého norského fondu</text>
+<rect x="6.0" y="324.0" width="159.1" height="14.0" fill="var(--accent,#8c2f27)"/>
+<text x="172.1" y="336.0" text-anchor="start" fill="var(--text,#1b1a18)" font-size="14.2" font-weight="600">1,04</text>
+<text x="10.0" y="363.0" text-anchor="start" fill="var(--text,#1b1a18)" font-size="14.2" font-weight="400">akcie lepší jen o 3 až 4 body</text>
+<rect x="6.0" y="367.0" width="55.1" height="14.0" fill="var(--accent,#8c2f27)"/>
+<rect x="61.1" y="367.0" width="19.9" height="14.0" fill="var(--accent,#8c2f27)" opacity="0.4"/>
+<text x="87.9" y="379.0" text-anchor="start" fill="var(--text,#1b1a18)" font-size="14.2" font-weight="600">0,36 až 0,49</text>
+<text x="10.0" y="406.0" text-anchor="start" fill="var(--text,#1b1a18)" font-size="14.2" font-weight="400">jen 50 % v akciích</text>
+<rect x="6.0" y="410.0" width="137.6" height="14.0" fill="var(--muted,#6a6660)" opacity="0.55"/>
+<text x="150.6" y="422.0" text-anchor="start" fill="var(--text,#1b1a18)" font-size="14.2" font-weight="600">0,90</text>
+<text x="10.0" y="449.0" text-anchor="start" fill="var(--text,#1b1a18)" font-size="14.2" font-weight="400">jen 30 % v akciích</text>
+<rect x="6.0" y="453.0" width="55.1" height="14.0" fill="var(--muted,#6a6660)" opacity="0.55"/>
+<text x="68.1" y="465.0" text-anchor="start" fill="var(--text,#1b1a18)" font-size="14.2" font-weight="600">0,36</text>
+<line x1="6.0" y1="4.0" x2="6.0" y2="481.0" stroke="var(--muted,#6a6660)" stroke-width="1"/>
+<text x="6.0" y="500.0" text-anchor="start" fill="var(--muted,#6a6660)" font-size="13.2" font-weight="400">biliony korun navíc na konci roku 2025</text>
+</svg>
+<p class="zdroj">Zdroj: vlastní výpočet, 70 % v akciích, není-li uvedeno jinak. V řádku s 3 až 4 body vynášejí méně i akcie, které banka opravdu měla.</p></figure>
+<h3>3. Akcie dlouhodobě vynášejí víc než dluhopisy</h3>
+<p>Od roku 1900 vydělaly víc ve <a href="https://www.ubs.com/content/dam/assets/wm/static/cio/documents/giry2026-summary-public.pdf">všech 21 zemích</a>, kde máme souvislá data. Podíval jsem se taky na <a href="https://www.macrohistory.net/database/">výnosy 16 vyspělých zemí</a> od roku 1950. Směs se 70 % akcií vynesla víc než směs se 30 % v 50 z 67 pětiletých období a v 56 z 62 desetiletých. Akcie v těch datech vynášely skoro o pět bodů ročně víc než státní dluhopisy, od roku 1990 ale jen asi o jeden, protože dluhopisům dlouho pomáhal pokles úroků.</p>
+<p>Takový pokles úroků se hned tak nezopakuje. Do budoucna počítám s tím, že akcie vynesou o 3 až 4 procentní body ročně víc. Se třemi počítala i <a href="https://www.nbim.no/contentassets/fbfa72d3828149d9a2e15dd0c0d39af9/20161201-letter-to-mof-on-equity-share.pdf">norská centrální banka</a>, když v roce 2016 vládě radila zvednout podíl akcií v tamním fondu na 75 %.</p>
+<h3>4. Švýcarské centrální bance akcie vydělaly, dluhopisy prodělaly</h3>
+<p>Rezervy má ze stejného důvodu jako my, bránila posilování měny. <a href="https://www.snb.ch/public/asset/en/www-snb-ch/publications/communication/annual-report/annrep_2025_komplett/publications0_en/annrep_2025_komplett.en.pdf#page=99">Od roku 2005 do roku 2025</a> na dluhopisech prodělala 108 miliard franků a na akciích, kterých má kolem čtvrtiny, vydělala 184 miliard. A to frank dlouhodobě posiloval. Ukazuje to směr, sedmdesát procent v akciích švýcarská banka nemá.</p>
+<figure class="graf"><figcaption>Švýcarské rezervy 2005 až 2025, zisk a ztráta v miliardách franků</figcaption>
+<svg class="siroky" role="img" aria-label="Výnos rezerv švýcarské centrální banky od roku 2005 do roku 2025: akcie plus 184 miliard franků, dluhopisy minus 108 miliard franků." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 132">
+<rect x="8.0" y="34.0" width="260.4" height="26.0" fill="var(--muted,#6a6660)" opacity="0.6"/>
+<text x="274.4" y="52.0" text-anchor="start" fill="var(--text,#1b1a18)" font-size="14.7" font-weight="400">dluhopisy</text>
+<text x="16.0" y="52.0" text-anchor="start" fill="var(--surface,#fff)" font-size="15.5" font-weight="600">−108 mld.</text>
+<rect x="268.4" y="88.0" width="443.6" height="26.0" fill="var(--accent,#8c2f27)"/>
+<text x="262.4" y="106.0" text-anchor="end" fill="var(--text,#1b1a18)" font-size="14.7" font-weight="400">akcie</text>
+<text x="704.0" y="106.0" text-anchor="end" fill="var(--surface,#fff)" font-size="15.5" font-weight="600">+184 mld.</text>
+<line x1="268.4" y1="14.0" x2="268.4" y2="126.0" stroke="var(--muted,#6a6660)" stroke-width="1"/>
+</svg>
+<svg class="uzky" role="img" aria-label="Výnos rezerv švýcarské centrální banky od roku 2005 do roku 2025: akcie plus 184 miliard franků, dluhopisy minus 108 miliard franků." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 122">
+<rect x="8.0" y="34.0" width="127.2" height="26.0" fill="var(--muted,#6a6660)" opacity="0.6"/>
+<text x="141.2" y="52.0" text-anchor="start" fill="var(--text,#1b1a18)" font-size="14.2" font-weight="400">dluhopisy</text>
+<text x="16.0" y="52.0" text-anchor="start" fill="var(--surface,#fff)" font-size="15.0" font-weight="600">−108 mld.</text>
+<rect x="135.2" y="88.0" width="216.8" height="26.0" fill="var(--accent,#8c2f27)"/>
+<text x="129.2" y="106.0" text-anchor="end" fill="var(--text,#1b1a18)" font-size="14.2" font-weight="400">akcie</text>
+<text x="344.0" y="106.0" text-anchor="end" fill="var(--surface,#fff)" font-size="15.0" font-weight="600">+184 mld.</text>
+<line x1="135.2" y1="14.0" x2="135.2" y2="116.0" stroke="var(--muted,#6a6660)" stroke-width="1"/>
+</svg>
+<p class="zdroj">Zdroj: Švýcarská národní banka, výroční zpráva 2025, s. 97.</p></figure>
+<p>Akcií přibývá i jinde. Izrael <a href="https://boi.org.il/media/q3xdpgkb/forex-report-2025-eng-002.pdf">v roce 2025 posunul strop</a> pro akcie a rizikovější dluhopisy z 27 na 35 % rezerv, protože výnos má dlouhodobě zaplatit náklady na jejich držení. Singapur nechal přebytečné rezervy investovat <a href="https://www.bis.org/review/r190313b.htm">státnímu fondu</a>, ten má v akciích přes polovinu.</p>
+<h3>5. Držet rezervy něco stojí</h3>
+<p>Eura banka koupila za nové koruny. Ty u ní dnes mají uložené komerční banky a ona jim za ně platí úrok, v roce 2025 to bylo <a href="https://www.cnb.cz/export/sites/cnb/cs/o_cnb/.galleries/hospodareni/download/cnb_vysledky_hospodareni_2025.pdf">100 miliard korun</a>. Dokud rezervy drží, platí ho stejně, ať proti němu leží dluhopisy, nebo akcie. Držet se jen nejbezpečnějších dluhopisů přitom není východisko. Kdyby banka měla jen krátkodobé vládní dluhopisy, uvrhlo by ji to podle <a href="https://www.cnb.cz/cs/verejnost/servis-pro-media/autorske-clanky-rozhovory-s-predstaviteli-cnb/Jan-Kubicek-Podil-akciove-slozky-v-devizovych-rezervach-poroste.-Zvysi-se-vyznam-americkeho-trhu">Jana Kubíčka</a> „na neudržitelnou trajektorii“.</p>
+<h3>6. Národní banka má čas</h3>
+<p>Kdo si na akcie půjčí a trh spadne, často musí prodat v nejhorší chvíli. Národní banka dluží koruny, které sama vydává, a samotný pád burzy ji k prodeji nedonutí. Když nebude muset zároveň bránit korunu, může počkat, až se trh vrátí, i kdyby to trvalo přes deset let jako po roce 2001.</p>
 
-<h2>Co když počítám jinak</h2>
-<div class="tab uzka"><table>
-<caption>O&nbsp;kolik bilionů korun by banka měla na konci roku 2025 víc, 70&nbsp;% v&nbsp;akciích</caption>
-<tbody>
-<tr><th scope="row">Hlavní výpočet<small>světový index MSCI ACWI, nákup hned v&nbsp;říjnu 2019</small></th><td>1,49</td></tr>
-<tr><th scope="row">Druhý přepočet<small>jiný postup a&nbsp;jiné vstupy, akcie se kupují jen za dluhopisy, které banka opravdu měla</small></th><td>1,57</td></tr>
-<tr><th scope="row">Jiné indexy<small>MSCI World a&nbsp;dva běžné fondy, které světové akcie kopírují</small></th><td>1,51&nbsp;až&nbsp;1,67</td></tr>
-<tr><th scope="row">Skladba akcií jako ČNB<small>víc Evropy, méně Ameriky</small></th><td>1,32</td></tr>
-<tr><th scope="row">Začátek až v&nbsp;lednu 2020<small>bez posledního čtvrtletí roku 2019</small></th><td>1,28</td></tr>
-<tr><th scope="row">Postupný nákup<small>v&nbsp;hlavním výpočtu ve třech krocích do roku 2021, ve druhém přepočtu až do ledna 2023</small></th><td>0,95&nbsp;až&nbsp;1,24</td></tr>
-<tr><th scope="row">Bez dalšího investování zisků<small>zisky navíc leží stranou a&nbsp;nic nevynášejí</small></th><td>1,24</td></tr>
-<tr><th scope="row">Norské výnosy<small>celé rezervy vydělávají od roku 2020 přesně to, co norský státní fond</small></th><td>1,04</td></tr>
-</tbody></table></div>
-<p>U&nbsp;postupného nákupu ve druhém přepočtu by po zaplacení staré ztráty zbylo asi 600 miliard, ne bilion. A&nbsp;takhle záleží na podílu akcií:</p>
-<div class="tab uzka"><table>
-<caption>Hlavní výpočet, o&nbsp;kolik bilionů korun víc na konci roku 2025</caption>
-<tbody>
-<tr><th scope="row">30&nbsp;% v&nbsp;akciích</th><td>0,36</td></tr>
-<tr><th scope="row">50&nbsp;% v&nbsp;akciích</th><td>0,90</td></tr>
-<tr><th scope="row">60&nbsp;% v&nbsp;akciích</th><td>1,19</td></tr>
-<tr><th scope="row">70&nbsp;% v&nbsp;akciích</th><td>1,49</td></tr>
-</tbody></table></div>
-
-<h2>Co výpočet neříká</h2>
+<h2 id="slabiny">Co proti tomu opravdu mluví</h2>
 <ul>
-<li><strong>Je to minulost, ne slib.</strong> Světové akcie vydělaly od října 2019 do konce roku 2025 v&nbsp;korunách 10,6&nbsp;% ročně, celé rezervy banky 1,7&nbsp;%. Tak dobré roky jsem nečekal a&nbsp;dopředu je nečekám. Když se podíl akcií zvedne z&nbsp;dnešních 30 na 70&nbsp;%, počítám v&nbsp;průměru asi s&nbsp;50 miliardami ročně navíc (47 až 62, pokud akcie vynesou o&nbsp;3 až 4 procentní body víc než zbytek).</li>
-<li><strong>Přijdou i&nbsp;zlé roky.</strong> V&nbsp;roce 2008 spadly světové akcie v&nbsp;korunách o&nbsp;38,5&nbsp;%. Kdyby bylo v&nbsp;akciích 70&nbsp;% dnešních rezerv, znamenal by takový rok ztrátu asi bilion korun.</li>
-<li><strong>Rok 2022 by byl horší.</strong> Banka prodělala 412 miliard, se 70&nbsp;% v&nbsp;akciích by to bylo 655 až 698.</li>
-<li><strong>Na obranu koruny musí něco zbýt.</strong> V&nbsp;roce 2022 na ni banka prodala 25,5 miliardy eur. Ve výpočtu měla na konci roku 2021 mimo akcie asi 48 miliard eur, část z&nbsp;toho ale v&nbsp;jiných měnách, ve zlatě a&nbsp;v&nbsp;dluhopisech.</li>
-<li><strong>Zisk se nedá hned utratit.</strong> Nejdřív zaplatí starou ztrátu, část si banka může nechat ve fondech a&nbsp;zbytek podle zákona odvádí do státního rozpočtu.</li>
+<li><strong>Vyšší výnos není zadarmo.</strong> Je to odměna za riziko, které nakonec nesou daňoví poplatníci. Ekonomka <a href="https://mitsloan.mit.edu/sites/default/files/inline-files/GovInvestmentsPetersont_vF.pdf">Deborah Lucas z MIT</a> to říká tvrdě. Nakoupit na dluh riziková aktiva stát samo o sobě neobohatí a skoro totéž podle ní platí, když se už existující majetek přesune do rizikovějšího. Podle mě si to riziko centrální banka může dovolit spíš než skoro kdokoli jiný, protože může čekat. Dokázat to neumím, je to můj úsudek.</li>
+<li><strong>Rok jako 2008 by na akciích ubral asi bilion.</strong> S dnešními třiceti procenty by to bylo asi 410 miliard. Rozdíl, zhruba 560 miliard, odpovídá asi jedenácti letům průměrného přínosu. V těch 3 až 4 bodech už takové roky započtené jsou, jen nikdo neví, kdy přijdou.</li>
+<li><strong>Polštář je potřeba velký a zatím není žádný.</strong> Na konci roku 2025 banka dlužila o 344 miliard víc, než měla. <a href="https://www.ecb.europa.eu/press/other-publications/convergence/pdf/ecb.cr202606~30e75ae1c2.en.pdf#page=30">Evropská centrální banka</a> chce, aby stát kapitál doplnil, když je banka v mínusu dlouho. ČNB <a href="https://mf.gov.cz/assets/attachments/2026-03-31_Czech-Republic-2026-Article-IV-Consultation-Press-Release-and-Staff-Report.pdf#page=78">odpovídá</a>, že se záporným kapitálem funguje řadu let a neškodí jí to. S mnohem hlubší ztrátou ale zkušenost nemá. V září 2026 jsem mluvil o polštáři 300 až 500 miliard. Ztrátu z roku, jako byl 2008, by pokryl nanejvýš z poloviny.</li>
+<li><strong>Tak dobré roky se nemusí opakovat.</strong> Přes bilion z toho bilionu a půl udělalo to, že akcie od roku 2019 vynesly mnohem víc, než je obvyklé.</li>
+<li><strong>Sedmdesátka je volba.</strong> Že má být akcií víc než dnes, se hájí snadno, přesné číslo žádný vzorec neurčí. Centrální banku se sedmdesáti procenty neznám, švýcarská má 28 %. Švýcaři <a href="https://www.snb.ch/en/publications/communication/speeches/2017/ref_20170323_amr">upozorňují</a>, že s podílem akcií rychle roste kolísání a že si jich díky silnému franku můžou dovolit víc než většina ostatních. I padesát procent by přineslo polovinu toho, co čekám od sedmdesáti.</li>
+<li><strong>Na delší dluhopisy by skoro nezbylo.</strong> Když bude 70 % v akciích, pětina po ruce a 7 % ve zlatě, zbydou na ně asi čtyři procenta. V krizi, kdy dluhopisy často zdražují, by tedy pád tlumily míň než dnes.</li>
+<li><strong>Existuje i jiná cesta, rezervy prodat.</strong> Doporučuje to <a href="https://mf.gov.cz/assets/attachments/2026-03-31_Czech-Republic-2026-Article-IV-Consultation-Press-Release-and-Staff-Report.pdf#page=25">Mezinárodní měnový fond</a>, pomalu a s předem oznámeným plánem. Klesly by i úroky, které banka platí. ČNB to v nejisté době odmítá. Dokud je drží, mají podle mě vydělávat.</li>
 </ul>
-<p>Banka mezitím zvedla podíl akcií z&nbsp;10 na 30&nbsp;% a&nbsp;za to si zaslouží pochvalu. Mluvím o&nbsp;penězích státu, není to rada, kam investovat vlastní úspory.</p>
-
-<h2>Data a&nbsp;skript</h2>
-<ul class="stah">
-<li><a href="rezervy-vypocet.zip" download><strong>Stáhnout všechno (ZIP, 11 kB)</strong></a></li>
-<li><a href="vypocet/vypocet.py">vypocet.py</a>, <a href="vypocet/CTIMNE.txt">popis dat a&nbsp;zdrojů</a>, <a href="vypocet/vysledky.txt">co má vyjít</a></li>
-<li>Data: <a href="vypocet/data/cnb_rocni.csv">rezervy a&nbsp;výsledky ČNB</a>, <a href="vypocet/data/kurzy_cnb.csv">kurzy</a>, <a href="vypocet/data/vynosy_akcii.csv">výnosy akcií</a>, <a href="vypocet/data/druhy_prepocet.csv">vstupy druhého přepočtu</a></li>
-</ul>
-<p>Rozbalte a&nbsp;spusťte <code>python vypocet.py</code>. Stačí samotný Python, bez dalších balíčků a&nbsp;bez internetu. Jiný podíl akcií zkusíte třeba příkazem <code>python vypocet.py --podil 50</code>.</p>
-<p>Něco jsem musel odhadnout, hlavně poslední čtvrtletí roku 2019, pro které banka podrobné údaje nezveřejnila. Všechny odhady jsou vypsané v&nbsp;popisu dat.</p>
 
 <h2 id="namitky">Co lidé namítají</h2>
+
+<h3>Riziko</h3>
 <div class="nam">
-<details id="n-zadne-uspory-to-nejsou-banka-je" open>
-<summary>„Žádné úspory to nejsou. Banka je má na dluh, platí z&nbsp;něj úrok a&nbsp;vy s&nbsp;ním chcete na burzu.“</summary>
-<p>ČNB ta eura kdysi opravdu zaplatila novými korunami. Velkou část z&nbsp;nich u&nbsp;ní dnes mají uloženou komerční banky a&nbsp;v&nbsp;roce 2025 jim za ně zaplatila na úrocích <a href="https://www.cnb.cz/export/sites/cnb/cs/o_cnb/.galleries/hospodareni/download/cnb_vysledky_hospodareni_2025.pdf#page=6">100&nbsp;miliard</a>, v&nbsp;průměru asi 3,7&nbsp;%. Tenhle účet je ale stejný, ať proti němu leží dluhopisy, nebo akcie, a&nbsp;akcie mají dlouhodobě blíž k&nbsp;tomu, aby na něj vydělaly. Platí se za to zlými roky a&nbsp;ty národní banka přečká snáz než kdokoli jiný, protože ji ztráta v&nbsp;účetnictví nenutí akcie prodat.</p>
-<p class="kotva"><a href="#n-zadne-uspory-to-nejsou-banka-je">Odkaz na tuto otázku</a></p>
-</details>
 <details id="n-v-krizi-kdy-rezervy-potrebujete-akcie" open>
-<summary>„V krizi, kdy rezervy potřebujete, akcie spadnou.“</summary>
-<p>Spadnou, a&nbsp;proto bych nesahal na pětinu, kterou si banka nechává po ruce. Když v&nbsp;roce 2022 bránila korunu, brala jen z&nbsp;téhle pohotové části. Prodala tehdy <a href="https://www.cnb.cz/export/sites/cnb/cs/o_cnb/.galleries/hospodareni/vyrocni_zpravy/download/vyrocni_zprava_2022.pdf#page=29">asi 25,5&nbsp;miliardy eur</a>, dnes má po ruce majetek za <a href="https://www.cnb.cz/cs/financni-trhy/devizovy-trh/ctvrtletni-informace-o-devizovych-rezervach-cnb/Informace-o-devizovych-rezervach-stav-k30.-9.-2026/">28&nbsp;miliard</a>. V&nbsp;nejhorší krizi by přišly na řadu i&nbsp;akcie, a&nbsp;to se ztrátou.</p>
+<summary>„V krizi, kdy rezervy potřebujete, akcie spadnou.“</summary>
+<p>Spadnou, a proto bych nesahal na pětinu, kterou si banka nechává po ruce. Když v roce 2022 bránila korunu, brala jen z téhle pohotové části. Prodala tehdy asi <a href="https://www.cnb.cz/export/sites/cnb/cs/menova-politika/.galleries/zpravy-o-vyvoji-platebni-bilance/zprava_o_vyvoji_platebni_bilance_2022.pdf">25,5 miliardy eur</a>, dnes má po ruce majetek za <a href="https://www.cnb.cz/cs/financni-trhy/devizovy-trh/ctvrtletni-informace-o-devizovych-rezervach-cnb/Informace-o-devizovych-rezervach-stav-k30.-9.-2026/">28 miliard</a>. Stejně velká obrana by z něj skoro všechno spotřebovala. Doplnit by ho šlo ze zbylých dluhopisů a zlata, dohromady asi z 16 miliard eur, a v nejhorší krizi by přišly na řadu i akcie, a to se ztrátou.</p>
 <p class="kotva"><a href="#n-v-krizi-kdy-rezervy-potrebujete-akcie">Odkaz na tuto otázku</a></p>
-</details>
-<details id="n-sedmdesat-procent-v-akciich-nema-zadna">
-<summary>„Sedmdesát procent v&nbsp;akciích nemá žádná centrální banka na světě.“</summary>
-<p>O&nbsp;žádné se sedmdesáti nevím. <a href="https://www.snb.ch/en/the-snb/mandates-goals/investment-assets/reserves-bonds">Švýcarská</a> má v&nbsp;akciích 28&nbsp;%, naše skoro třicet a&nbsp;patří jí za to pochvala. Rozhodující je pro mě to, k&nbsp;čemu ty peníze jsou: čtyři pětiny rezerv mají podle samotné ČNB <a href="https://www.cnb.cz/cs/financni-trhy/devizovy-trh/ctvrtletni-informace-o-devizovych-rezervach-cnb/">„využít delšího investičního horizontu a&nbsp;dosáhnout vyššího výnosu“</a>. Stejně by se dal popsat i&nbsp;státní fond v&nbsp;Norsku, a&nbsp;ten má v&nbsp;akciích <a href="https://www.nbim.no/en/news-and-insights/the-press/press-releases/2026/negative-return-in-the-third-quarter/">72&nbsp;%</a>.</p>
-<p class="kotva"><a href="#n-sedmdesat-procent-v-akciich-nema-zadna">Odkaz na tuto otázku</a></p>
-</details>
-<details id="n-politici-ty-penize-rozhazeji-a-banka">
-<summary>„Politici ty peníze rozházejí a&nbsp;banka přijde o&nbsp;nezávislost.“</summary>
-<p>Tohohle se bojím nejvíc. Podle <a href="https://www.zakonyprolidi.cz/cs/1993-6">zákona</a> si banka ze zisku doplní fondy, pokryje další rozpočtované výdaje a&nbsp;zbytek odvede státu, takže zakázané financování vlády to není. Kolik si smí nechat, ale zákon neříká, a&nbsp;vláda by na ni tlačila každý rok znovu. Pravidlo proto musí být na světě dřív než peníze: nejdřív stará ztráta, potom polštář na zlé roky a&nbsp;státu pak každý rok nejvýš předem dané procento z&nbsp;průměrné hodnoty rezerv za několik let, a&nbsp;jen ze zisku. Polštář musí být velký, protože rok jako 2008 by při sedmdesáti procentech v&nbsp;akciích ubral z&nbsp;rezerv asi bilion. Strop má i&nbsp;švýcarská centrální banka, do roku 2030 smí poslat vládě a&nbsp;kantonům <a href="https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261001">nejvýš šest miliard franků ročně</a>.</p>
-<p class="kotva"><a href="#n-politici-ty-penize-rozhazeji-a-banka">Odkaz na tuto otázku</a></p>
-</details>
-<details id="n-bilion-se-neda-utratit-bud-vyleti">
-<summary>„Bilion se nedá utratit. Buď vyletí inflace, nebo koruna.“</summary>
-<p>Naráz opravdu ne. Stát by ale dostával jen zisk, který bance zbude, a&nbsp;po kouskách. Těch padesát miliard korun ročně navíc, se kterými počítám do budoucna, jsou asi dvě miliardy eur, a&nbsp;banka jich jen v&nbsp;červenci 2022 prodala <a href="https://www.cnb.cz/cs/financni-trhy/devizovy-trh/devizove-obchody-cnb/">skoro deset</a>. Navíc může eura prodávat ve chvíli, kdy stát koruny utrácí, a&nbsp;tím je zase stahovat z&nbsp;oběhu. Kdyby ceny přesto začaly ujíždět, musí dálnice počkat.</p>
-<p class="kotva"><a href="#n-bilion-se-neda-utratit-bud-vyleti">Odkaz na tuto otázku</a></p>
 </details>
 <details id="n-az-banka-prodela-stovky-miliard-zaplatime">
 <summary>„Až banka prodělá stovky miliard, zaplatíme to my.“</summary>
-<p>Zaplatíme, i&nbsp;když složenka nikomu nepřijde: dokud banka <a href="https://www.cnb.cz/export/sites/cnb/cs/o_cnb/.galleries/hospodareni/download/cnb_vysledky_hospodareni_2025.pdf#page=21">splácí starou ztrátu</a>, do rozpočtu od ní nic nejde. To ale platí i&nbsp;dnes. V&nbsp;roce 2022 prodělala <a href="https://www.cnb.cz/export/sites/cnb/cs/o_cnb/.galleries/hospodareni/download/cnb_vysledky_hospodareni_2025.pdf#page=20">412&nbsp;miliard</a> a&nbsp;akcie tehdy tvořily <a href="https://www.cnb.cz/export/sites/cnb/cs/o_cnb/.galleries/hospodareni/vyrocni_zpravy/download/vyrocni_zprava_2022.pdf#page=29">jen asi šestinu rezerv</a>. Se sedmdesáti procenty by ten rok byl horší, ale roky kolem něj o&nbsp;tolik lepší, že by dnes žádnou starou ztrátu neměla. Inflaci finanční slabost centrální banky podle dat znatelně nezvedá, s&nbsp;Mojmírem Hamplem jsme na to prošli <a href="https://meta-analysis.cz/cbequity/">176 odhadů</a>. <a href="https://www.piie.com/blogs/realtime-economics/2025/how-much-money-have-central-banks-really-lost">Jiní ekonomové</a> vidí opatrné náznaky, že hodně hluboká ztráta vadit může, a&nbsp;proto chci nejdřív polštář.</p>
+<p>Zaplatíme, i když složenka nikomu nepřijde. Dokud banka <a href="https://www.cnb.cz/export/sites/cnb/cs/o_cnb/.galleries/hospodareni/download/cnb_vysledky_hospodareni_2025.pdf#page=21">splácí starou ztrátu</a>, do rozpočtu od ní nic nejde. To ale platí i dnes. V roce 2022 prodělala <a href="https://www.cnb.cz/export/sites/cnb/cs/o_cnb/.galleries/hospodareni/download/cnb_vysledky_hospodareni_2025.pdf#page=20">412 miliard</a> a akcie tehdy tvořily <a href="https://www.cnb.cz/export/sites/cnb/cs/o_cnb/.galleries/hospodareni/vyrocni_zpravy/download/vyrocni_zprava_2022.pdf#page=29">jen asi šestinu rezerv</a>. Se sedmdesáti procenty by ten rok byl horší, ale roky kolem něj o tolik lepší, že by ke konci roku 2025 žádnou starou ztrátu neměla. S Mojmírem Hamplem jsme prošli <a href="https://meta-analysis.cz/cbequity/">176 odhadů</a> z devíti studií a výraznou souvislost mezi slabšími financemi centrální banky a vyšší inflací jsme nenašli. <a href="https://www.piie.com/blogs/realtime-economics/2025/how-much-money-have-central-banks-really-lost">Jiní ekonomové</a> vidí opatrné náznaky, že hodně hluboká ztráta vadit může. Proto má mít polštář přednost před výplatami státu.</p>
 <p class="kotva"><a href="#n-az-banka-prodela-stovky-miliard-zaplatime">Odkaz na tuto otázku</a></p>
-</details>
-<details id="n-nejsme-norsko-nemame-ropu">
-<summary>„Nejsme Norsko, nemáme ropu.“</summary>
-<p>Singapur ji taky nemá. Jeho centrální banka <a href="https://www.bis.org/review/r190313b.htm">nakupovala cizí měny</a>, aby místní dolar moc neposílil, a&nbsp;co nepotřebovala, investuje státní fond, dnes z&nbsp;<a href="https://www.gic.com.sg/uploads/2026/07/GIC_AR_2025-26_PRINT.pdf">56&nbsp;% v&nbsp;akciích</a>. Kus singapurských rezerv vznikl i&nbsp;z&nbsp;rozpočtových přebytků, které my nemáme, a&nbsp;Singapurci si navíc nechávají větší zásobu, podle tamní centrální banky <a href="https://www.mas.gov.sg/news/media-releases/2019/mas-transfers-s%2445-billion-to-the-government-for-long-term-investment">aspoň za 65&nbsp;% HDP</a>, kdežto naše rezervy jsou všechny dohromady asi za 43&nbsp;%. Podle jejich měřítka by na akcie nezbylo nic. ČNB si ale na obranu koruny nechává pětinu a&nbsp;zbytek má i&nbsp;podle ní vydělávat.</p>
-<p class="kotva"><a href="#n-nejsme-norsko-nemame-ropu">Odkaz na tuto otázku</a></p>
-</details>
-<details id="n-po-bitve-je-kazdy-general">
-<summary>„Po bitvě je každý generál.“</summary>
-<p>Víc akcií jsem v&nbsp;Hospodářských novinách navrhoval <a href="https://meta-analysis.cz/komentare/hn-sto-miliard-rocne/">11. září 2019</a>, výpočet začíná o&nbsp;tři týdny později. Sedmdesát procent je můj dnešní návrh, v&nbsp;článku přesný podíl není. Že akcie porostou takhle rychle, jsem netušil a&nbsp;do budoucna počítám s&nbsp;menším náskokem. Dlouhá data ale byla známá i&nbsp;tehdy: od roku 1900 vydělaly akcie víc než dluhopisy <a href="https://www.ubs.com/content/dam/assets/wm/static/cio/documents/giry2026-summary-public.pdf#page=7">ve všech 21 zemích</a>, kde máme souvislou řadu.</p>
-<p class="kotva"><a href="#n-po-bitve-je-kazdy-general">Odkaz na tuto otázku</a></p>
 </details>
 <details id="n-akcie-jsou-ted-predrazene-koupite-je">
 <summary>„Akcie jsou teď předražené. Koupíte je na vrcholu.“</summary>
-<p>Kupoval bych je po kouskách několik let, stejně jako to dělala ČNB, když šla z&nbsp;desetiny na třicet procent. Záruka to není: kdo koupil světové akcie na vrcholu v&nbsp;lednu 2001, čekal v&nbsp;korunách na svoje peníze do června 2014. Ve výpočtu vychází i&nbsp;s&nbsp;postupným nákupem zhruba bilion navíc. Že v&nbsp;indexu hodně váží Amerika a&nbsp;pár technologických firem, je pravda, index se ale mění s&nbsp;tím, jak jedny firmy upadají a&nbsp;jiné rostou.</p>
+<p>Kupoval bych je po kouskách několik let, stejně jako to dělala ČNB, když šla z desetiny na třicet procent. Záruka to není. Kdo koupil světové akcie na konci ledna 2001, čekal v korunách na svoje peníze do června 2014. Ve výpočtu vychází i s postupným nákupem zhruba bilion navíc. Že v indexu hodně váží Amerika a pár technologických firem, je pravda, index se ale mění s tím, jak jedny firmy upadají a jiné rostou.</p>
 <p class="kotva"><a href="#n-akcie-jsou-ted-predrazene-koupite-je">Odkaz na tuto otázku</a></p>
 </details>
-<details id="n-koruna-posili-a-z-vynosu-nic">
-<summary>„Koruna posílí a&nbsp;z&nbsp;výnosu nic nezbude.“</summary>
-<p>V&nbsp;roce 2025 to tak skoro dopadlo: rezervy vydělaly <a href="https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/Rok-2025-inflace-u-cile-a-rekordni-vynos-z-devizovych-rezerv/">253&nbsp;miliard</a>, a&nbsp;když se započte silnější koruna, zbyl z&nbsp;toho výnos 0,8&nbsp;%. Kurz ale ubírá z&nbsp;dluhopisů stejně jako z&nbsp;akcií. Výpočet je celý v&nbsp;korunách, takže posílení z&nbsp;minulých let v&nbsp;něm je.</p>
-<p class="kotva"><a href="#n-koruna-posili-a-z-vynosu-nic">Odkaz na tuto otázku</a></p>
+<details id="n-zadne-uspory-to-nejsou-banka-je">
+<summary>„Žádné úspory to nejsou. Banka je má na dluh, platí z něj úrok a vy s ním chcete na burzu.“</summary>
+<p>ČNB ta eura kdysi opravdu zaplatila novými korunami. Velkou část z nich u ní dnes mají uloženou komerční banky a v roce 2025 jim za ně zaplatila na úrocích <a href="https://www.cnb.cz/export/sites/cnb/cs/o_cnb/.galleries/hospodareni/download/cnb_vysledky_hospodareni_2025.pdf#page=6">100 miliard</a>, v průměru asi 3,7 %. Tenhle účet je ale stejný, ať proti němu leží dluhopisy, nebo akcie, a akcie mají dlouhodobě blíž k tomu, aby na něj vydělaly. Platí se za to zlými roky a ty národní banka přečká snáz než skoro kdokoli jiný, protože ji ztráta v účetnictví nenutí akcie prodat.</p>
+<p class="kotva"><a href="#n-zadne-uspory-to-nejsou-banka-je">Odkaz na tuto otázku</a></p>
 </details>
-<details id="n-meli-jsme-koupit-zlato-to-vydelalo">
-<summary>„Měli jsme koupit zlato, to vydělalo víc.“</summary>
-<p>Od podzimu 2019 ano. Unce tehdy stála <a href="https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q3-2019">necelých 1&nbsp;500&nbsp;dolarů</a>, na konci roku 2025 už <a href="https://www.gold.org/goldhub/research/gold-market-commentary-december-2025">4&nbsp;368</a>. V&nbsp;korunách je to asi dvaapůlkrát tolik, zatímco světové akcie přidaly necelých 90&nbsp;%. Za delší dobu to vypadá jinak: od roku 1900 vyneslo zlato po odečtení inflace <a href="https://www.ubs.com/content/dam/assets/wm/static/cio/documents/giry2026-summary-public.pdf#page=10">1,3&nbsp;% ročně</a>, americké akcie 6,6&nbsp;%.</p>
-<p class="kotva"><a href="#n-meli-jsme-koupit-zlato-to-vydelalo">Odkaz na tuto otázku</a></p>
+<details id="n-nechte-dluhopisy">
+<summary>„Dluhopisy jsou jistota.“</summary>
+<p>V roce 2022 na nich banka <a href="https://www.cnb.cz/export/sites/cnb/cs/o_cnb/.galleries/hospodareni/download/cnb_vysledky_hospodareni_2022.pdf#page=12">prodělala 151 miliard</a>, a to ještě bez vlivu kurzu. Z roku na rok kolísají míň než akcie, to je pravda. Na delší dobu se rozdíl zmenšuje. V <a href="https://www.macrohistory.net/database/">datech 16 vyspělých zemí</a> od roku 1950 skončilo po deseti letech v mínusu po odečtení inflace 10 z 62 období, když bylo v akciích 30 %, a 7, když jich bylo 70 %. Neplatí to vždycky. V letech 2000 až 2009 vydělala směs se 70 % akcií jen 8 %, opatrnější 34 %. Je to můj výpočet, období se překrývají a krach roku 1929 v nich není.</p>
+<p class="kotva"><a href="#n-nechte-dluhopisy">Odkaz na tuto otázku</a></p>
+</details>
+</div>
+<h3>Politika a peníze</h3>
+<div class="nam">
+<details id="n-politici-ty-penize-rozhazeji-a-banka">
+<summary>„Politici ty peníze rozházejí a banka přijde o nezávislost.“</summary>
+<p>Tohohle se bojím nejvíc. Podle <a href="https://www.zakonyprolidi.cz/cs/1993-6">zákona</a> si banka ze zisku doplní fondy, pokryje další rozpočtované výdaje a zbytek odvede státu. Není to tedy tisk peněz pro vládu, který má banka zakázaný. Kolik si smí nechat, ale zákon neříká, a vláda by na ni tlačila každý rok znovu. Pravidlo proto musí být na světě dřív než peníze. Nejdřív stará ztráta, potom polštář na zlé roky a státu pak každý rok nejvýš předem dané procento z průměrné hodnoty rezerv za několik let, a jen ze zisku. Samotné zdražení akcií, které banka ještě neprodala, by se k odvodu <a href="https://www.ecb.europa.eu/press/other-publications/convergence/pdf/ecb.cr202606~30e75ae1c2.en.pdf#page=36">nařizovat nemělo</a>, říká Evropská centrální banka. Na podíl akcií stačí rozhodnutí bankovní rady. Aby strop pro stát platil i za příštích rad a vlád, musel by nejspíš být v zákoně. Strop má i švýcarská centrální banka, do roku 2030 smí poslat vládě a kantonům <a href="https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261001">nejvýš šest miliard franků ročně</a>.</p>
+<p class="kotva"><a href="#n-politici-ty-penize-rozhazeji-a-banka">Odkaz na tuto otázku</a></p>
+</details>
+<details id="n-hlidat-ceny">
+<summary>„Národní banka má hlídat ceny, ne vydělávat.“</summary>
+<p>Má a nic na tom neměním. Kdyby kvůli cenám potřebovala prodat víc než pětinu, kterou má po ruce, má to přednost před výnosem. Zákon jí ale zároveň <a href="https://www.zakonyprolidi.cz/cs/1993-6">ukládá</a>, aby se o rezervy starala s odbornou péčí, a čtyři pětiny si sama vyčlenila na to, aby <a href="https://www.cnb.cz/cs/financni-trhy/devizovy-trh/ctvrtletni-informace-o-devizovych-rezervach-cnb/">dlouhodobě vynášely</a>. O téhle části mluvím.</p>
+<p class="kotva"><a href="#n-hlidat-ceny">Odkaz na tuto otázku</a></p>
+</details>
+<details id="n-kdy-prvni-koruna">
+<summary>„Kdy z toho stát uvidí první korunu?“</summary>
+<p>Hned ne. Nejdřív se musí zaplatit stará ztráta, v březnu 2026 to bylo <a href="https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/Rok-2025-inflace-u-cile-a-rekordni-vynos-z-devizovych-rezerv">255 miliard</a>, a potom vznikne polštář ve stovkách miliard. Podle toho, jaké roky přijdou, to může trvat pár let, ale taky víc než deset. Do příštího rozpočtu se s těmi penězi počítat nedá.</p>
+<p class="kotva"><a href="#n-kdy-prvni-koruna">Odkaz na tuto otázku</a></p>
+</details>
+<details id="n-bilion-se-neda-utratit-bud-vyleti">
+<summary>„Bilion se nedá utratit. Buď vyletí inflace, nebo koruna.“</summary>
+<p>Naráz opravdu ne, a celý taky ne. Několik set miliard by šlo nejdřív do polštáře. Stát by pak dostával jen zisk, který bance zbude, a po kouskách. Těch padesát miliard korun ročně navíc, se kterými počítám do budoucna, jsou asi dvě miliardy eur, a banka jich jen v červenci 2022 prodala <a href="https://www.cnb.cz/cs/financni-trhy/devizovy-trh/devizove-obchody-cnb/">skoro deset</a>. Navíc může eura prodávat ve chvíli, kdy stát koruny utrácí, a tím je zase stahovat z oběhu. Kdyby ceny přesto začaly ujíždět, musí banka zvednout úroky nebo prodat víc eur. Stálé ceny mají přednost před dálnicemi.</p>
+<p class="kotva"><a href="#n-bilion-se-neda-utratit-bud-vyleti">Odkaz na tuto otázku</a></p>
+</details>
+<details id="n-proc-to-nedela-stat">
+<summary>„Když je to tak dobrý obchod, ať si půjčí a investuje stát.“</summary>
+<p>Stát by si na to musel vydat nový dluh, kdežto rezervy už existují a koruny, za které je banka koupila, jsou dávno venku. Zbývá rozhodnout, v čem je držet, a i dnešní směs dluhopisů, akcií a zlata je sázka. Riziko tím nezmizí. Banka ho ale podle mě přečká snáz než vláda, která musí každý rok sestavit rozpočet a každé čtyři roky vyhrát volby.</p>
+<p class="kotva"><a href="#n-proc-to-nedela-stat">Odkaz na tuto otázku</a></p>
+</details>
+<details id="n-proc-ne-doma">
+<summary>„Proč v cizině? Ať banka investuje doma.“</summary>
+<p>Rezervy musí být v cizích měnách, jinak by to nebyly rezervy. Kdyby banka chtěla kupovat české akcie nebo platit stavby, musela by eura nejdřív prodat za koruny, a tím by koruna posílila. České firmy navíc tvoří jen nepatrný kousek světového trhu a při sázce na jednu zemi hrozí větší ztráta než u celého světa.</p>
+<p class="kotva"><a href="#n-proc-ne-doma">Odkaz na tuto otázku</a></p>
 </details>
 <details id="n-stat-nema-vlastnit-soukrome-firmy">
 <summary>„Stát nemá vlastnit soukromé firmy.“</summary>
 <p>Nechci, aby úředník vybíral, které firmy se mu líbí. ČNB to nedělá ani dnes, jen <a href="https://www.cnb.cz/export/sites/cnb/cs/o_cnb/.galleries/hospodareni/download/cnb_vysledky_hospodareni_2025.pdf#page=7">kopíruje burzovní indexy</a>. Sedmdesát procent rezerv by navíc bylo necelé promile <a href="https://www.sifma.org/research/statistics/fact-book">světových akcií</a>.</p>
 <p class="kotva"><a href="#n-stat-nema-vlastnit-soukrome-firmy">Odkaz na tuto otázku</a></p>
 </details>
-<details id="n-na-triceti-procentech-uz-banka-je">
-<summary>„Na třiceti procentech už banka je. Proč zrovna sedmdesát?“</summary>
-<p>Protože se vejde do těch čtyř pětin, které mají vydělávat, a&nbsp;na obranu koruny se nesáhne. Stejný cíl má i&nbsp;norský státní fond. Vyplatil by se i&nbsp;menší podíl: od října 2019 do konce roku 2025 by padesát procent vyneslo navíc asi 900&nbsp;miliard, šedesát 1,2&nbsp;bilionu a&nbsp;sedmdesát bilion a&nbsp;půl. V&nbsp;roce 2025 jsem psal o&nbsp;<a href="https://meta-analysis.cz/komentare/babis-stamiliardy-cnb-nezavislost/">šedesáti nebo víc</a>. Stačí na to rozhodnutí bankovní rady, zákon se měnit nemusí.</p>
-<p class="kotva"><a href="#n-na-triceti-procentech-uz-banka-je">Odkaz na tuto otázku</a></p>
+<details id="n-zadny-bilion-nezmizel-mne-nikdo-nic">
+<summary>„Žádný bilion nezmizel. Mně nikdo nic nevzal.“</summary>
+<p>Nezmizel, jen nepřišel. Počítám, o kolik víc by banka vydělala, kdyby tehdy přijala víc rizika. Po zaplacení staré ztráty by jí na konci roku 2025 zbývalo asi čtvrt milionu korun na každou <a href="https://csu.gov.cz/zivotni-podminky-domacnosti-eusilc">českou domácnost</a>, z toho velkou část díky mimořádně dobrým rokům. S menším náskokem akcií by se stará ztráta jen zmenšila.</p>
+<p class="kotva"><a href="#n-zadny-bilion-nezmizel-mne-nikdo-nic">Odkaz na tuto otázku</a></p>
 </details>
 <details id="n-kdyz-je-to-tak-vyhodne-proc">
 <summary>„Když je to tak výhodné, proč to dávno neudělali?“</summary>
-<p>V&nbsp;ČNB mi na to říkali, že za zisk je nikdo nepochválí, a&nbsp;za krátkodobou ztrátu dostanou vynadáno. Rozumím tomu, nevydělaný bilion v&nbsp;žádném účetnictví nenajdete. A&nbsp;pohnulo se to: z&nbsp;<a href="https://www.cnb.cz/export/sites/cnb/cs/o_cnb/.galleries/hospodareni/vyrocni_zpravy/download/vyrocni_zprava_2019.pdf#page=41">desetiny rezerv</a> v&nbsp;akciích v&nbsp;roce 2019 je dnes skoro třicet procent. Rozhodla o&nbsp;tom sama <a href="https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/Rok-2025-inflace-u-cile-a-rekordni-vynos-z-devizovych-rezerv">bankovní rada</a>, zákon se kvůli tomu měnit nemusel.</p>
+<p>V ČNB mi na to říkali, že za zisk je nikdo nepochválí, a za krátkodobou ztrátu dostanou vynadáno. Rozumím tomu, nevydělaný bilion v žádném účetnictví nenajdete. A pohnulo se to: z <a href="https://www.cnb.cz/export/sites/cnb/cs/o_cnb/.galleries/hospodareni/vyrocni_zpravy/download/vyrocni_zprava_2019.pdf#page=41">desetiny rezerv</a> v akciích v roce 2019 je dnes skoro třicet procent. Rozhodla o tom sama <a href="https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/Rok-2025-inflace-u-cile-a-rekordni-vynos-z-devizovych-rezerv">bankovní rada</a>, zákon se kvůli tomu měnit nemusel.</p>
 <p class="kotva"><a href="#n-kdyz-je-to-tak-vyhodne-proc">Odkaz na tuto otázku</a></p>
 </details>
-<details id="n-zadny-bilion-nezmizel-mne-nikdo-nic">
-<summary>„Žádný bilion nezmizel. Mně nikdo nic nevzal.“</summary>
-<p>Nezmizel, jen nepřišel. Když necháte deset let stát prázdný byt, taky vám nikdo nic nevzal. Po zaplacení staré ztráty by v&nbsp;bance na konci roku 2025 zbývalo asi čtvrt milionu korun na každou <a href="https://csu.gov.cz/zivotni-podminky-domacnosti-eusilc">českou domácnost</a>.</p>
-<p class="kotva"><a href="#n-zadny-bilion-nezmizel-mne-nikdo-nic">Odkaz na tuto otázku</a></p>
+</div>
+<h3>Srovnání a čísla</h3>
+<div class="nam">
+<details id="n-sedmdesat-procent-v-akciich-nema-zadna">
+<summary>„Sedmdesát procent v akciích nemá žádná centrální banka na světě.“</summary>
+<p>O žádné se sedmdesáti nevím. <a href="https://www.snb.ch/en/the-snb/mandates-goals/investment-assets/reserves-bonds">Švýcarská</a> má v akciích 28 %, naše skoro třicet a patří jí za to pochvala. Rozhodující je pro mě to, k čemu ty peníze jsou: čtyři pětiny rezerv mají podle samotné ČNB <a href="https://www.cnb.cz/cs/financni-trhy/devizovy-trh/ctvrtletni-informace-o-devizovych-rezervach-cnb/">„využít delšího investičního horizontu a dosáhnout vyššího výnosu“</a>. Stejně by se dal popsat i státní fond v Norsku, a ten má v akciích <a href="https://www.nbim.no/en/news-and-insights/the-press/press-releases/2026/negative-return-in-the-third-quarter/">72 %</a>.</p>
+<p class="kotva"><a href="#n-sedmdesat-procent-v-akciich-nema-zadna">Odkaz na tuto otázku</a></p>
+</details>
+<details id="n-na-triceti-procentech-uz-banka-je">
+<summary>„Na třiceti procentech už banka je. Proč zrovna sedmdesát?“</summary>
+<p>Protože se vejde do těch čtyř pětin, které mají vydělávat, a na obranu koruny se nesáhne. Stejný cíl má i norský státní fond. Vyplatil by se i menší podíl. Od října 2019 do konce roku 2025 by padesát procent vyneslo navíc asi 900 miliard, šedesát 1,2 bilionu a sedmdesát bilion a půl. V roce 2025 jsem psal o <a href="https://meta-analysis.cz/komentare/babis-stamiliardy-cnb-nezavislost/">šedesáti nebo víc</a>. Na podíl akcií stačí rozhodnutí bankovní rady, zákon se kvůli němu měnit nemusí.</p>
+<p class="kotva"><a href="#n-na-triceti-procentech-uz-banka-je">Odkaz na tuto otázku</a></p>
+</details>
+<details id="n-nejsme-norsko-nemame-ropu">
+<summary>„Nejsme Norsko, nemáme ropu.“</summary>
+<p>Singapur ji taky nemá. Jeho centrální banka <a href="https://www.bis.org/review/r190313b.htm">nakupovala cizí měny</a>, aby místní dolar moc neposílil, sama část rezerv drží v akciích, a co nepotřebuje, investuje státní fond, dnes z <a href="https://www.gic.com.sg/uploads/2026/07/GIC_AR_2025-26_PRINT.pdf">56 % v akciích</a>. Kus singapurských rezerv vznikl i z rozpočtových přebytků, které my nemáme, a Singapurci si navíc nechávají větší zásobu, podle tamní centrální banky <a href="https://www.mas.gov.sg/news/media-releases/2019/mas-transfers-s%2445-billion-to-the-government-for-long-term-investment">aspoň za 65 % HDP</a>, kdežto naše rezervy jsou všechny dohromady asi za 43 %. Podle jejich měřítka bychom do zvláštního fondu neměli co převést. ČNB si ale na obranu koruny nechává pětinu a zbytek má i podle ní vydělávat.</p>
+<p class="kotva"><a href="#n-nejsme-norsko-nemame-ropu">Odkaz na tuto otázku</a></p>
+</details>
+<details id="n-po-bitve-je-kazdy-general">
+<summary>„Po bitvě je každý generál.“</summary>
+<p>Víc akcií jsem v Hospodářských novinách navrhoval <a href="https://meta-analysis.cz/komentare/hn-sto-miliard-rocne/">11. září 2019</a>, výpočet začíná o tři týdny později. Sedmdesát procent je můj dnešní návrh, v článku přesný podíl není. Že akcie porostou takhle rychle, jsem netušil a do budoucna počítám s menším náskokem. Dlouhá data ale byla známá i tehdy: od roku 1900 vydělaly akcie víc než dluhopisy <a href="https://www.ubs.com/content/dam/assets/wm/static/cio/documents/giry2026-summary-public.pdf#page=7">ve všech 21 zemích</a>, kde máme souvislou řadu.</p>
+<p class="kotva"><a href="#n-po-bitve-je-kazdy-general">Odkaz na tuto otázku</a></p>
+</details>
+<details id="n-koruna-posili-a-z-vynosu-nic">
+<summary>„Koruna posílí a z výnosu nic nezbude.“</summary>
+<p>V roce 2025 to tak skoro dopadlo. Rezervy vydělaly <a href="https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/Rok-2025-inflace-u-cile-a-rekordni-vynos-z-devizovych-rezerv/">253 miliard</a>, a když se započte silnější koruna, zbyl z toho výnos 0,8 %. Kurz ale ubírá z dluhopisů podobně jako z akcií, takže mluví spíš proti velkým rezervám než proti akciím v nich. Výpočet je celý v korunách a posílení z minulých let v něm je. Kdyby banka přešla na <a href="https://meta-analysis.cz/komentare/koruna/">stálé ceny</a>, které taky navrhuju, posilovala by koruna rychleji a rezervy by v korunách vynášely asi o 80 miliard ročně míň. O 55 miliard by ale klesly i úroky, které banka platí, takže by přišla asi o 25 miliard ročně. Je to můj hrubý výpočet.</p>
+<p class="kotva"><a href="#n-koruna-posili-a-z-vynosu-nic">Odkaz na tuto otázku</a></p>
+</details>
+<details id="n-meli-jsme-koupit-zlato-to-vydelalo">
+<summary>„Měli jsme koupit zlato, to vydělalo víc.“</summary>
+<p>Od podzimu 2019 ano. Unce tehdy stála <a href="https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q3-2019">necelých 1 500 dolarů</a>, na konci roku 2025 už <a href="https://www.gold.org/goldhub/research/gold-market-commentary-december-2025">4 368</a>. V korunách je to asi dvaapůlkrát tolik, zatímco světové akcie přidaly necelých 90 %. Za delší dobu to vypadá jinak. Od roku 1900 vyneslo zlato po odečtení inflace <a href="https://www.ubs.com/content/dam/assets/wm/static/cio/documents/giry2026-summary-public.pdf#page=10">1,3 % ročně</a>, americké akcie 6,6 %.</p>
+<p class="kotva"><a href="#n-meli-jsme-koupit-zlato-to-vydelalo">Odkaz na tuto otázku</a></p>
 </details>
 <details id="n-v-roce-2022-jste-radil-ta">
-<summary>„V roce 2022 jste radil ta eura prodat. Tak co platí?“</summary>
-<p>Obojí. Když inflace vyletěla, chtěl jsem <a href="https://meta-analysis.cz/komentare/cnb-zkroti-inflaci-jedine-posilenim-koruny/">eura prodávat</a>, posílit korunu a&nbsp;zlevnit dovoz. Banka prodala asi šestinu rezerv. Co si nechala, má pořádně vydělávat, to jsem psal už v&nbsp;roce 2019.</p>
+<summary>„V roce 2022 jste radil ta eura prodat. Tak co platí?“</summary>
+<p>Obojí, ale něco za něco. Když inflace vyletěla, chtěl jsem <a href="https://meta-analysis.cz/komentare/cnb-zkroti-inflaci-jedine-posilenim-koruny/">eura prodávat</a>, posílit korunu a zlevnit dovoz. Banka prodala asi šestinu rezerv. Se sedmdesáti procenty v akciích by jí dnes mimo ně zbylo asi 44 miliard eur, 1,7krát tolik, kolik tehdy prodala. Kdyby chtěla prodat ještě víc, musela by sáhnout na akcie, a v takovém roce nejspíš se ztrátou. V srpnu 2022 jsem <a href="https://meta-analysis.cz/komentare/iv-hn-banky-specialni-dan/">uznal</a>, že jsem měl být kvůli tehdejší inflaci s investováním opatrnější. Co si banka dlouhodobě nechá, má ale pořádně vydělávat.</p>
 <p class="kotva"><a href="#n-v-roce-2022-jste-radil-ta">Odkaz na tuto otázku</a></p>
+</details>
+<details id="n-sto-az-dveste">
+<summary>„V červnu 2026 jste mluvil o stovce až dvou stech miliardách ročně. Teď padesát.“</summary>
+<p>Platí padesát. V tom <a href="https://meta-analysis.cz/komentare/iv-aktualne-spotlight/">rozhovoru</a> jsem mluvil o nejmíň sto miliardách. Akcie by na to musely vydělávat skoro o sedm bodů ročně víc než zbytek a s tím nepočítám. Se třemi až čtyřmi vychází 43 až 58 miliard. I z toho by se za dvacet let sešel zhruba bilion.</p>
+<p class="kotva"><a href="#n-sto-az-dveste">Odkaz na tuto otázku</a></p>
 </details>
 </div>
 
-<h2>Zdroje</h2>
+<h2 id="vypocet">Celý výpočet</h2>
+<p>Data i skript si můžete <a href="https://meta-analysis.cz/komentare/rezervy/rezervy-vypocet.zip">stáhnout (ZIP)</a> a přepočítat. Když najdete chybu, napište mi, opravím ji.</p>
+<h3>Z čeho počítám</h3>
 <ul>
-<li>ČNB: <a href="https://www.cnb.cz/cs/statistika/platebni_bilance_stat/devizove_rezervy/drs_rada.htm">devizové rezervy</a>, <a href="https://www.cnb.cz/cs/o_cnb/hospodareni/rocni-zpravy-o-vysledku-hospodareni-cnb/index.html">zprávy o&nbsp;výsledku hospodaření</a>, <a href="https://www.cnb.cz/cs/financni-trhy/devizovy-trh/ctvrtletni-informace-o-devizovych-rezervach-cnb/Informace-o-devizovych-rezervach-stav-k30.-9.-2026/">složení rezerv k&nbsp;30. 9. 2026</a> (na obranu koruny 19,3&nbsp;%, na výnos 80,7&nbsp;%, akcie 29,8&nbsp;%, zlato 7,0&nbsp;%), <a href="https://www.cnb.cz/cs/financni-trhy/devizovy-trh/kurzy-devizoveho-trhu/kurzy-devizoveho-trhu/">kurzy</a>, <a href="https://www.cnb.cz/export/sites/cnb/cs/o_cnb/.galleries/hospodareni/download/cnb_vysledky_hospodareni_2025.pdf#page=21">neuhrazená ztráta ke konci roku 2025</a>, <a href="https://www.cnb.cz/export/sites/cnb/cs/o_cnb/.galleries/hospodareni/download/cnb_vysledky_hospodareni_2025.pdf">hospodaření 2025</a>, <a href="https://www.cnb.cz/export/sites/cnb/cs/o_cnb/.galleries/hospodareni/vyrocni_zpravy/download/vyrocni_zprava_2022.pdf">výroční zpráva 2022</a>, s.&nbsp;29 (akcie 17,5&nbsp;% aktivně spravovaných rezerv), <a href="https://www.cnb.cz/export/sites/cnb/cs/menova-politika/.galleries/zpravy-o-vyvoji-platebni-bilance/zprava_o_vyvoji_platebni_bilance_2022.pdf">platební bilance 2022</a>, s.&nbsp;23, <a href="https://www.cnb.cz/cs/financni-trhy/devizovy-trh/devizove-obchody-cnb/">obchody s&nbsp;eurem po měsících</a></li>
-<li>Světové akcie: <a href="https://app2.msci.com/products/index-data-search/">MSCI</a>, fondy <a href="https://finance.yahoo.com/quote/IUSQ.DE/history/">IUSQ</a> a&nbsp;<a href="https://finance.yahoo.com/quote/IWDA.AS/history/">IWDA</a></li>
-<li>Norský státní fond: výroční zprávy <a href="https://www.nbim.no/en/news-and-insights/reports/2024/annual-report-2024/web-report-annual-report-2024/">2024</a> a&nbsp;<a href="https://www.nbim.no/en/news-and-insights/reports/2025/annual-report-2025/web-report-annual-report-2025/">2025</a></li>
-<li>Odvod zisku do rozpočtu: <a href="https://www.zakonyprolidi.cz/cs/1993-6">zákon o&nbsp;ČNB</a>, §&nbsp;47</li>
-<li>Úrok 3,7&nbsp;%: 100&nbsp;miliard korun z&nbsp;průměrných 2&nbsp;732&nbsp;miliard, které měly komerční banky v&nbsp;roce 2025 uložené u&nbsp;ČNB (hospodaření 2025, s.&nbsp;6)</li>
-<li>Rezervy 3&nbsp;889&nbsp;miliard korun proti HDP 8&nbsp;957&nbsp;miliard v&nbsp;roce 2026: <a href="https://mf.gov.cz/cs/rozpoctova-politika/makroekonomika/makroekonomicka-predikce/2026/makroekonomicka-predikce-listopad-2026-65661">ministerstvo financí</a></li>
-<li>Akcie, dluhopisy a&nbsp;zlato od roku 1900: <a href="https://www.ubs.com/content/dam/assets/wm/static/cio/documents/giry2026-summary-public.pdf">UBS Yearbook 2026</a>, shrnutí, s.&nbsp;6, 7 a&nbsp;10</li>
-<li>Leden 2001 až červen 2014 a&nbsp;výnos akcií od podzimu 2019: vlastní výpočet z&nbsp;indexu MSCI ACWI a&nbsp;kurzů ČNB</li>
-<li>Domácností bylo v&nbsp;roce 2025 podle <a href="https://csu.gov.cz/zivotni-podminky-domacnosti-eusilc">ČSÚ</a> 4,59&nbsp;milionu</li>
-<li>Finance centrální banky a&nbsp;inflace: Hampl a&nbsp;Havránek, <a href="https://meta-analysis.cz/cbequity/">Comparative Economic Studies 2020</a></li>
+<li>Od 1. října 2019 je ve světových akciích (index MSCI ACWI včetně dividend) 70 % rezerv, které banka aktivně spravuje. Zbytek vydělává stejně jako skutečné dluhopisy, hotovost a zlato banky. Jednou ročně se podíl vyrovná zpátky na 70 %.</li>
+<li><strong>Zisky zůstávají v bance a znovu se investují.</strong> Kdyby je banka průběžně odváděla státu, zbylo by na konci míň jí a o to víc by měl stát. Kdyby zisky navíc jen ležely stranou, vyšlo by 1 243 miliard.</li>
+<li>Peníze, které do rezerv během roku přibyly nebo z nich ubyly, třeba při obraně koruny v roce 2022, jsou v obou případech stejné. Stejný je i úrok, který platí bankám.</li>
+<li>Všechno je v korunách podle kurzu ČNB, posílení koruny je tedy započtené.</li>
+<li>Poplatky za nákup akcií a vliv tak velkých nákupů na ceny započtené nejsou.</li>
+</ul>
+<p>Těch 70 % je můj dnešní návrh. V článku z roku 2019 jsem psal o investování zhruba 100 miliard eur z tehdejších víc než 130 a přesný podíl akcií v něm není.</p>
+<h3>Rok po roce</h3>
+<p>Vlevo je výsledek banky za jeden rok, vpravo všechny zisky a ztráty dohromady včetně těch starších.</p>
+<div class="tab"><table><caption>Miliardy korun</caption>
+<thead><tr><th scope="col">Rok</th><th scope="col">za rok, skutečnost</th><th scope="col">za rok, se 70 %</th><th scope="col">rozdíl</th><th scope="col">celkem, skutečnost</th><th scope="col">celkem, se 70 %</th><th scope="col">rozdíl</th></tr></thead>
+<tbody>
+<tr><th scope="row">2019*</th><td>58</td><td>193</td><td>+136</td><td>−126</td><td>10</td><td>+136</td></tr>
+<tr><th scope="row">2020</th><td>92</td><td>261</td><td>+170</td><td>−34</td><td>271</td><td>+305</td></tr>
+<tr><th scope="row">2021</th><td>−38</td><td>487</td><td>+525</td><td>−72</td><td>759</td><td>+830</td></tr>
+<tr><th scope="row">2022</th><td>−412</td><td>−698</td><td>−287</td><td>−484</td><td>60</td><td>+544</td></tr>
+<tr><th scope="row">2023</th><td>55</td><td>371</td><td>+316</td><td>−429</td><td>432</td><td>+860</td></tr>
+<tr><th scope="row">2024</th><td>151</td><td>708</td><td>+557</td><td>−277</td><td>1 140</td><td>+1 417</td></tr>
+<tr><th scope="row">2025</th><td>−73</td><td>2</td><td>+75</td><td>−350</td><td>1 141</td><td>+1 492</td></tr>
+</tbody></table></div>
+<p>U roku 2019 (s hvězdičkou) je výsledek banky za celý rok, akcie ale až od října. Součty se mohou kvůli zaokrouhlení lišit o miliardu. Stavy do roku 2023 jsou po pozdější změně účtování pamětních mincí (3,4 miliardy), původně banka pro konec roku 2022 uváděla ztrátu 487 miliard. „Celkem“ není hotovost, kterou by šlo hned rozdat. Stará ztráta 350 miliard je z konce roku 2025, <a href="https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/Rok-2025-inflace-u-cile-a-rekordni-vynos-z-devizovych-rezerv">v březnu 2026</a> ji banka vyčíslila už na 255 miliard.</p>
+<h3>Co výpočet neříká</h3>
+<ul>
+<li><strong>Je to výpočet minulosti a nic neslibuje.</strong> Světové akcie vydělaly od října 2019 do konce roku 2025 v korunách 10,6 % ročně, celé rezervy banky 1,7 %. Tak dobré roky jsem nečekal a dopředu je nečekám. Když se podíl akcií zvedne z dnešních 30 na 70 %, počítám v průměru asi s 50 miliardami ročně navíc. Přesněji 43 až 58 miliard, když akcie vynesou o 3 až 4 procentní body víc než zbytek.</li>
+<li><strong>Přijdou i zlé roky.</strong> V roce 2008 spadly světové akcie v korunách o 38,5 %. Kdyby bylo v akciích 70 % dnešních rezerv, znamenal by takový rok ztrátu asi bilion korun.</li>
+<li><strong>Rok 2022 by byl horší.</strong> Banka prodělala 412 miliard, se 70 % v akciích by to bylo 655 až 698.</li>
+<li><strong>Na obranu koruny musí něco zbýt.</strong> V roce 2022 na ni banka prodala 25,5 miliardy eur. Ve výpočtu měla na konci roku 2021 mimo akcie asi 48 miliard eur, po vyrovnání podílů 53, část z toho ale v jiných měnách, ve zlatě a v dluhopisech. Kolik eur by měla po ruce každý den, z ročních dat nezjistím.</li>
+<li><strong>Zisk se nedá hned utratit.</strong> Nejdřív zaplatí starou ztrátu, část si banka může nechat ve fondech nebo použít na další plánované výdaje a zbytek podle zákona odvádí do státního rozpočtu.</li>
+</ul>
+<p>Mluvím o penězích státu, není to rada, kam investovat vlastní úspory.</p>
+<h3>Data a skript</h3>
+<ul>
+<li><a href="https://meta-analysis.cz/komentare/rezervy/rezervy-vypocet.zip">Stáhnout všechno (ZIP)</a></li>
+<li><a href="https://meta-analysis.cz/komentare/rezervy/vypocet/vypocet.py">vypocet.py</a>, <a href="https://meta-analysis.cz/komentare/rezervy/vypocet/CTIMNE.txt">popis dat a zdrojů</a>, <a href="https://meta-analysis.cz/komentare/rezervy/vypocet/vysledky.txt">co má vyjít</a></li>
+<li>Data: <a href="https://meta-analysis.cz/komentare/rezervy/vypocet/data/cnb_rocni.csv">rezervy a výsledky ČNB</a>, <a href="https://meta-analysis.cz/komentare/rezervy/vypocet/data/kurzy_cnb.csv">kurzy</a>, <a href="https://meta-analysis.cz/komentare/rezervy/vypocet/data/vynosy_akcii.csv">výnosy akcií</a>, <a href="https://meta-analysis.cz/komentare/rezervy/vypocet/data/druhy_prepocet.csv">vstupy druhého přepočtu</a></li>
+</ul>
+<p>Rozbalte a spusťte <code>python vypocet.py</code>. Stačí samotný Python, bez dalších balíčků a bez internetu. Jiný podíl akcií zkusíte třeba příkazem <code>python vypocet.py --podil 50</code>. Něco jsem musel odhadnout, hlavně poslední čtvrtletí roku 2019, pro které banka podrobné údaje nezveřejnila. Výnos zbytku rezerv odhaduju ze zveřejněného výnosu celku a zisku z akcií. S přímými výnosy akcií, které ČNB uvádí za roky 2023 až 2025, by vyšlo 1,47 místo 1,49 bilionu. Všechny odhady jsou vypsané v popisu dat.</p>
+
+<h2 id="vyvoj">Co o tom píšu od roku 2017</h2>
+<p>Základní návrh je od roku 2019 stejný, změnil se podíl akcií, velikost polštáře i částka, kterou od toho čekám.</p>
+<ul>
+<li>V září 2017 jsem jako poradce bankovní rady psal v <a href="https://meta-analysis.cz/komentare/cnb-stanovisko-poradce-6sz-2017/">interním stanovisku pro Českou národní banku</a>, že se ztráta z krizových opatření dá časem vyrovnat větším důrazem na výnos rezerv, hlavně vyšším podílem akcií. Banka text zveřejnila až v lednu 2024. Dnes považuju za své profesní selhání, že jsem na to tehdy netlačil víc.</li>
+<li>V září 2019 jsem v <a href="https://meta-analysis.cz/komentare/hn-sto-miliard-rocne/">Hospodářských novinách</a> navrhl dát stranou zhruba 100 miliard eur, které banka nepotřebuje, a investovat je tak, aby vydělávaly co nejvíc, hlavně do akcií. Počítal jsem, že při výnosu jako v Singapuru by banka vydělala 100 miliard korun ročně navíc, i kdyby 40 % rezerv nechala v bezrizikových aktivech.</li>
+<li>Když vyletěla inflace, chtěl jsem polovinu rezerv postupně prodat na posílení koruny a druhou polovinu investovat. V srpnu 2022 jsem v <a href="https://meta-analysis.cz/komentare/iv-hn-banky-specialni-dan/">rozhovoru pro Hospodářské noviny</a> uznal, že jsem s ohledem na tehdejší situaci měl být s investováním opatrnější.</li>
+<li>V listopadu 2023 jsem v <a href="https://meta-analysis.cz/komentare/e15-sprava-rezerv/">deníku E15</a> navrhl mít v akciích 60 % rezerv a napsal, že na to stačí rozhodnutí bankovní rady, zatímco v únoru 2021 jsem v Hospodářských novinách psal o polovině a chtěl jsem upřesnit zákon. Přes bilion korun navíc mi tehdy vyšel s americkým indexem S&amp;P 500 a nákupy v letech 2017 až 2019, dnes počítám se světovými akciemi od října 2019.</li>
+<li>V červnu 2024 jsem v <a href="https://meta-analysis.cz/komentare/zi-hodnota-penez-by-mela-byt-stabilni-podobne-j/">rozhovoru pro Hospodářské noviny</a> řekl, že ve zlatě může mít banka 1 až 2 % rezerv, protože ho lidé mají rádi, ne kvůli výnosu. V říjnu 2020 jsem ve stejných novinách dával za příklad Švýcarsko, které mělo ve zlatě 6,8 %.</li>
+<li>V říjnu 2025 jsem v <a href="https://meta-analysis.cz/komentare/babis-stamiliardy-cnb-nezavislost/">Seznam Zprávách</a> navrhl zvyšovat podíl akcií k 60 % nebo výš, a až banka umoří ztrátu a vytvoří si polštář, posílat státu každý rok pevné procento rezerv, řekněme pět. Psal jsem tehdy i to, že by banka mohla kupovat vládní dluhopisy na sekundárním trhu a posílat státu peníze, i když nemá zisk. To v dnešním návrhu není, předem dané procento je v něm horní hranicí a platí se jen ze zisku.</li>
+<li>V červnu 2026 jsem v <a href="https://meta-analysis.cz/komentare/iv-aktualne-spotlight/">rozhovoru pro Aktuálně.cz</a> mluvil o zvýšení podílu akcií z 30 na 70 % a čekal jsem od něj nejmíň 100 miliard korun ročně navíc, možná až 200. Dnes při stejném zvýšení počítám v průměru asi s 50 miliardami.</li>
+<li>V září 2026 jsem v <a href="https://meta-analysis.cz/komentare/iv-sz-krach-verejnych-financi/">rozhovoru pro Seznam Zprávy</a> řekl, že než banka pošle státu první peníze, vytvoří si polštář 300 až 500 miliard korun. V dubnu 2021 jsem psal o 100 miliardách a v říjnu 2025 o 200.</li>
 </ul>
 
-<h2>Najdete chybu?</h2>
-<p>Napište mi na <a href="mailto:tomas.havranek@fsv.cuni.cz">tomas.havranek@fsv.cuni.cz</a> nebo do komentářů pod videem. Když budete mít pravdu, výpočet opravím a&nbsp;napíšu to sem.</p>
-<p>Na námitky odpovídám i&nbsp;u&nbsp;<a href="/komentare/stromy/">sázení stromů</a>.</p>
+<h2 id="zdroje">Zdroje</h2>
+<div class="zdroje"><ul>
+<li>ČNB: <a href="https://www.cnb.cz/cs/statistika/platebni_bilance_stat/devizove_rezervy/drs_rada.htm">devizové rezervy</a>, <a href="https://www.cnb.cz/cs/o_cnb/hospodareni/rocni-zpravy-o-vysledku-hospodareni-cnb/index.html">zprávy o výsledku hospodaření</a>, <a href="https://www.cnb.cz/cs/financni-trhy/devizovy-trh/ctvrtletni-informace-o-devizovych-rezervach-cnb/Informace-o-devizovych-rezervach-stav-k30.-9.-2026/">složení rezerv k 30. 9. 2026</a> (na obranu koruny 19,3 %, na výnos 80,7 %, akcie 29,8 %, zlato 7,0 %), <a href="https://www.cnb.cz/cs/financni-trhy/devizovy-trh/kurzy-devizoveho-trhu/kurzy-devizoveho-trhu/">kurzy</a>, <a href="https://www.cnb.cz/export/sites/cnb/cs/o_cnb/.galleries/hospodareni/download/cnb_vysledky_hospodareni_2025.pdf#page=21">neuhrazená ztráta ke konci roku 2025</a>, <a href="https://www.cnb.cz/export/sites/cnb/cs/o_cnb/.galleries/hospodareni/download/cnb_vysledky_hospodareni_2025.pdf">hospodaření 2025</a>, <a href="https://www.cnb.cz/export/sites/cnb/cs/o_cnb/.galleries/hospodareni/vyrocni_zpravy/download/vyrocni_zprava_2022.pdf">výroční zpráva 2022</a>, s. 29 (akcie 17,5 % aktivně spravovaných rezerv), <a href="https://www.cnb.cz/export/sites/cnb/cs/menova-politika/.galleries/zpravy-o-vyvoji-platebni-bilance/zprava_o_vyvoji_platebni_bilance_2022.pdf">platební bilance 2022</a>, s. 23, <a href="https://www.cnb.cz/cs/financni-trhy/devizovy-trh/devizove-obchody-cnb/">obchody s eurem po měsících</a></li>
+<li>Světové akcie: <a href="https://app2.msci.com/products/index-data-search/">MSCI</a>, fondy <a href="https://finance.yahoo.com/quote/IUSQ.DE/history/">IUSQ</a> a <a href="https://finance.yahoo.com/quote/IWDA.AS/history/">IWDA</a></li>
+<li>Norský státní fond: výroční zprávy <a href="https://www.nbim.no/en/news-and-insights/reports/2024/annual-report-2024/web-report-annual-report-2024/">2024</a> a <a href="https://www.nbim.no/en/news-and-insights/reports/2025/annual-report-2025/web-report-annual-report-2025/">2025</a></li>
+<li>Odvod zisku do rozpočtu: <a href="https://www.zakonyprolidi.cz/cs/1993-6">zákon o ČNB</a>, § 47</li>
+<li>Úrok 3,7 %: 100 miliard korun z průměrných 2 732 miliard, které měly komerční banky v roce 2025 uložené u ČNB (hospodaření 2025, s. 6)</li>
+<li>Rezervy 3 889 miliard korun proti HDP 8 957 miliard v roce 2026: <a href="https://mf.gov.cz/cs/rozpoctova-politika/makroekonomika/makroekonomicka-predikce/2026/makroekonomicka-predikce-listopad-2026-65661">ministerstvo financí</a></li>
+<li>Akcie, dluhopisy a zlato od roku 1900: <a href="https://www.ubs.com/content/dam/assets/wm/static/cio/documents/giry2026-summary-public.pdf">UBS Yearbook 2026</a>, shrnutí, s. 6, 7 a 10</li>
+<li>Leden 2001 až červen 2014 a výnos akcií od podzimu 2019: vlastní výpočet z indexu MSCI ACWI a kurzů ČNB</li>
+<li>Domácností bylo v roce 2025 podle <a href="https://csu.gov.cz/zivotni-podminky-domacnosti-eusilc">ČSÚ</a> 4,59 milionu</li>
+<li>Finance centrální banky a inflace: Hampl a Havránek, <a href="https://meta-analysis.cz/cbequity/">Comparative Economic Studies 2020</a></li>
+<li>Přiměřenost rezerv: Mezinárodní měnový fond, <a href="https://mf.gov.cz/assets/attachments/2026-03-31_Czech-Republic-2026-Article-IV-Consultation-Press-Release-and-Staff-Report.pdf#page=25">zpráva o České republice 2026</a>, odst. 24 a příloha IV (tři- až čtyřnásobek měřítka). Zbytek mimo akcie by podle mého dopočtu odpovídal asi 84 až 120 % měřítka, samotná pětina po ruce asi 54 až 77 %.</li>
+<li>Historie portfolií: vlastní výpočet z databáze <a href="https://www.macrohistory.net/database/">Jordà, Schularick a Taylor</a>, 16 vyspělých zemí vážených HDP, 1950 až 2020, výnosy po odečtení inflace, zbytek ve státních dluhopisech, podíly vyrovnané jednou ročně. Akcie 7,3 % a dluhopisy 2,5 % ročně, od roku 1990 5,7 a 4,9 %. Období se překrývají, nezávislých desetiletí je jen asi sedm.</li>
+<li>Rok jako 2008: světové akcie tehdy v korunách spadly o 38,5 %. Ze spravovaných 3 595 miliard by při 70 % v akciích ubylo 969 miliard, při dnešních 29,8 % 412 miliard. Počítám jen ztrátu na akciích.</li>
+<li>Podíl akcií, pohotové části a zlata počítá ČNB ze spravovaných rezerv (147,1 miliardy eur k 30. 9. 2026), všech rezerv bylo 158,0 miliardy.</li>
+<li>Kapitál ČNB na konci roku 2025 (−344 miliard): <a href="https://www.cnb.cz/export/sites/cnb/cs/o_cnb/.galleries/hospodareni/download/cnb_vysledky_hospodareni_2025.pdf">výsledky hospodaření 2025</a>. Neuhrazená ztráta 350 miliard je jiný údaj, kapitál zahrnuje i fondy banky.</li>
+<li>Stálé ceny a rezervy: 2 % z 3 889 miliard je 78 miliard, 2 % z 2 732 miliard uložených bankami 55 miliard.</li>
+</ul></div></div>
+<script>
+(function(){function o(){var e=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1)));
+if(e&&e.tagName==="DETAILS"){e.open=true;e.scrollIntoView();}}
+addEventListener("hashchange",o);o();})();
+</script>
       </div>
+      <div class="provenance"><p>Poprvé vyšlo na meta-analysis.cz 29. prosince 2026.</p></div>
+      <div class="provenance related"><p>Související: <a href="/komentare/koruna/">Proč by ČNB měla mířit na stálé ceny</a>, <a href="/komentare/stromy/">Proč by Česko mělo sázet mnohem víc stromů</a>.</p></div>
       <nav class="pager">
         <a href="/komentare/celostatni/">← Celostátní komentáře</a>
         <a href="/komentare/">Všechny texty</a>
@@ -497,9 +841,5 @@
       meta-analysis.cz. Není třeba se ptát.</p>
   </div>
 </footer>
-<script>
-(function(){function o(){var e=location.hash&&document.getElementById(location.hash.slice(1));if(e&&e.tagName==="DETAILS"){e.open=true;e.scrollIntoView();}}
-addEventListener("hashchange",o);o();})();
-</script>
 </body>
 </html>

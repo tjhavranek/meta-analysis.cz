@@ -3,25 +3,78 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Koruna, která drží hodnotu: odpovědi na námitky | Tomáš Havránek</title>
-<meta name="description" content="Česká národní banka chce, aby ceny rostly o dvě procenta ročně. Já ve videu navrhuju stálé ceny: průměrný nákup by za dvacet let stál totéž co dnes, a kdyby ceny ujely nahoru nebo dolů, banka by je během několika let pomalu vrátila." />
+<title>Proč by ČNB měla mířit na stálé ceny — Tomáš Havránek</title>
+<meta name="description" content="Shrnutí argumentů pro stálé ceny místo dvouprocentní inflace: co by se změnilo, co říká 116 studií, kdo inflaci platí, co proti návrhu opravdu mluví a odpovědi na námitky. S videem a přepisem." />
 <link rel="stylesheet" href="/komentare/style.css?v=228842bd2d" />
 <link rel="canonical" href="https://meta-analysis.cz/komentare/koruna/" />
+<link rel="alternate" type="application/rss+xml" title="Komentáře — Tomáš Havránek, Zuzana Havránková" href="/komentare/feed.xml" />
 <meta property="og:site_name" content="Komentáře — Tomáš Havránek, Zuzana Havránková" />
 <meta property="og:locale" content="cs_CZ" />
-<meta property="og:title" content="Koruna, která drží hodnotu: odpovědi na námitky" />
-<meta property="og:description" content="Česká národní banka chce, aby ceny rostly o dvě procenta ročně. Já ve videu navrhuju stálé ceny: průměrný nákup by za dvacet let stál totéž co dnes, a kdyby ceny ujely nahoru nebo dolů, banka by je během několika let pomalu vrátila." />
+<meta property="og:title" content="Proč by ČNB měla mířit na stálé ceny — Tomáš Havránek" />
+<meta property="og:description" content="Shrnutí argumentů pro stálé ceny místo dvouprocentní inflace: co by se změnilo, co říká 116 studií, kdo inflaci platí, co proti návrhu opravdu mluví a odpovědi na námitky. S videem a přepisem." />
 <meta property="og:url" content="https://meta-analysis.cz/komentare/koruna/" />
 <meta property="og:type" content="article" />
-<meta property="og:image" content="https://meta-analysis.cz/komentare/item-img/koruna-yt.jpg" />
+<meta name="author" content="Tomáš Havránek" />
+<meta property="article:published_time" content="2026-12-29" />
+<link rel="alternate" type="text/markdown" href="/komentare/src/2026-12-29_koruna.md" title="Zdrojový text (Markdown)" />
+<meta property="og:image" content="https://meta-analysis.cz/komentare/item-img/koruna-video.jpg" />
 <meta property="og:image:width" content="960" />
 <meta property="og:image:height" content="540" />
-<meta property="og:image:alt" content="Video: Kdyby byl metr jako koruna, měl by dnes 26 centimetrů" />
+<meta property="og:image:alt" content="Video: Proč by ČNB měla mířit na stálé ceny" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:image" content="https://meta-analysis.cz/komentare/item-img/koruna-yt.jpg" />
+<meta name="twitter:image" content="https://meta-analysis.cz/komentare/item-img/koruna-video.jpg" />
 <meta name="robots" content="max-image-preview:large" />
-<meta name="author" content="Tomáš Havránek" />
-<meta property="article:published_time" content="2026-12-30" />
+<style>
+  .arg-note { margin: 0.35rem 0 0; font-size: 0.85rem; color: var(--muted); }
+  .prose > .arg { --wide: 46rem; max-width: none; }
+  .arg > * { max-width: var(--measure); }
+  .arg .teze { font-size: 1.22rem; line-height: 1.5; margin-bottom: 1.2em; }
+  .arg .cisla { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.9rem; max-width: var(--wide); list-style: none; padding: 0; margin: 0 0 1.6rem; }
+  .arg .cisla li { margin: 0; padding: 0.95rem 1.05rem 1rem; background: var(--surface); border: 1px solid var(--rule); border-top: 3px solid var(--accent); border-radius: 4px; font-size: 0.95rem; line-height: 1.45; color: var(--muted); }
+  .arg .cisla b { display: block; margin-bottom: 0.25rem; font-size: 1.75rem; line-height: 1.15; font-weight: 600; letter-spacing: -0.02em; color: var(--accent); font-variant-numeric: lining-nums; }
+  .arg .obsah { max-width: var(--wide); margin: 0 0 1.6rem; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 0 1.3rem; font-size: 0.95rem; }
+  .arg > nav { max-width: var(--wide); }
+  .arg .obsah li { margin: 0; }
+  .arg .obsah a { display: inline-block; padding: 0.4rem 0; }
+  .arg h2 { font-size: 1.45rem; margin-top: 2.1em; padding-top: 0.9em; border-top: 1px solid var(--rule); scroll-margin-top: 0.5rem; }
+  .arg h3 { scroll-margin-top: 0.8rem; }
+  .arg details { border-bottom: 1px solid var(--rule); scroll-margin-top: 0.5rem; }
+  .arg summary { min-height: 44px; padding: 0.7rem 0 0.7rem 1.3rem; text-indent: -1.15rem; font-weight: 600; line-height: 1.4; cursor: pointer; list-style-position: inside; }
+  .arg summary::marker { color: var(--accent); }
+  .arg details:target > summary { color: var(--accent); }
+  .arg details > :not(summary) { margin-left: 1.3rem; }
+  .arg details > p { margin-bottom: 0.8em; }
+  .arg .prepis { border: 1px solid var(--rule); border-radius: 4px; background: var(--surface); padding: 0 1.05rem; margin: 0 0 1.4rem; }
+  .arg .prepis[open] { padding-bottom: 0.5rem; }
+  .arg .prepis > :not(summary) { margin-left: 0; }
+  .arg .nam { border-top: 1px solid var(--rule); margin: 0.6rem 0 1.8rem; }
+  .arg .kotva { font-size: 0.85rem; }
+  .arg .kotva a { display: inline-block; min-height: 44px; padding: 0.6rem 0; color: var(--muted); }
+  .arg .graf { max-width: var(--wide); margin: 1.5rem 0 1.9rem; padding: 1.1rem 1.15rem 0.9rem; background: var(--surface); border: 1px solid var(--rule); border-radius: 4px; }
+  .arg .graf svg { display: block; width: 100%; height: auto; font-family: inherit; }
+  .arg .graf figcaption { margin-bottom: 0.7rem; font-weight: 600; line-height: 1.4; }
+  .arg .graf .zdroj { margin: 0.6rem 0 0; font-size: 0.83rem; line-height: 1.45; color: var(--muted); }
+  .arg .graf .uzky { display: none; }
+  .arg .tab { max-width: var(--wide); margin: 1.2rem 0 1.4rem; overflow-x: auto; }
+  .arg table { width: 100%; border-collapse: collapse; font-size: 0.95rem; line-height: 1.35; font-variant-numeric: tabular-nums lining-nums; }
+  .arg caption { text-align: left; font-weight: 600; padding-bottom: 0.5rem; }
+  .arg th, .arg td { padding: 0.45rem 0.5rem; border-bottom: 1px solid var(--rule); text-align: right; vertical-align: top; }
+  .arg th:first-child { text-align: left; padding-left: 0; font-weight: 600; }
+  .arg thead th { font-size: 0.83rem; font-weight: 400; color: var(--muted); vertical-align: bottom; }
+  .arg .zdroje { font-size: 0.93rem; line-height: 1.55; }
+  @media (max-width: 40rem) {
+    .arg .cisla { grid-template-columns: 1fr; gap: 0.6rem; }
+    .arg .cisla li { display: grid; grid-template-columns: 7.2rem 1fr; gap: 0.7rem; align-items: center; border-top: 1px solid var(--rule); border-left: 3px solid var(--accent); padding: 0.7rem 0.8rem; }
+    .arg .cisla b { margin: 0; font-size: 1.35rem; }
+    .arg .graf { padding: 0.9rem 0.7rem 0.7rem; }
+    .arg .graf .siroky { display: none; }
+    .arg .graf .uzky { display: block; }
+    .arg table { font-size: 0.82rem; }
+    .arg th, .arg td { padding: 0.4rem 0.22rem; }
+    .arg thead th { font-size: 0.7rem; }
+  }
+  @media print { .arg details > * { display: block; } }
+</style>
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -31,12 +84,16 @@
    "@id": "https://meta-analysis.cz/komentare/koruna/#article",
    "mainEntityOfPage": "https://meta-analysis.cz/komentare/koruna/",
    "url": "https://meta-analysis.cz/komentare/koruna/",
-   "headline": "Koruna, která drží hodnotu: odpovědi na námitky",
-   "description": "Česká národní banka chce, aby ceny rostly o dvě procenta ročně. Já ve videu navrhuju stálé ceny: průměrný nákup by za dvacet let stál totéž co dnes, a kdyby ceny ujely nahoru nebo dolů, banka by je během několika let pomalu vrátila.",
+   "headline": "Proč by ČNB měla mířit na stálé ceny",
    "inLanguage": "cs",
-   "datePublished": "2026-12-30",
+   "datePublished": "2026-12-29",
    "isAccessibleForFree": true,
+   "articleSection": "Celostátní komentáře",
    "license": "https://creativecommons.org/licenses/by/4.0/",
+   "publisher": {
+    "@type": "Organization",
+    "name": "meta-analysis.cz"
+   },
    "author": [
     {
      "@type": "Person",
@@ -45,24 +102,17 @@
      "sameAs": "https://orcid.org/0000-0002-3158-2539"
     }
    ],
+   "description": "Shrnutí argumentů pro stálé ceny místo dvouprocentní inflace: co by se změnilo, co říká 116 studií, kdo inflaci platí, co proti návrhu opravdu mluví a odpovědi na námitky. S videem a přepisem.",
    "video": {
     "@type": "VideoObject",
-    "name": "Kdyby byl metr jako koruna, měl by dnes 26 centimetrů",
-    "description": "Česká národní banka chce, aby ceny rostly o dvě procenta ročně. Já ve videu navrhuju stálé ceny: průměrný nákup by za dvacet let stál totéž co dnes, a kdyby ceny ujely nahoru nebo dolů, banka by je během několika let pomalu vrátila.",
-    "thumbnailUrl": "https://meta-analysis.cz/komentare/item-img/koruna-yt.jpg",
-    "uploadDate": "2026-12-30T09:00:00+01:00",
+    "name": "Proč by ČNB měla mířit na stálé ceny",
+    "description": "Shrnutí argumentů pro stálé ceny místo dvouprocentní inflace: co by se změnilo, co říká 116 studií, kdo inflaci platí, co proti návrhu opravdu mluví a odpovědi na námitky. S videem a přepisem.",
+    "thumbnailUrl": "https://meta-analysis.cz/komentare/item-img/koruna-video.jpg",
+    "uploadDate": "2026-12-29T12:00:00+01:00",
     "duration": "PT4M9S",
-    "embedUrl": "https://www.youtube-nocookie.com/embed/Qc0GFzi8I4A",
-    "url": "https://www.youtube.com/watch?v=Qc0GFzi8I4A",
-    "inLanguage": "cs",
-    "creator": [
-     {
-      "@type": "Person",
-      "@id": "https://meta-analysis.cz/#th",
-      "name": "Tomáš Havránek",
-      "sameAs": "https://orcid.org/0000-0002-3158-2539"
-     }
-    ]
+    "contentUrl": "https://tjhavranek.github.io/media/komentare-2026/koruna.mp4",
+    "datePublished": "2026-12-29",
+    "inLanguage": "cs"
    }
   },
   {
@@ -70,122 +120,59 @@
    "@id": "https://meta-analysis.cz/komentare/koruna/#faq",
    "url": "https://meta-analysis.cz/komentare/koruna/",
    "inLanguage": "cs",
+   "isPartOf": {
+    "@id": "https://meta-analysis.cz/komentare/koruna/#article"
+   },
    "mainEntity": [
     {
      "@type": "Question",
-     "name": "S cílem na nule dojedou úroky v každé krizi na dno a banka nebude mít čím pomoct.",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Tohle je nejlepší argument pro dvojku, a kdybych chtěl jen snížit cíl na nulu, uznal bych ho. Já ale chci taky, aby banka ceny, které v krizi spadnou, zase zvedla. Kdo s tím počítá, tomu se vyplatí nakoupit nebo si půjčit hned. Čtyři ekonomové to v roce 2019 zkusili v jednom modelu americké ekonomiky: bance, která svoje chyby neopravuje, vyšla nejlepší inflace 2,21 %, té, která je opravuje, 0,06 %. Stojí to na tom, že jí lidé věří, a proto bych ten slib dal rovnou do zákona."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Studie, které s nulovými úroky počítají, vycházejí výš než vaše půl procenta.",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "S nulovými úroky počítá v našich datech hlavní výsledek devatenácti studií. Opravdu jim vychází vyšší inflace, v průměru 1,4 procenta, dvanáct z nich je ale taky pod dvojkou. Jiné započítávají, že zdražování ukrajuje z hotovosti, a těm vychází nižší. Kdybych si bral jen jedny nebo jen druhé, vyjde mi, co budu chtít. S kolegy proto bereme zhruba stovku studií jako celek: asi čtyři z pěti jsou pod dvěma procenty a celkově to vychází kolem půl procenta."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Ve vlastní studii píšete, že to není verdikt proti dvojce.",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Píšeme, že se to tak nemá brát automaticky, protože se inflace měří nepřesně a modely se liší. V té samé studii ale stojí i závěr: dvojka není číslo, ke kterému literatura ukazuje. Kolem ní to vychází, teprve když se spojí mzdy, které nejdou snížit, a úroky, které nejdou pod nulu. I ze 42 studií, které počítají s pomalými mzdami nebo s hranicí úroků, vychází pod dvěma procenty 28. A když banka svoje chyby opravuje, vychází v americkém modelu i s hranicí úroků skoro nula."
-     }
-    },
-    {
-     "@type": "Question",
      "name": "Vracet ceny dolů je recept na recesi.",
+     "url": "https://meta-analysis.cz/komentare/koruna/#n-vracet-ceny-dolu-je-recept-na",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Prudký pokles cen by položil firmy i lidi s dluhem, a proto zdražení z minulých let vracet nechci. Příště by se ceny vracely několik let. Švýcarům ceny mezi roky 2008 a 2021 v šesti letech klesly, v roce 2014 se skoro nehnuly a jejich ekonomika za tu dobu vyrostla o víc než pětinu. Zadarmo by to nebylo, jenže dneska to platí lidé, kteří mají úspory."
+      "text": "Prudký pokles cen by položil firmy i lidi s dluhem, a proto zdražení z minulých let vracet nechci. Příště by se ceny vracely několik let a nejspíš z menší výšky, protože firmy by s opravou počítaly předem. Švýcarům ceny mezi roky 2008 a 2021 v šesti letech klesly, v roce 2014 se skoro nehnuly a jejich ekonomika za tu dobu vyrostla o víc než pětinu. Zadarmo by to nebylo. Dnes ale chyby banky platí ti, kdo mají úspory."
      }
     },
     {
      "@type": "Question",
      "name": "A výplaty? Bez inflace mi nikdo nepřidá a v krizi budou firmy propouštět.",
+     "url": "https://meta-analysis.cz/komentare/koruna/#n-a-vyplaty-bez-inflace-mi-nikdo",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Přidává se, když umíme víc vyrobit. Od roku 1993 u nás průměrná mzda stoupla víc než osmkrát a ceny necelé čtyřikrát, takže i po odečtení zdražování rostly výplaty v průměru přes dvě a půl procenta ročně. Že se plat těžko snižuje, je pravda, a modelům, které s tím počítají, vychází nejlepší inflace vyšší. Když ale platy rostou i bez inflace, může je firma v potížích pár let nezvedat, místo aby propouštěla."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Nikdo na světě to nedělá. Fed to zkusil a zase toho nechal.",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Fed zkusil něco jiného. Od roku 2020 chtěl po letech příliš nízké inflace na čas připustit vyšší, vracet příliš vysokou nesliboval, a v srpnu 2025 od toho upustil. O centrální bance, která by dnes vracela ceny oběma směry, nevím. V roce 1931 ale Švédsko vyhlásilo za cíl stálou kupní sílu koruny a ceny tam pak zůstaly pozoruhodně stálé, i když se historici přou, jestli za to mohl ten cíl."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Oficiální inflaci nevěřím.",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Statistika měří průměr a na váš nákup sedět nemusí. Na začátku roku 2023 byla inflace 16,4 %, jenže desetině domácností s nejnižšími výdaji zdražil život podle ČNB o 21,6 %. O důvod víc dvojku nechtít."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Inflace se měří špatně. Nula ve statistice by ve skutečnosti znamenala pokles cen.",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Měří se nepřesně, jenže chyba jde na obě strany. Statistici těžko zachytí, že je nové zboží lepší než staré, a růst cen tím nadsadí. V Americe vycházejí všechny takové chyby dohromady asi na 0,85 procentního bodu ročně. V našem indexu zase chybějí starší byty a domy, které dlouhodobě zdražují rychleji než zbytek nákupu. Když je ČNB zkusmo přidala, vyšla inflace v letech 2015 až 2020 v průměru asi o jeden bod vyšší. Lepší měřítko nemáme, a tak bych používal tohle. Nepřesný metr taky nikdo každý rok schválně nezkracuje."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Švýcaři jsou výjimka, mají frank. A na hlavu rostli pomaleji než Němci.",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Pomaleji než Němci ano: za třináct let přidali na hlavu 8 %, Němci necelých 14. Francouzi ovšem jen 5 %, Rakušané 3 % a Italové zchudli, a všem čtyřem přitom ceny stouply o 14 až 26 %. Jejich banka to neměla lehké, do ledna 2015 bránila franku posílit a pak měla až do září 2022 úroky pod nulou. Silný frank vysvětluje, proč Švýcarům ceny nerostly. Jestli jim to pomohlo, z těch čísel nepoznám, ale že by jim to uškodilo, v nich taky vidět není."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Doháníme Západ, ceny u nás růst musí.",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Dohánět jde i přes silnější korunu. V eurech by české ceny a platy rostly dál, jen by se nepřepisovaly cenovky v obchodě. Koruna by ovšem musela posilovat asi o dvě procenta ročně rychleji než při dvouprocentním cíli. Vývozcům se to líbit nebude, i když by jim o ta dvě procenta pomaleji rostly mzdy a ceny od českých dodavatelů."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Cenová stabilita znamená nízkou a stabilní inflaci. ČNB Ústavu plní.",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Banka to tak opravdu vykládá, cenová stabilita je podle ní „nikoliv nulová, ale mírně kladná a stabilní inflace“. O to, jestli tím Ústavu porušuje, se přít nechci. V článku 98 ale slovo inflace není, a kdo ho čte bez ekonomické školy, představí si ceny, které drží. Číslo nenajdete ani v zákoně o ČNB, dvojku si banka zvolila sama."
+      "text": "Přidává se, když umíme víc vyrobit. Od roku 1993 u nás průměrná mzda stoupla víc než osmkrát a ceny asi třiapůlkrát, takže i po odečtení zdražování rostly výplaty v průměru přes dvě a půl procenta ročně. Že se plat těžko snižuje, je pravda, a modelům, které s tím počítají, vychází nejlepší inflace vyšší. Když ale platy jinde rostou i bez inflace, může je firma v potížích pár let nezvedat, místo aby propouštěla."
      }
     },
     {
      "@type": "Question",
      "name": "Kdo by dneska něco kupoval, když to za rok nebude dražší?",
+     "url": "https://meta-analysis.cz/komentare/koruna/#n-kdo-by-dneska-neco-kupoval-kdyz",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Nebylo by na co čekat, průměrný nákup by stál pořád stejně. Televize, přehrávače a podobná technika u nás podle Eurostatu mezi roky 2000 a 2020 dokonce zlevnily o 87 %, když se započte, že jsou lepší. Čekal někdo dvacet let na nejlevnější televizi?"
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Vláda rozhazuje, plyn zdraží. Co s tím má společného národní banka?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Národní banka rozhoduje o tom, jak rychle ceny rostou v dlouhém průměru, a dvě procenta si zvolila i pro úplně klidné roky. Zvolit si může i něco jiného, v březnu 2007 třeba oznámila, že od ledna 2010 půjde se svým cílem ze tří procent na dvě. Schodky rozpočtu i drahý plyn ceny na čas zvednou, a co vytlačí nahoru, by podle mě měla banka zase vrátit."
+      "text": "Většinou by nebylo na co čekat, průměrný nákup by stál pořád stejně. V letech, kdy by banka ceny vracela dolů, by zlevňoval pomalu, a kvůli procentu nikdo nákup ledničky neodloží. Televize, přehrávače a podobná technika u nás podle Eurostatu mezi roky 2000 a 2020 dokonce zlevnily o 87 %, když se započte, že jsou lepší. Čekal někdo dvacet let na nejlevnější televizi?"
      }
     },
     {
      "@type": "Question",
      "name": "Mně inflace pomáhá splácet hypotéku.",
+     "url": "https://meta-analysis.cz/komentare/koruna/#n-mne-inflace-pomaha-splacet-hypoteku",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Mně taky pomohla, v letech 2021 až 2023 pořádně. Zrovna tak ale ubrala mým rodičům z úspor. Na dvojce navíc moc nevyděláte, protože s ní vaše banka počítá a dá ji do úroku hned na začátku. Když ČNB v roce 2007 ohlásila nižší cíl, čekala, že s ním budou v průměru nižší i úroky."
+      "text": "Mně taky pomohla, v letech 2021 až 2023 pořádně. Zrovna tak ale ubrala mým rodičům z úspor. U nové hypotéky na dvojce moc nevyděláte, protože s ní vaše banka počítá a dá ji do úroku hned na začátku. Když ČNB v roce 2007 ohlásila nižší cíl, čekala, že s ním budou v průměru nižší i úroky. Kdo už má úrok zafixovaný, ten by na přechodu na stálé ceny do konce fixace trochu prodělal."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Se stálými cenami klesnou i úroky na spoření. Tak co z toho budu mít?",
+     "url": "https://meta-analysis.cz/komentare/koruna/#n-nizsi-uroky",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Na spořicím účtu málo, úrok by nejspíš klesl podobně jako zdražování. Na běžném účtu a v hotovosti byste přestali tratit a na dani z úroků byste zaplatili míň. A věděli byste, co si za našetřené peníze za dvacet let koupíte."
      }
     },
     {
      "@type": "Question",
      "name": "Celý život šetřím a inflace mi úspory sežrala. Vrátíte mi to?",
+     "url": "https://meta-analysis.cz/komentare/koruna/#n-cely-zivot-setrim-a-inflace-mi",
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "Nevrátím a není to fér. Za tisícovku schovanou doma v lednu 2020 dnes koupíte to, co tehdy za sedm set korun. Aby se ceny dostaly tam, kde podle dvouprocentního cíle od roku 2010 měly být, musely by spadnout asi o pětinu, a to by vzalo práci spoustě lidí. Chci, aby se to aspoň neopakovalo."
@@ -194,25 +181,181 @@
     {
      "@type": "Question",
      "name": "Kdo má peníze v šuplíku, může si za to sám.",
+     "url": "https://meta-analysis.cz/komentare/koruna/#n-kdo-ma-penize-v-supliku-muze",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Kdo je deset let nepotřebuje, ať je investuje. Na běžných účtech ale českým domácnostem leží skoro 1,4 bilionu korun za 0,15 % ročně a všechny jejich vklady dohromady nesou v průměru 1,83 %, tedy míň než dvouprocentní zdražování. Někdo šetří na novou střechu, jiný se akcií prostě bojí, a nevidím důvod, aby za opatrnost platili."
+      "text": "Kdo je deset let nepotřebuje, ať je investuje. Na běžných účtech ale českým domácnostem leží skoro 1,4 bilionu korun za 0,15 % ročně. Někdo šetří na novou střechu, jiný se akcií prostě bojí, a nevidím důvod, aby za opatrnost platili."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Oficiální inflaci nevěřím.",
+     "url": "https://meta-analysis.cz/komentare/koruna/#n-oficialni-inflaci-neverim",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Statistika měří průměr a na váš nákup sedět nemusí. Na začátku roku 2023 byla inflace 16,4 %, jenže desetině domácností s nejnižšími výdaji zdražil život podle ČNB o 21,6 %. Stálé ceny by tohle nespravily, i pak by někomu zdražovalo víc než průměr. Průměr by mu ale neutíkal každý rok o další dvě procenta."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Vláda rozhazuje, plyn zdraží. Co s tím má společného národní banka?",
+     "url": "https://meta-analysis.cz/komentare/koruna/#n-vlada-rozhazuje-plyn-zdrazi-co-s",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Národní banka rozhoduje o tom, jak rychle ceny rostou v dlouhém průměru, a dvě procenta si zvolila i pro úplně klidné roky. Zvolit si může i něco jiného, v březnu 2007 třeba oznámila, že od ledna 2010 půjde se svým cílem ze tří procent na dvě. Schodky rozpočtu i drahý plyn ceny na čas zvednou, a co vytlačí nahoru, by podle mě měla banka zase vrátit."
      }
     },
     {
      "@type": "Question",
      "name": "Stačilo by vrátit se ke zlatu. Nebo přejít na bitcoin.",
+     "url": "https://meta-analysis.cz/komentare/koruna/#n-stacilo-by-vratit-se-ke-zlatu",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Zlato drželo ceny dlouho, v Británii byly v roce 1914 skoro stejné jako v roce 1821. Rok od roku s nimi ale házelo. Kdyby byla koruna navázaná na zlato dnes, musely by u nás ceny jen za rok 2025, kdy zlato prudce podražilo, klesnout víc než o čtvrtinu. Bitcoin skáče ještě víc. Proto bych korunu navázal na cenu celého nákupu."
+      "text": "Zlato drželo ceny dlouho, v Británii byly v roce 1914 skoro stejné jako v roce 1821. Rok od roku s nimi ale házelo. Jen za rok 2025 zlato v korunách podražilo asi o 42 %, a kdyby na něj koruna byla navázaná, tlačilo by to ceny u nás prudce dolů. Bitcoin skáče ještě víc. Proto bych korunu navázal na cenu celého nákupu."
      }
     },
     {
      "@type": "Question",
-     "name": "Dřív jste psal, že studie vycházejí na nulu. Teď půl procenta. Tak proč chcete nulu?",
+     "name": "Švýcaři jsou výjimka, mají frank. A na hlavu rostli pomaleji než Němci.",
+     "url": "https://meta-analysis.cz/komentare/koruna/#n-svycari-jsou-vyjimka-maji-frank-a",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Protože rozdíl mezi půl procentem a nulou je malý a jen při nule koupí stokoruna za dvacet let totéž co dnes. A když banka svoje chyby opravuje, vychází skoro nula i v americkém modelu, kterému jinak vychází dvojka. Starší číslo jsem bral z databáze amerického Fedu a už ho nepoužívám. Studie jsme teď s kolegy posbírali a prošli sami a celkově to vychází kolem půl procenta."
+      "text": "Pomaleji než Němci ano, za třináct let přidali na hlavu 8 %, Němci necelých 14. Francouzi ovšem jen 5 %, Rakušané 3 % a Italové zchudli, a všem čtyřem přitom ceny stouply o 14 až 26 %. Švýcarská centrální banka to neměla lehké, do ledna 2015 bránila franku posílit a pak měla až do září 2022 úroky pod nulou. Za stabilní přitom považuje každou kladnou inflaci pod dvěma procenty. Silný frank vysvětluje, proč Švýcarům ceny nerostly. Jestli jim to pomohlo, z těch čísel nepoznám, ale že by jim to uškodilo, v nich taky vidět není."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Podívejte se na Japonsko. Ceny stály a ekonomika taky.",
+     "url": "https://meta-analysis.cz/komentare/koruna/#n-japonsko",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "V Japonsku ubývá lidí v produktivním věku a celá ekonomika proto rostla pomalu. Aby to nevypadalo, že si vybírám roky, beru tu jiné než nahoře. Mezi roky 1999 a 2019 stoupl výkon na jednoho člověka v produktivním věku v Japonsku o 38 %, v Americe o 31 %. Japonské ceny se přitom za dvacet let zvedly o pouhá 2 % a americké o víc než polovinu. Je to můj výpočet z dat Světové banky. Samo Japonsko to vidělo jinak a v lednu 2013 si dalo za cíl dvě procenta. Že by mu stálé ceny pomohly, z těch čísel nepoznám. Růst a skoro stálé ceny se ale nevylučovaly."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Rašín u nás ceny srazil a přišla krize.",
+     "url": "https://meta-analysis.cz/komentare/koruna/#n-rasin",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Přišla. V roce 1922 ekonomika klesla asi o 3 %, přibylo nezaměstnaných a banky se dostaly do potíží. Tehdy se ale schválně srážely ceny, které předtím vyletěly několikanásobně. Právě proto zdražení z minulých let vracet nechci a příští odchylky bych vracel pomalu."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Nikdo na světě to nedělá. Fed to zkusil a zase toho nechal.",
+     "url": "https://meta-analysis.cz/komentare/koruna/#n-nikdo-na-svete-to-nedela-fed",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Fed zkusil něco jiného. Od roku 2020 chtěl po letech příliš nízké inflace na čas připustit vyšší, vracet příliš vysokou nesliboval, a v srpnu 2025 od toho upustil. O centrální bance, která by dnes vracela ceny oběma směry, nevím. V roce 1931 ale Švédsko vyhlásilo za cíl stálou kupní sílu koruny a ceny tam pak zůstaly pozoruhodně stálé. Historici se přitom přou, jestli za to mohl ten cíl, a od roku 1933 byla švédská koruna navázaná na libru."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Až přijmeme euro, bude to stejně jedno.",
+     "url": "https://meta-analysis.cz/komentare/koruna/#n-euro",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Pak o cenách rozhodne Evropská centrální banka a ta míří na dvě procenta. Stálé ceny navrhuju pro korunu, dokud ji máme."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "S cílem na nule dojedou úroky v každé krizi na dno a banka nebude mít čím pomoct.",
+     "url": "https://meta-analysis.cz/komentare/koruna/#n-s-cilem-na-nule-dojedou-uroky",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Tohle je nejlepší argument pro dvojku, a kdybych chtěl jen snížit cíl na nulu, uznal bych ho. Já ale chci taky, aby banka ceny, které v krizi spadnou, zase zvedla. Kdo s tím počítá, tomu se vyplatí nakoupit nebo si půjčit hned. V jednom modelu americké ekonomiky vyšla bance, která svoje chyby neopravuje, nejlepší inflace 2,21 %, té, která je opravuje, 0,06 %. Podobně to dopadlo i dalším týmům, taky pro eurozónu (tabulka výš). Stojí to na tom, že bance lidé věří, a proto bych ten slib dal rovnou do zákona."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Stačilo by nechat dvojku a jen opravovat chyby.",
+     "url": "https://meta-analysis.cz/komentare/koruna/#n-dvojka-s-opravami",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "I to by bylo lepší než dnešek. V květnu 2023 jsem psal, že opravování chyb je důležitější než volba mezi nulou a dvojkou, a má to výhodu, že po menším zdražení by ceny nemusely klesat, stačilo by, aby pár let skoro nerostly. Proč přesto chci nulu? I při přesně dodržené dvojce by dnešní nákup za tisícovku stál za dvacet let skoro patnáct set. Při nule pořád tisíc."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Banka se netrefila ani do dvojky. Jak by se trefila do nuly?",
+     "url": "https://meta-analysis.cz/komentare/koruna/#n-netrefila",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Netrefila by se pokaždé. Jde o to, co se stane potom. Dnes se na chybu zapomene a ceny zůstanou výš. Podle mého návrhu by ji banka musela během několika let opravit."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Miroslav Singer jako guvernér vysvětloval, že nula je moc málo.",
+     "url": "https://meta-analysis.cz/komentare/koruna/#n-singer",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "V roce 2013 uvedl dva důvody. Statistika podle něj růst cen nadsazuje, takže aspoň jednoprocentní inflace jsou vlastně stálé ceny, a s klesajícími cenami si banka poradí mnohem hůř než s rostoucími. K prvnímu bych řekl, že nikdo přesně neví, jak velká ta chyba u nás je a kterým směrem jde. A ani nadsazená inflace podle příručky měnové ekonomie sama nestačí k tomu, aby se cíl zvedl. Druhý důvod je vážnější. Se stálými cenami by banka v klidných časech začínala snižovat úroky asi z jednoho procenta místo ze tří. Pomohl by jí ale slib, že ceny po propadu zase zvedne, a malá země má k tomu ještě kurz. Že oslabení koruny ceny zvedne, ukázala právě ČNB pod jeho vedením."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Studie, které s nulovými úroky počítají, vycházejí výš.",
+     "url": "https://meta-analysis.cz/komentare/koruna/#n-studie-ktere-s-nulovymi-uroky-pocitaji",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "S nulovými úroky počítá v našich datech hlavní výsledek devatenácti studií. Opravdu jim vychází vyšší inflace, v průměru 1,4 procenta, dvanáct z nich je ale taky pod dvojkou. Jiné započítávají, že zdražování ukrajuje z hotovosti, a těm vychází nižší. Kdybych si bral jen jedny nebo jen druhé, vyjde mi, co budu chtít. S kolegy proto bereme všech 116 studií jako celek a v průměru to vychází asi na 0,6 procenta."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Ve vlastní studii píšete, že to není verdikt proti dvojce.",
+     "url": "https://meta-analysis.cz/komentare/koruna/#n-ve-vlastni-studii-pisete-ze-to",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Píšeme, že se to tak nemá brát automaticky, protože se inflace měří nepřesně a modely se liší. V té samé studii ale stojí i závěr, že dvojka není číslo, ke kterému literatura ukazuje. Kolem dvou procent to v našem modelovém příkladu vychází, když se počítá s tím, že mzdy skoro nejdou snížit. Ani na tom se ale studie neshodnou, Coibion a kol. s takovými mzdami dostali skoro nulu. Ze 42 studií, které počítají s pomalými mzdami nebo s hranicí úroků, vychází přesto 28 pod dvěma procenty. A když banka svoje chyby opravuje, vychází v americkém modelu i s hranicí úroků skoro nula."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Inflace se měří špatně. Nula ve statistice by ve skutečnosti znamenala pokles cen.",
+     "url": "https://meta-analysis.cz/komentare/koruna/#n-inflace-se-meri-spatne-nula-ve",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Měří se nepřesně, jenže není jasné, kterým směrem u nás chyba jde. Statistici těžko zachytí, že je nové zboží lepší než staré, a růst cen tím nadsadí. V Americe vycházejí všechny takové chyby dohromady asi na 0,85 procentního bodu ročně. V našem indexu zase chybějí starší byty a domy, které dlouhodobě zdražují rychleji než zbytek nákupu. Když je ČNB zkusmo přidala, vyšla inflace v letech 2015 až 2020 v průměru asi o jeden bod vyšší. Tím ale změnila i to, co se měří, takže velikost chyby z toho přesně nepoznáme. Lepší měřítko nemáme, a tak bych používal tohle."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "A co když stát zvedne DPH nebo zavede vaši uhlíkovou daň?",
+     "url": "https://meta-analysis.cz/komentare/koruna/#n-dane",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ceny jednou povyskočí. ČNB takový skok už dnes při plnění cíle vynechává a se stálými cenami by to mohlo zůstat stejné. O takový skok by se posunula i cílová cena a odpovídala by za něj vláda, ne banka. Pravidlo by to muselo říct předem, aby si banka nemohla vybírat, co se počítá. Uhlíkovou daň navíc navrhuju místo dnešních příkazů, které ceny zvedají taky."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Doháníme Západ, ceny u nás růst musí.",
+     "url": "https://meta-analysis.cz/komentare/koruna/#n-dohanime-zapad-ceny-u-nas-rust",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Dohánět jde i přes silnější korunu. V eurech by české ceny a platy rostly dál, jen by se nepřepisovaly cenovky v obchodě. Koruna by ovšem musela posilovat asi o dvě procenta ročně rychleji než při dvouprocentním cíli. Vývozcům se to líbit nebude, i když by jim o ta dvě procenta pomaleji rostly mzdy a ceny od českých dodavatelů."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Cenová stabilita znamená nízkou a stabilní inflaci. ČNB Ústavu plní.",
+     "url": "https://meta-analysis.cz/komentare/koruna/#n-cenova-stabilita-znamena-nizkou-a-stabilni",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Banka to tak opravdu vykládá, cenová stabilita je podle ní „nikoliv nulová, ale mírně kladná a stabilní inflace“. O to, jestli tím Ústavu porušuje, se přít nechci. V článku 98 ale slovo inflace není, a kdo ho čte bez ekonomické školy, představí si ceny, které drží. Číslo nenajdete ani v zákoně o ČNB, dvojku si banka zvolila sama."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Dřív jste psal, že studie vycházejí na nulu. Teď 0,6 procenta. Tak proč chcete nulu?",
+     "url": "https://meta-analysis.cz/komentare/koruna/#n-driv-jste-psal-ze-studie-vychazeji",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Protože rozdíl mezi 0,6 procenta a nulou je malý a nula se dá slíbit jednou větou, za stovku koupíte za dvacet let totéž co dnes. A když banka svoje chyby opravuje, vychází skoro nula i v americkém modelu, kterému jinak vychází dvojka. Starší číslo jsem bral z přehledu, který sestavili dva ekonomové z amerického Fedu, a už ho nepoužívám. Studie jsme teď s kolegy posbírali a prošli sami."
      }
     }
    ]
@@ -220,149 +363,380 @@
  ]
 }
 </script>
-<style>
-  .nam { border-top: 1px solid var(--rule); margin: 0.8rem 0 1.6rem; }
-  .nam details { border-bottom: 1px solid var(--rule); scroll-margin-top: 0.5rem; }
-  .nam summary { min-height: 44px; margin-left: 1.15em; padding: 0.7rem 0; font-weight: 600; line-height: 1.4; cursor: pointer; list-style-position: outside; }
-  .nam summary::marker { color: var(--accent); }
-  .nam details:target summary { color: var(--accent); }
-  .nam details > p, .nam details > ul { margin-left: 1.3rem; }
-  .prose .nam details > p { margin-bottom: 0.8em; }
-  .prose .nam details > .kotva { margin-bottom: 0; font-size: 0.85rem; }
-  .kotva a { display: inline-block; min-height: 44px; padding: 0.6rem 0; color: var(--muted); }
-</style>
+<script>document.documentElement.className+=" has-js";</script>
 </head>
 <body>
 <header class="masthead">
   <div class="wrap">
     <p class="site-name"><a href="/komentare/">Komentáře<small>Tomáš Havránek, Zuzana Iršová Havránková</small></a></p>
-    <nav class="nav"><a href="/komentare/celostatni/">Celostátní</a><a href="/komentare/litomysl/">Litomyšl</a><a href="/komentare/rozhovory/">Rozhovory</a><a href="/komentare/english/">English</a><a href="/komentare/posts/">Posts</a></nav>
+    <nav class="nav"><a href="/komentare/celostatni/" aria-current="page">Celostátní</a><a href="/komentare/litomysl/">Litomyšl</a><a href="/komentare/rozhovory/">Rozhovory</a><a href="/komentare/english/">English</a><a href="/komentare/posts/">Posts</a></nav>
   </div>
 </header>
 <main>
   <div class="wrap">
     <article>
       <div class="article-head">
-        <h1>Koruna, která drží hodnotu: odpovědi na námitky</h1>
-        <div class="byline"><span>30. prosince 2026</span><span>Tomáš Havránek</span></div>
+        <h1>Proč by ČNB měla mířit na stálé ceny</h1>
+        <div class="byline"><span>29. prosince 2026</span><span>meta-analysis.cz</span><span>Tomáš Havránek</span></div>
       </div>
-      <div class="yt-item"><iframe class="yt" src="https://www.youtube-nocookie.com/embed/Qc0GFzi8I4A" srcdoc="&lt;!doctype html&gt;&lt;html lang=&quot;cs&quot;&gt;&lt;title&gt;Kdyby byl metr jako koruna, měl by dnes 26 centimetrů&lt;/title&gt;&lt;style&gt;*{margin:0;padding:0;box-sizing:border-box}html,body{height:100%;overflow:hidden;background:#000}a{position:absolute;inset:0;display:block;color:#fff}img{display:block;width:100%;height:100%;object-fit:contain}.p{position:absolute;width:56px;height:56px;margin:-28px 0 0 -28px;border-radius:50%;background:rgba(17,17,17,.9);box-shadow:0 0 0 2px rgba(255,255,255,.85);transition:background .15s}.p:after{content:&#x27;&#x27;;position:absolute;left:50%;top:50%;margin:-10px 0 0 -6px;border-style:solid;border-width:10px 0 10px 16px;border-color:transparent transparent transparent #fff}a:hover .p,a:focus-visible .p{background:#8c2f27}a:focus-visible{outline:3px solid #fff;outline-offset:-3px}.d{position:absolute;right:8px;bottom:8px;padding:2px 7px;border-radius:3px;font:600 13px/1.4 system-ui,-apple-system,&#x27;Segoe UI&#x27;,sans-serif;background:rgba(0,0,0,.72);font-variant-numeric:tabular-nums}&lt;/style&gt;&lt;a href=&quot;https://www.youtube-nocookie.com/embed/Qc0GFzi8I4A?autoplay=1&amp;amp;rel=0&quot; referrerpolicy=&quot;strict-origin-when-cross-origin&quot; aria-label=&quot;Přehrát video (4 minuty 9 sekund): Kdyby byl metr jako koruna, měl by dnes 26 centimetrů&quot;&gt;&lt;img src=&quot;/komentare/item-img/koruna-yt.jpg&quot; alt=&quot;&quot;&gt;&lt;span class=&quot;p&quot; style=&quot;left:36%;top:min(72%,calc(100% - 34px))&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;span class=&quot;d&quot; aria-hidden=&quot;true&quot;&gt;4:09&lt;/span&gt;&lt;/a&gt;" title="Video: Kdyby byl metr jako koruna, měl by dnes 26 centimetrů" allow="autoplay https://www.youtube-nocookie.com; encrypted-media https://www.youtube-nocookie.com; picture-in-picture https://www.youtube-nocookie.com; fullscreen https://www.youtube-nocookie.com; clipboard-write https://www.youtube-nocookie.com; web-share https://www.youtube-nocookie.com" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" loading="lazy"></iframe><p class="yt-alt"><a href="https://www.youtube.com/watch?v=Qc0GFzi8I4A" rel="external">Otevřít na YouTube</a></p><p class="yt-cred">Text i&nbsp;myšlenky jsou moje, čte je klon mého hlasu.</p></div>
+      <div class="yt-item"><div class="vf"><video controls playsinline preload="none" poster="/komentare/item-img/koruna-video.jpg" src="https://tjhavranek.github.io/media/komentare-2026/koruna.mp4" aria-label="Video: Proč by ČNB měla mířit na stálé ceny"><a href="https://tjhavranek.github.io/media/komentare-2026/koruna.mp4">Stáhnout video (MP4)</a></video><button type="button" class="vf-cover" aria-label="Přehrát video (4 minuty 9 sekund): Proč by ČNB měla mířit na stálé ceny" hidden><img src="/komentare/item-img/koruna-video.jpg" alt=""><span class="p" style="left:36%;top:min(72%,calc(100% - 34px))" aria-hidden="true"></span><span class="d" aria-hidden="true">4:09</span></button></div><script>document.querySelectorAll('.vf').forEach(function(f){var v=f.querySelector('video'),c=f.querySelector('.vf-cover');function go(){c.hidden=true;v.inert=false;}v.inert=true;c.hidden=false;v.addEventListener('play',go);c.addEventListener('click',function(){go();v.play();v.focus();});});</script><p class="yt-alt"><a href="https://tjhavranek.github.io/media/komentare-2026/koruna.mp4" rel="external">Otevřít video zvlášť</a></p><p class="yt-cred">Text i myšlenky jsou moje, čte je klon mého hlasu.</p></div>
       <div class="prose">
-<p>Česká národní banka chce, aby ceny rostly o&nbsp;dvě procenta ročně. Já ve videu navrhuju stálé ceny: průměrný nákup by za dvacet let stál totéž co dnes, a&nbsp;kdyby ceny ujely nahoru nebo dolů, banka by je během několika let pomalu vrátila.</p>
+<div class="arg"><p class="teze">Česká národní banka chce, aby ceny rostly o dvě procenta ročně. Navrhuju stálé ceny. Průměrný nákup by za dvacet let stál totéž co dnes, a kdyby ceny ujely nahoru nebo dolů, banka by je během několika let pomalu vrátila.</p>
+<ul class="cisla"><li><b>26 Kč</b> <span>stál v lednu 1993 nákup, za který dnes dáte stokorunu</span></li><li><b>90 ze 116</b> <span>studií vychází nejlepší inflace pod dvěma procenty, 58 z nich nula nebo míň</span></li><li><b>kolem nuly</b> <span>vychází nejlepší inflace ve výpočtech, kde banka svoje chyby opravuje a lidé jí to věří</span></li></ul>
+
+<details class="prepis" id="prepis"><summary>Přepis videa (4 minuty)</summary>
+<p>Kdyby byl metr jako koruna, měl by dnes šestadvacet centimetrů. Za stokorunu totiž koupíte to, co v roce 1993 za šestadvacet korun. Výplaty mezitím rostly, to ano. O přidání si ale můžete říct. Úspory si o něj neřeknou.</p>
+<p>Nejvíc koruna ztratila v devadesátých letech. Zkracujeme ji ale dál, a schválně. Česká národní banka od roku 2010 míří na růst cen o dvě procenta ročně. I kdyby se pokaždé přesně trefila, za pětatřicet let koupíte za stovku polovinu.</p>
+<p>A když se netrefí? Zdražení nám už nikdo nevrátí. V únoru 2024 byla inflace zase přesně na cíli, dvě procenta. Jenže nákup, který dva roky předtím stál tisíc korun, už stál skoro tisíc dvě stě. Banka totiž neopravuje svoje minulé chyby. Ceny jsou dnes o třiadvacet procent výš, než kdyby od roku 2010 rostly o dvě procenta ročně.</p>
+<p>Kde se ta dvě procenta vzala? Na Novém Zélandu. Ministr financí tam v roce 1988 v televizi řekl, že chce inflaci mezi nulou a jedním procentem. Vzniklo z toho pásmo od nuly do dvou. Dvojka tam byla strop. My ji máme za cíl. V národní bance jsem pracoval deset let a dlouho mě ani nenapadlo zeptat se, proč zrovna dvě. Dvojku mají přece i v Americe a v eurozóně.</p>
+<p>A co na to věda? S kolegy jsme shrnuli zhruba stovku studií, které počítají, jaká inflace je pro ekonomiku nejlepší. Řada z nich bere v úvahu i to, co vás možná napadá: že se mzdy mění jen pomalu nebo že úroky nejdou moc pod nulu. I těm většinou vychází míň než dvě procenta. A dohromady stejně čtyři z pěti vycházejí pod dvěma procenty. Celkově to vychází kolem půl procenta.</p>
+<p>V Ústavě se o národní bance píše: Hlavním cílem její činnosti je péče o cenovou stabilitu. Lidsky řečeno: dáte dceři stokorunu do prasátka, a až ji za dvacet let vyndá, koupí si za ni totéž co dnes. Je to jednoduché a nemusíte hádat, co si za úspory jednou koupíte. Kdo to chce vyměnit za zdražování o dvě procenta ročně, měl by k tomu mít opravdu silný důkaz. Bez takového důkazu má banka mířit na stálé ceny.</p>
+<p>Jak by to fungovalo? Zdražení z minulých let už vracet nebudeme, prudký pokles cen by mohl položit firmy i lidi, kteří mají dluh. Ale dnešní sobotní nákup za tisícovku by stál tisícovku i za dvacet let. Rohlíky můžou zdražit a mléko zlevnit. Když ceny ujedou nahoru, banka je během několika let pomalu vrátí. A když v krizi spadnou, zase je zvedne.</p>
+<p>Hlavní argument pro dvojku je tenhle: v krizi banka pomáhá tím, že sníží úroky. Moc pod nulu s nimi ale nemůže. Když ceny každý rok trochu rostou, bývají úroky vyšší a banka má z čeho ubírat. V jednom známém modelu proto vychází nejlepší inflace kolem dvou procent. Když ale banka svoje chyby opravuje a lidi s tím počítají, vyjde v něm skoro nula. Slib, že ceny po propadu zase vrátí, totiž pomáhá podobně jako nižší úroky.</p>
+<p>A že bez zdražování přestaneme nakupovat? Švýcaři měli v roce 2021 stejné ceny jako v roce 2008 a ekonomika jim mezitím vyrostla o víc než pětinu.</p>
+<p>Pro metr máme u Paříže Úřad pro míry a váhy. V Praze Na Příkopě má být takový úřad pro korunu.</p>
+</details>
+
+<nav aria-label="Obsah stránky"><ul class="obsah"><li><a href="#navrh">Co přesně navrhuju</a></li><li><a href="#argumenty">Hlavní argumenty</a></li><li><a href="#slabiny">Co proti tomu opravdu mluví</a></li><li><a href="#namitky">Co lidé namítají (26)</a></li><li><a href="#vyvoj">Co o tom píšu od roku 2017</a></li><li><a href="#zdroje">Zdroje</a></li></ul></nav>
+
+<h2 id="navrh">Co přesně navrhuju</h2>
+<ul>
+<li><strong>Cílem jsou stálé ceny.</strong> Rohlíky můžou zdražit a mléko zlevnit, průměrný nákup má ale stát pořád zhruba stejně. Měřit by se to dalo stejným indexem, jaký ČNB používá dnes.</li>
+<li><strong>Odchylky se opravují oběma směry.</strong> Když ceny ujedou nahoru, banka je během několika let pomalu vrátí. Když v krizi spadnou, zase je zvedne.</li>
+<li><strong>Zdražení z minulých let už nikdo nevrací.</strong> Ceny by musely spadnout asi o pětinu a to by vzalo práci spoustě lidí.</li>
+<li><strong>Slib bych dal do zákona</strong>, aby se na něj dalo spolehnout i za deset let a s jiným vedením banky. O úrocích by dál rozhodovala sama banka.</li>
+</ul>
+
+<h2 id="argumenty">Hlavní argumenty</h2>
+<h3>1. Dvě procenta ročně ukrojí za pětatřicet let z koruny polovinu</h3>
+<p>A to v případě, že se banka pokaždé přesně trefí. Nejvíc koruna ztratila v devadesátých letech, kdy ceny rostly kolem deseti procent ročně. Od ledna 2010, kdy platí dvouprocentní cíl, ale přišla o dalších víc než čtyřicet procent kupní síly. Banka svoje chyby neopravuje a nikdy ani neslíbila, že to udělá. Ceny jsou dnes o 23 % výš, než kdyby od té doby rostly přesně o dvě procenta ročně. Dvouprocentní cíl vám neřekne, co si za peníze koupíte za dvacet let. Stálé ceny ano.</p>
+<figure class="graf"><figcaption>Co zbylo ze stokoruny z ledna 1993</figcaption>
+<svg class="siroky" role="img" aria-label="Kupní síla stokoruny v cenách ledna 1993. V lednu 2000 to bylo 58 korun, v lednu 2010, kdy začal platit dvouprocentní cíl, 45 korun, v lednu 2020 necelých 38 korun a v listopadu 2026 asi 26 korun." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330">
+<line x1="8.0" y1="296.0" x2="660.0" y2="296.0" stroke="var(--muted,#6a6660)" stroke-width="1"/>
+<text x="666.0" y="301.0" text-anchor="start" fill="var(--muted,#6a6660)" font-size="13.6" font-weight="400">0 Kč</text>
+<line x1="8.0" y1="228.5" x2="660.0" y2="228.5" stroke="var(--rule,#d8d3cb)" stroke-width="1"/>
+<text x="666.0" y="233.5" text-anchor="start" fill="var(--muted,#6a6660)" font-size="13.6" font-weight="400">25</text>
+<line x1="8.0" y1="161.0" x2="660.0" y2="161.0" stroke="var(--rule,#d8d3cb)" stroke-width="1"/>
+<text x="666.0" y="166.0" text-anchor="start" fill="var(--muted,#6a6660)" font-size="13.6" font-weight="400">50</text>
+<line x1="8.0" y1="93.5" x2="660.0" y2="93.5" stroke="var(--rule,#d8d3cb)" stroke-width="1"/>
+<text x="666.0" y="98.5" text-anchor="start" fill="var(--muted,#6a6660)" font-size="13.6" font-weight="400">75</text>
+<line x1="8.0" y1="26.0" x2="660.0" y2="26.0" stroke="var(--rule,#d8d3cb)" stroke-width="1"/>
+<text x="666.0" y="31.0" text-anchor="start" fill="var(--muted,#6a6660)" font-size="13.6" font-weight="400">100 Kč</text>
+<path d="M8.0,296.0L8.0,26.0L9.6,30.0L11.2,31.5L12.8,32.9L14.4,33.8L16.0,36.4L17.6,37.0L19.2,37.5L20.8,40.1L22.4,42.3L24.0,44.2L25.6,46.8L27.2,52.7L28.8,53.7L30.4,54.2L32.0,55.2L33.6,56.2L35.2,59.1L36.8,59.8L38.4,61.5L40.0,64.5L41.6,66.7L43.2,68.5L44.8,70.0L46.4,72.8L48.0,75.0L49.5,75.0L51.1,77.1L52.7,78.0L54.3,80.5L55.9,80.5L57.5,80.5L59.1,82.1L60.7,83.7L62.3,85.3L63.9,86.1L65.5,91.0L67.1,92.1L68.7,93.2L70.3,94.3L71.9,95.0L73.5,96.8L75.1,98.9L76.7,99.2L78.3,99.6L79.9,100.6L81.5,101.6L83.1,102.9L84.7,105.2L86.3,105.9L87.9,106.2L89.5,107.4L91.1,107.8L92.7,109.6L94.3,115.9L95.9,117.0L97.5,118.1L99.1,119.2L100.7,119.8L102.3,120.6L103.9,127.2L105.5,128.2L107.1,128.7L108.7,129.2L110.3,129.2L111.9,129.9L113.5,133.0L115.1,132.5L116.7,132.8L118.3,132.5L119.9,132.1L121.5,131.8L123.1,133.0L124.7,133.0L126.3,133.0L127.9,133.3L129.5,133.3L131.0,133.3L132.6,134.7L134.2,134.9L135.8,134.7L137.4,134.9L139.0,135.3L140.6,135.6L142.2,138.3L143.8,138.7L145.4,138.7L147.0,138.5L148.6,138.7L150.2,139.8L151.8,140.6L153.4,140.9L155.0,140.9L156.6,141.3L158.2,141.5L159.8,141.7L161.4,144.6L163.0,144.6L164.6,144.8L166.2,145.2L167.8,146.2L169.4,147.8L171.0,149.3L172.6,149.1L174.2,147.8L175.8,147.8L177.4,147.8L179.0,147.8L180.6,150.3L182.2,150.3L183.8,150.3L185.4,150.3L187.0,150.1L188.6,149.5L190.2,150.3L191.8,150.1L193.4,149.3L195.0,148.7L196.6,148.6L198.2,148.7L199.8,149.5L201.4,149.9L203.0,149.7L204.6,150.1L206.2,150.1L207.8,150.1L209.4,150.3L211.0,149.9L212.5,149.3L214.1,149.3L215.7,150.1L217.3,150.3L218.9,152.9L220.5,153.2L222.1,153.2L223.7,153.2L225.3,153.9L226.9,154.1L228.5,154.6L230.1,154.6L231.7,153.4L233.3,154.1L234.9,154.1L236.5,154.1L238.1,155.2L239.7,155.5L241.3,155.3L242.9,155.5L244.5,155.7L246.1,156.6L247.7,156.9L249.3,156.9L250.9,156.6L252.5,157.8L254.1,157.4L255.7,157.2L257.3,159.3L258.9,159.3L260.5,159.3L262.1,159.3L263.7,159.9L265.3,160.2L266.9,160.9L268.5,161.2L270.1,160.2L271.7,159.4L273.3,159.4L274.9,159.6L276.5,160.9L278.1,161.2L279.7,161.7L281.3,162.7L282.9,163.1L284.5,163.4L286.1,164.1L287.7,164.5L289.3,164.1L290.9,164.8L292.5,166.0L294.0,166.6L295.6,170.4L297.2,170.8L298.8,170.6L300.4,171.1L302.0,171.6L303.6,171.9L305.2,172.6L306.8,172.4L308.4,172.2L310.0,172.2L311.6,171.5L313.2,171.2L314.8,173.1L316.4,173.1L318.0,173.4L319.6,173.2L321.2,173.2L322.8,173.2L324.4,172.8L326.0,172.6L327.6,172.2L329.2,172.0L330.8,172.2L332.4,172.4L334.0,173.9L335.6,173.9L337.2,174.2L338.8,174.7L340.4,174.8L342.0,174.8L343.6,175.2L345.2,174.8L346.8,174.6L348.4,174.3L350.0,174.6L351.6,175.2L353.2,176.0L354.8,176.1L356.4,176.2L358.0,176.5L359.6,177.1L361.2,177.0L362.8,177.2L364.4,177.0L366.0,176.7L367.6,177.0L369.2,177.5L370.8,178.0L372.4,180.0L374.0,180.4L375.5,180.5L377.1,180.5L378.7,180.8L380.3,181.0L381.9,180.9L383.5,180.8L385.1,180.6L386.7,181.0L388.3,180.6L389.9,180.8L391.5,182.3L393.1,182.4L394.7,182.5L396.3,182.5L397.9,182.3L399.5,182.7L401.1,182.5L402.7,182.3L404.3,181.8L405.9,182.0L407.5,181.9L409.1,182.4L410.7,182.5L412.3,182.6L413.9,182.6L415.5,182.6L417.1,182.7L418.7,182.7L420.3,183.1L421.9,182.9L423.5,182.6L425.1,182.8L426.7,182.5L428.3,182.5L429.9,182.5L431.5,182.7L433.1,182.8L434.7,183.2L436.3,183.5L437.9,183.6L439.5,183.5L441.1,183.3L442.7,183.1L444.3,183.1L445.9,182.6L447.5,182.5L449.1,183.2L450.7,183.3L452.3,183.2L453.9,183.8L455.5,183.6L457.0,183.7L458.6,184.1L460.2,184.0L461.8,183.6L463.4,184.0L465.0,184.4L466.6,184.7L468.2,185.6L469.8,186.0L471.4,186.0L473.0,186.0L474.6,186.2L476.2,186.2L477.8,186.8L479.4,186.7L481.0,186.6L482.6,187.1L484.2,187.2L485.8,187.3L487.4,187.9L489.0,187.9L490.6,187.8L492.2,188.1L493.8,188.6L495.4,189.0L497.0,189.2L498.6,189.3L500.2,189.0L501.8,189.4L503.4,189.3L505.0,189.4L506.6,190.5L508.2,190.7L509.8,190.9L511.4,191.0L513.0,191.7L514.6,191.9L516.2,192.3L517.8,192.4L519.4,191.8L521.0,192.3L522.6,192.6L524.2,192.8L525.8,194.2L527.4,194.5L529.0,194.4L530.6,194.2L532.2,194.6L533.8,195.2L535.4,195.7L537.0,195.7L538.5,195.1L540.1,195.2L541.7,195.2L543.3,195.1L544.9,196.4L546.5,196.6L548.1,196.8L549.7,197.3L551.3,197.4L552.9,198.0L554.5,199.0L556.1,199.6L557.7,199.8L559.3,200.8L560.9,200.9L562.5,201.3L564.1,205.4L565.7,206.5L567.3,208.0L568.9,209.5L570.5,211.0L572.1,212.3L573.7,213.4L575.3,213.8L576.9,214.5L578.5,213.3L580.1,214.2L581.7,214.2L583.3,218.9L584.9,219.3L586.5,219.4L588.1,219.3L589.7,219.5L591.3,219.7L592.9,220.1L594.5,220.2L596.1,219.7L597.7,219.7L599.3,219.8L600.9,219.5L602.5,220.6L604.1,220.8L605.7,220.9L607.3,221.4L608.9,221.4L610.5,221.2L612.1,221.7L613.7,221.9L615.3,221.6L616.9,221.8L618.5,221.9L620.0,221.7L621.6,222.7L623.2,222.8L624.8,222.8L626.4,222.8L656.8,225.8L656.8,296.0Z" fill="var(--accent,#8c2f27)" opacity="0.1"/>
+<path d="M8.0,26.0L9.6,30.0L11.2,31.5L12.8,32.9L14.4,33.8L16.0,36.4L17.6,37.0L19.2,37.5L20.8,40.1L22.4,42.3L24.0,44.2L25.6,46.8L27.2,52.7L28.8,53.7L30.4,54.2L32.0,55.2L33.6,56.2L35.2,59.1L36.8,59.8L38.4,61.5L40.0,64.5L41.6,66.7L43.2,68.5L44.8,70.0L46.4,72.8L48.0,75.0L49.5,75.0L51.1,77.1L52.7,78.0L54.3,80.5L55.9,80.5L57.5,80.5L59.1,82.1L60.7,83.7L62.3,85.3L63.9,86.1L65.5,91.0L67.1,92.1L68.7,93.2L70.3,94.3L71.9,95.0L73.5,96.8L75.1,98.9L76.7,99.2L78.3,99.6L79.9,100.6L81.5,101.6L83.1,102.9L84.7,105.2L86.3,105.9L87.9,106.2L89.5,107.4L91.1,107.8L92.7,109.6L94.3,115.9L95.9,117.0L97.5,118.1L99.1,119.2L100.7,119.8L102.3,120.6L103.9,127.2L105.5,128.2L107.1,128.7L108.7,129.2L110.3,129.2L111.9,129.9L113.5,133.0L115.1,132.5L116.7,132.8L118.3,132.5L119.9,132.1L121.5,131.8L123.1,133.0L124.7,133.0L126.3,133.0L127.9,133.3L129.5,133.3L131.0,133.3L132.6,134.7L134.2,134.9L135.8,134.7L137.4,134.9L139.0,135.3L140.6,135.6L142.2,138.3L143.8,138.7L145.4,138.7L147.0,138.5L148.6,138.7L150.2,139.8L151.8,140.6L153.4,140.9L155.0,140.9L156.6,141.3L158.2,141.5L159.8,141.7L161.4,144.6L163.0,144.6L164.6,144.8L166.2,145.2L167.8,146.2L169.4,147.8L171.0,149.3L172.6,149.1L174.2,147.8L175.8,147.8L177.4,147.8L179.0,147.8L180.6,150.3L182.2,150.3L183.8,150.3L185.4,150.3L187.0,150.1L188.6,149.5L190.2,150.3L191.8,150.1L193.4,149.3L195.0,148.7L196.6,148.6L198.2,148.7L199.8,149.5L201.4,149.9L203.0,149.7L204.6,150.1L206.2,150.1L207.8,150.1L209.4,150.3L211.0,149.9L212.5,149.3L214.1,149.3L215.7,150.1L217.3,150.3L218.9,152.9L220.5,153.2L222.1,153.2L223.7,153.2L225.3,153.9L226.9,154.1L228.5,154.6L230.1,154.6L231.7,153.4L233.3,154.1L234.9,154.1L236.5,154.1L238.1,155.2L239.7,155.5L241.3,155.3L242.9,155.5L244.5,155.7L246.1,156.6L247.7,156.9L249.3,156.9L250.9,156.6L252.5,157.8L254.1,157.4L255.7,157.2L257.3,159.3L258.9,159.3L260.5,159.3L262.1,159.3L263.7,159.9L265.3,160.2L266.9,160.9L268.5,161.2L270.1,160.2L271.7,159.4L273.3,159.4L274.9,159.6L276.5,160.9L278.1,161.2L279.7,161.7L281.3,162.7L282.9,163.1L284.5,163.4L286.1,164.1L287.7,164.5L289.3,164.1L290.9,164.8L292.5,166.0L294.0,166.6L295.6,170.4L297.2,170.8L298.8,170.6L300.4,171.1L302.0,171.6L303.6,171.9L305.2,172.6L306.8,172.4L308.4,172.2L310.0,172.2L311.6,171.5L313.2,171.2L314.8,173.1L316.4,173.1L318.0,173.4L319.6,173.2L321.2,173.2L322.8,173.2L324.4,172.8L326.0,172.6L327.6,172.2L329.2,172.0L330.8,172.2L332.4,172.4L334.0,173.9L335.6,173.9L337.2,174.2L338.8,174.7L340.4,174.8L342.0,174.8L343.6,175.2L345.2,174.8L346.8,174.6L348.4,174.3L350.0,174.6L351.6,175.2L353.2,176.0L354.8,176.1L356.4,176.2L358.0,176.5L359.6,177.1L361.2,177.0L362.8,177.2L364.4,177.0L366.0,176.7L367.6,177.0L369.2,177.5L370.8,178.0L372.4,180.0L374.0,180.4L375.5,180.5L377.1,180.5L378.7,180.8L380.3,181.0L381.9,180.9L383.5,180.8L385.1,180.6L386.7,181.0L388.3,180.6L389.9,180.8L391.5,182.3L393.1,182.4L394.7,182.5L396.3,182.5L397.9,182.3L399.5,182.7L401.1,182.5L402.7,182.3L404.3,181.8L405.9,182.0L407.5,181.9L409.1,182.4L410.7,182.5L412.3,182.6L413.9,182.6L415.5,182.6L417.1,182.7L418.7,182.7L420.3,183.1L421.9,182.9L423.5,182.6L425.1,182.8L426.7,182.5L428.3,182.5L429.9,182.5L431.5,182.7L433.1,182.8L434.7,183.2L436.3,183.5L437.9,183.6L439.5,183.5L441.1,183.3L442.7,183.1L444.3,183.1L445.9,182.6L447.5,182.5L449.1,183.2L450.7,183.3L452.3,183.2L453.9,183.8L455.5,183.6L457.0,183.7L458.6,184.1L460.2,184.0L461.8,183.6L463.4,184.0L465.0,184.4L466.6,184.7L468.2,185.6L469.8,186.0L471.4,186.0L473.0,186.0L474.6,186.2L476.2,186.2L477.8,186.8L479.4,186.7L481.0,186.6L482.6,187.1L484.2,187.2L485.8,187.3L487.4,187.9L489.0,187.9L490.6,187.8L492.2,188.1L493.8,188.6L495.4,189.0L497.0,189.2L498.6,189.3L500.2,189.0L501.8,189.4L503.4,189.3L505.0,189.4L506.6,190.5L508.2,190.7L509.8,190.9L511.4,191.0L513.0,191.7L514.6,191.9L516.2,192.3L517.8,192.4L519.4,191.8L521.0,192.3L522.6,192.6L524.2,192.8L525.8,194.2L527.4,194.5L529.0,194.4L530.6,194.2L532.2,194.6L533.8,195.2L535.4,195.7L537.0,195.7L538.5,195.1L540.1,195.2L541.7,195.2L543.3,195.1L544.9,196.4L546.5,196.6L548.1,196.8L549.7,197.3L551.3,197.4L552.9,198.0L554.5,199.0L556.1,199.6L557.7,199.8L559.3,200.8L560.9,200.9L562.5,201.3L564.1,205.4L565.7,206.5L567.3,208.0L568.9,209.5L570.5,211.0L572.1,212.3L573.7,213.4L575.3,213.8L576.9,214.5L578.5,213.3L580.1,214.2L581.7,214.2L583.3,218.9L584.9,219.3L586.5,219.4L588.1,219.3L589.7,219.5L591.3,219.7L592.9,220.1L594.5,220.2L596.1,219.7L597.7,219.7L599.3,219.8L600.9,219.5L602.5,220.6L604.1,220.8L605.7,220.9L607.3,221.4L608.9,221.4L610.5,221.2L612.1,221.7L613.7,221.9L615.3,221.6L616.9,221.8L618.5,221.9L620.0,221.7L621.6,222.7L623.2,222.8L624.8,222.8L626.4,222.8L656.8,225.8" fill="none" stroke="var(--accent,#8c2f27)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="656.8" cy="225.8" r="5.5" fill="var(--accent,#8c2f27)"/>
+<text x="660.8" y="249.8" text-anchor="end" fill="var(--accent,#8c2f27)" font-size="20.9" font-weight="600">26 Kč</text>
+<circle cx="334.0" cy="173.9" r="4.5" fill="var(--accent,#8c2f27)"/>
+<text x="342.0" y="161.9" text-anchor="start" fill="var(--text,#1b1a18)" font-size="14.3" font-weight="400">od roku 2010 cíl 2 %</text>
+<text x="8.0" y="320.0" text-anchor="start" fill="var(--muted,#6a6660)" font-size="13.6" font-weight="400">1993</text>
+<text x="142.2" y="320.0" text-anchor="middle" fill="var(--muted,#6a6660)" font-size="13.6" font-weight="400">2000</text>
+<text x="334.0" y="320.0" text-anchor="middle" fill="var(--muted,#6a6660)" font-size="13.6" font-weight="400">2010</text>
+<text x="525.8" y="320.0" text-anchor="middle" fill="var(--muted,#6a6660)" font-size="13.6" font-weight="400">2020</text>
+</svg>
+<svg class="uzky" role="img" aria-label="Kupní síla stokoruny v cenách ledna 1993. V lednu 2000 to bylo 58 korun, v lednu 2010, kdy začal platit dvouprocentní cíl, 45 korun, v lednu 2020 necelých 38 korun a v listopadu 2026 asi 26 korun." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 290">
+<line x1="8.0" y1="256.0" x2="314.0" y2="256.0" stroke="var(--muted,#6a6660)" stroke-width="1"/>
+<text x="320.0" y="261.0" text-anchor="start" fill="var(--muted,#6a6660)" font-size="13.2" font-weight="400">0 Kč</text>
+<line x1="8.0" y1="198.5" x2="314.0" y2="198.5" stroke="var(--rule,#d8d3cb)" stroke-width="1"/>
+<text x="320.0" y="203.5" text-anchor="start" fill="var(--muted,#6a6660)" font-size="13.2" font-weight="400">25</text>
+<line x1="8.0" y1="141.0" x2="314.0" y2="141.0" stroke="var(--rule,#d8d3cb)" stroke-width="1"/>
+<text x="320.0" y="146.0" text-anchor="start" fill="var(--muted,#6a6660)" font-size="13.2" font-weight="400">50</text>
+<line x1="8.0" y1="83.5" x2="314.0" y2="83.5" stroke="var(--rule,#d8d3cb)" stroke-width="1"/>
+<text x="320.0" y="88.5" text-anchor="start" fill="var(--muted,#6a6660)" font-size="13.2" font-weight="400">75</text>
+<line x1="8.0" y1="26.0" x2="314.0" y2="26.0" stroke="var(--rule,#d8d3cb)" stroke-width="1"/>
+<text x="320.0" y="31.0" text-anchor="start" fill="var(--muted,#6a6660)" font-size="13.2" font-weight="400">100 Kč</text>
+<path d="M8.0,256.0L8.0,26.0L8.7,29.4L9.5,30.6L10.2,31.9L11.0,32.7L11.8,34.9L12.5,35.4L13.2,35.8L14.0,38.0L14.8,39.9L15.5,41.5L16.3,43.7L17.0,48.8L17.7,49.6L18.5,50.1L19.2,50.9L20.0,51.7L20.8,54.2L21.5,54.8L22.2,56.2L23.0,58.8L23.8,60.7L24.5,62.2L25.3,63.5L26.0,65.9L26.7,67.7L27.5,67.7L28.2,69.5L29.0,70.3L29.8,72.4L30.5,72.4L31.2,72.4L32.0,73.8L32.8,75.2L33.5,76.5L34.3,77.2L35.0,81.4L35.7,82.3L36.5,83.3L37.2,84.2L38.0,84.8L38.8,86.3L39.5,88.1L40.2,88.4L41.0,88.7L41.8,89.5L42.5,90.4L43.3,91.5L44.0,93.5L44.7,94.0L45.5,94.3L46.2,95.4L47.0,95.6L47.8,97.2L48.5,102.6L49.2,103.5L50.0,104.5L50.8,105.4L51.5,105.9L52.3,106.6L53.0,112.2L53.7,113.0L54.5,113.5L55.2,113.9L56.0,113.9L56.8,114.5L57.5,117.2L58.2,116.8L59.0,117.0L59.8,116.8L60.5,116.4L61.3,116.2L62.0,117.2L62.7,117.2L63.5,117.2L64.2,117.4L65.0,117.4L65.8,117.4L66.5,118.6L67.2,118.8L68.0,118.6L68.8,118.8L69.5,119.1L70.3,119.3L71.0,121.6L71.7,122.0L72.5,122.0L73.2,121.8L74.0,122.0L74.8,122.9L75.5,123.7L76.2,123.8L77.0,123.8L77.8,124.2L78.5,124.4L79.3,124.6L80.0,127.0L80.7,127.0L81.5,127.2L82.2,127.5L83.0,128.4L83.8,129.7L84.5,131.0L85.2,130.9L86.0,129.7L86.7,129.7L87.5,129.7L88.3,129.7L89.0,131.9L89.7,131.9L90.5,131.9L91.2,131.9L92.0,131.7L92.8,131.2L93.5,131.9L94.2,131.7L95.0,131.0L95.8,130.6L96.5,130.4L97.3,130.6L98.0,131.2L98.7,131.5L99.5,131.4L100.2,131.7L101.0,131.7L101.8,131.7L102.5,131.9L103.2,131.5L104.0,131.0L104.8,131.0L105.5,131.7L106.3,131.9L107.0,134.1L107.7,134.4L108.5,134.4L109.2,134.4L110.0,135.0L110.8,135.1L111.5,135.6L112.2,135.6L113.0,134.5L113.8,135.1L114.5,135.1L115.3,135.1L116.0,136.0L116.7,136.3L117.5,136.2L118.2,136.3L119.0,136.5L119.8,137.2L120.5,137.5L121.2,137.5L122.0,137.2L122.8,138.2L123.5,137.9L124.3,137.8L125.0,139.5L125.7,139.5L126.5,139.5L127.2,139.5L128.0,140.1L128.8,140.4L129.5,140.9L130.2,141.2L131.0,140.4L131.8,139.7L132.5,139.7L133.3,139.8L134.0,140.9L134.7,141.2L135.5,141.6L136.2,142.4L137.0,142.8L137.8,143.1L138.5,143.6L139.2,144.0L140.0,143.6L140.8,144.3L141.5,145.3L142.3,145.8L143.0,149.0L143.7,149.3L144.5,149.2L145.2,149.6L146.0,150.0L146.8,150.3L147.5,150.9L148.2,150.7L149.0,150.5L149.8,150.5L150.5,149.9L151.3,149.7L152.0,151.3L152.7,151.3L153.5,151.5L154.2,151.4L155.0,151.4L155.8,151.4L156.5,151.1L157.2,150.9L158.0,150.5L158.8,150.4L159.5,150.5L160.3,150.7L161.0,152.0L161.7,152.0L162.5,152.2L163.2,152.7L164.0,152.8L164.8,152.8L165.5,153.1L166.2,152.8L167.0,152.5L167.8,152.3L168.5,152.5L169.3,153.1L170.0,153.8L170.7,153.9L171.5,154.0L172.2,154.2L173.0,154.7L173.8,154.6L174.5,154.8L175.2,154.6L176.0,154.4L176.8,154.6L177.5,155.0L178.3,155.5L179.0,157.2L179.7,157.5L180.5,157.6L181.2,157.6L182.0,157.8L182.8,158.0L183.5,157.9L184.2,157.8L185.0,157.7L185.8,158.0L186.5,157.7L187.3,157.8L188.0,159.1L188.7,159.2L189.5,159.3L190.2,159.3L191.0,159.1L191.8,159.5L192.5,159.3L193.2,159.1L194.0,158.7L194.8,158.9L195.5,158.8L196.3,159.2L197.0,159.3L197.7,159.4L198.5,159.4L199.2,159.4L200.0,159.5L200.8,159.5L201.5,159.8L202.2,159.7L203.0,159.4L203.7,159.6L204.5,159.3L205.3,159.3L206.0,159.3L206.7,159.5L207.5,159.6L208.2,159.9L209.0,160.2L209.8,160.3L210.5,160.2L211.2,160.0L212.0,159.8L212.8,159.8L213.5,159.4L214.3,159.3L215.0,159.9L215.7,160.0L216.5,159.9L217.2,160.5L218.0,160.3L218.8,160.4L219.5,160.6L220.2,160.6L221.0,160.3L221.8,160.6L222.5,160.9L223.3,161.2L224.0,162.0L224.7,162.3L225.5,162.3L226.2,162.3L227.0,162.5L227.8,162.5L228.5,163.0L229.2,162.9L230.0,162.8L230.8,163.2L231.5,163.3L232.3,163.4L233.0,163.9L233.7,163.9L234.5,163.8L235.2,164.1L236.0,164.5L236.8,164.9L237.5,165.1L238.2,165.1L239.0,164.9L239.8,165.2L240.5,165.1L241.3,165.2L242.0,166.2L242.7,166.3L243.5,166.5L244.2,166.6L245.0,167.2L245.8,167.3L246.5,167.7L247.2,167.7L248.0,167.2L248.8,167.7L249.5,167.9L250.3,168.1L251.0,169.3L251.7,169.6L252.5,169.5L253.2,169.3L254.0,169.6L254.8,170.2L255.5,170.6L256.2,170.6L257.0,170.0L257.8,170.2L258.5,170.2L259.3,170.0L260.0,171.2L260.7,171.3L261.5,171.5L262.2,171.9L263.0,172.0L263.8,172.5L264.5,173.3L265.2,173.9L266.0,174.0L266.8,174.9L267.5,175.0L268.3,175.4L269.0,178.8L269.7,179.8L270.5,181.0L271.2,182.3L272.0,183.6L272.8,184.7L273.5,185.7L274.2,186.0L275.0,186.5L275.8,185.5L276.5,186.3L277.3,186.3L278.0,190.3L278.7,190.7L279.5,190.8L280.2,190.6L281.0,190.8L281.8,191.0L282.5,191.3L283.2,191.5L284.0,191.0L284.8,191.0L285.5,191.1L286.3,190.8L287.0,191.8L287.7,191.9L288.5,192.0L289.2,192.5L290.0,192.5L290.8,192.3L291.5,192.7L292.2,192.9L293.0,192.6L293.8,192.8L294.5,192.9L295.3,192.7L296.0,193.5L296.7,193.6L297.5,193.7L298.2,193.6L312.5,196.2L312.5,256.0Z" fill="var(--accent,#8c2f27)" opacity="0.1"/>
+<path d="M8.0,26.0L8.7,29.4L9.5,30.6L10.2,31.9L11.0,32.7L11.8,34.9L12.5,35.4L13.2,35.8L14.0,38.0L14.8,39.9L15.5,41.5L16.3,43.7L17.0,48.8L17.7,49.6L18.5,50.1L19.2,50.9L20.0,51.7L20.8,54.2L21.5,54.8L22.2,56.2L23.0,58.8L23.8,60.7L24.5,62.2L25.3,63.5L26.0,65.9L26.7,67.7L27.5,67.7L28.2,69.5L29.0,70.3L29.8,72.4L30.5,72.4L31.2,72.4L32.0,73.8L32.8,75.2L33.5,76.5L34.3,77.2L35.0,81.4L35.7,82.3L36.5,83.3L37.2,84.2L38.0,84.8L38.8,86.3L39.5,88.1L40.2,88.4L41.0,88.7L41.8,89.5L42.5,90.4L43.3,91.5L44.0,93.5L44.7,94.0L45.5,94.3L46.2,95.4L47.0,95.6L47.8,97.2L48.5,102.6L49.2,103.5L50.0,104.5L50.8,105.4L51.5,105.9L52.3,106.6L53.0,112.2L53.7,113.0L54.5,113.5L55.2,113.9L56.0,113.9L56.8,114.5L57.5,117.2L58.2,116.8L59.0,117.0L59.8,116.8L60.5,116.4L61.3,116.2L62.0,117.2L62.7,117.2L63.5,117.2L64.2,117.4L65.0,117.4L65.8,117.4L66.5,118.6L67.2,118.8L68.0,118.6L68.8,118.8L69.5,119.1L70.3,119.3L71.0,121.6L71.7,122.0L72.5,122.0L73.2,121.8L74.0,122.0L74.8,122.9L75.5,123.7L76.2,123.8L77.0,123.8L77.8,124.2L78.5,124.4L79.3,124.6L80.0,127.0L80.7,127.0L81.5,127.2L82.2,127.5L83.0,128.4L83.8,129.7L84.5,131.0L85.2,130.9L86.0,129.7L86.7,129.7L87.5,129.7L88.3,129.7L89.0,131.9L89.7,131.9L90.5,131.9L91.2,131.9L92.0,131.7L92.8,131.2L93.5,131.9L94.2,131.7L95.0,131.0L95.8,130.6L96.5,130.4L97.3,130.6L98.0,131.2L98.7,131.5L99.5,131.4L100.2,131.7L101.0,131.7L101.8,131.7L102.5,131.9L103.2,131.5L104.0,131.0L104.8,131.0L105.5,131.7L106.3,131.9L107.0,134.1L107.7,134.4L108.5,134.4L109.2,134.4L110.0,135.0L110.8,135.1L111.5,135.6L112.2,135.6L113.0,134.5L113.8,135.1L114.5,135.1L115.3,135.1L116.0,136.0L116.7,136.3L117.5,136.2L118.2,136.3L119.0,136.5L119.8,137.2L120.5,137.5L121.2,137.5L122.0,137.2L122.8,138.2L123.5,137.9L124.3,137.8L125.0,139.5L125.7,139.5L126.5,139.5L127.2,139.5L128.0,140.1L128.8,140.4L129.5,140.9L130.2,141.2L131.0,140.4L131.8,139.7L132.5,139.7L133.3,139.8L134.0,140.9L134.7,141.2L135.5,141.6L136.2,142.4L137.0,142.8L137.8,143.1L138.5,143.6L139.2,144.0L140.0,143.6L140.8,144.3L141.5,145.3L142.3,145.8L143.0,149.0L143.7,149.3L144.5,149.2L145.2,149.6L146.0,150.0L146.8,150.3L147.5,150.9L148.2,150.7L149.0,150.5L149.8,150.5L150.5,149.9L151.3,149.7L152.0,151.3L152.7,151.3L153.5,151.5L154.2,151.4L155.0,151.4L155.8,151.4L156.5,151.1L157.2,150.9L158.0,150.5L158.8,150.4L159.5,150.5L160.3,150.7L161.0,152.0L161.7,152.0L162.5,152.2L163.2,152.7L164.0,152.8L164.8,152.8L165.5,153.1L166.2,152.8L167.0,152.5L167.8,152.3L168.5,152.5L169.3,153.1L170.0,153.8L170.7,153.9L171.5,154.0L172.2,154.2L173.0,154.7L173.8,154.6L174.5,154.8L175.2,154.6L176.0,154.4L176.8,154.6L177.5,155.0L178.3,155.5L179.0,157.2L179.7,157.5L180.5,157.6L181.2,157.6L182.0,157.8L182.8,158.0L183.5,157.9L184.2,157.8L185.0,157.7L185.8,158.0L186.5,157.7L187.3,157.8L188.0,159.1L188.7,159.2L189.5,159.3L190.2,159.3L191.0,159.1L191.8,159.5L192.5,159.3L193.2,159.1L194.0,158.7L194.8,158.9L195.5,158.8L196.3,159.2L197.0,159.3L197.7,159.4L198.5,159.4L199.2,159.4L200.0,159.5L200.8,159.5L201.5,159.8L202.2,159.7L203.0,159.4L203.7,159.6L204.5,159.3L205.3,159.3L206.0,159.3L206.7,159.5L207.5,159.6L208.2,159.9L209.0,160.2L209.8,160.3L210.5,160.2L211.2,160.0L212.0,159.8L212.8,159.8L213.5,159.4L214.3,159.3L215.0,159.9L215.7,160.0L216.5,159.9L217.2,160.5L218.0,160.3L218.8,160.4L219.5,160.6L220.2,160.6L221.0,160.3L221.8,160.6L222.5,160.9L223.3,161.2L224.0,162.0L224.7,162.3L225.5,162.3L226.2,162.3L227.0,162.5L227.8,162.5L228.5,163.0L229.2,162.9L230.0,162.8L230.8,163.2L231.5,163.3L232.3,163.4L233.0,163.9L233.7,163.9L234.5,163.8L235.2,164.1L236.0,164.5L236.8,164.9L237.5,165.1L238.2,165.1L239.0,164.9L239.8,165.2L240.5,165.1L241.3,165.2L242.0,166.2L242.7,166.3L243.5,166.5L244.2,166.6L245.0,167.2L245.8,167.3L246.5,167.7L247.2,167.7L248.0,167.2L248.8,167.7L249.5,167.9L250.3,168.1L251.0,169.3L251.7,169.6L252.5,169.5L253.2,169.3L254.0,169.6L254.8,170.2L255.5,170.6L256.2,170.6L257.0,170.0L257.8,170.2L258.5,170.2L259.3,170.0L260.0,171.2L260.7,171.3L261.5,171.5L262.2,171.9L263.0,172.0L263.8,172.5L264.5,173.3L265.2,173.9L266.0,174.0L266.8,174.9L267.5,175.0L268.3,175.4L269.0,178.8L269.7,179.8L270.5,181.0L271.2,182.3L272.0,183.6L272.8,184.7L273.5,185.7L274.2,186.0L275.0,186.5L275.8,185.5L276.5,186.3L277.3,186.3L278.0,190.3L278.7,190.7L279.5,190.8L280.2,190.6L281.0,190.8L281.8,191.0L282.5,191.3L283.2,191.5L284.0,191.0L284.8,191.0L285.5,191.1L286.3,190.8L287.0,191.8L287.7,191.9L288.5,192.0L289.2,192.5L290.0,192.5L290.8,192.3L291.5,192.7L292.2,192.9L293.0,192.6L293.8,192.8L294.5,192.9L295.3,192.7L296.0,193.5L296.7,193.6L297.5,193.7L298.2,193.6L312.5,196.2" fill="none" stroke="var(--accent,#8c2f27)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="312.5" cy="196.2" r="5.5" fill="var(--accent,#8c2f27)"/>
+<text x="316.5" y="220.2" text-anchor="end" fill="var(--accent,#8c2f27)" font-size="20.2" font-weight="600">26 Kč</text>
+<circle cx="161.0" cy="152.0" r="4.5" fill="var(--accent,#8c2f27)"/>
+<text x="169.0" y="140.0" text-anchor="start" fill="var(--text,#1b1a18)" font-size="13.8" font-weight="400">od 2010 cíl 2 %</text>
+<text x="8.0" y="280.0" text-anchor="start" fill="var(--muted,#6a6660)" font-size="13.2" font-weight="400">1993</text>
+<text x="161.0" y="280.0" text-anchor="middle" fill="var(--muted,#6a6660)" font-size="13.2" font-weight="400">2010</text>
+<text x="251.0" y="280.0" text-anchor="middle" fill="var(--muted,#6a6660)" font-size="13.2" font-weight="400">2020</text>
+</svg>
+<p class="zdroj">Zdroj: index spotřebitelských cen, do dubna 2025 OECD podle ČSÚ (FRED), poslední bod listopad 2026 podle ČSÚ.</p></figure>
+<h3>2. Studie na dvě procenta neukazují</h3>
+<p>S kolegy jsme <a href="https://meta-analysis.cz/inflation/">shrnuli 116 studií</a>, které v modelech ekonomiky počítají, jaká inflace je nejlepší. Vyzkoušet na jedné zemi pět různých inflací totiž nejde. Devadesáti studiím vychází míň než dvě procenta, osmapadesáti z nich nula nebo ještě míň. V průměru je to asi 0,6 procenta, tedy zhruba půl. K podobnému závěru došel i <a href="http://www.columbia.edu/~mu2166/Handbook/paper.pdf">přehled v příručce měnové ekonomie</a> z roku 2010. Podle teorií, které prošel, leží nejlepší inflace někde od záporných čísel po hodnoty jen nepatrně nad nulou.</p>
+<figure class="graf"><figcaption>Jaká inflace je podle studií nejlepší</figcaption>
+<svg class="siroky" role="img" aria-label="Rozdělení hlavních výsledků 116 studií. Pod minus dvěma procenty 10 studií, od minus dvou do minus jednoho 2, od minus jednoho do nuly 8, od nuly do jednoho procenta 60, z toho 38 přesně nula, od jednoho do dvou 10, od dvou do tří 9, z toho 5 přesně dvě procenta, od tří do čtyř 7 a čtyři procenta a víc 10. Pod dvěma procenty je jich 90, na dvou procentech a výš 26." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330">
+<rect x="8.0" y="240.0" width="84.5" height="38.0" fill="var(--accent,#8c2f27)"/>
+<text x="50.2" y="234.0" text-anchor="middle" fill="var(--text,#1b1a18)" font-size="14.7" font-weight="600">10</text>
+<text x="50.2" y="299.0" text-anchor="middle" fill="var(--muted,#6a6660)" font-size="13.3" font-weight="400">pod −2</text>
+<rect x="96.5" y="270.4" width="84.5" height="7.6" fill="var(--accent,#8c2f27)"/>
+<text x="138.8" y="264.4" text-anchor="middle" fill="var(--text,#1b1a18)" font-size="14.7" font-weight="600">2</text>
+<text x="138.8" y="299.0" text-anchor="middle" fill="var(--muted,#6a6660)" font-size="13.3" font-weight="400">−2 až −1</text>
+<rect x="185.0" y="247.6" width="84.5" height="30.4" fill="var(--accent,#8c2f27)"/>
+<text x="227.2" y="241.6" text-anchor="middle" fill="var(--text,#1b1a18)" font-size="14.7" font-weight="600">8</text>
+<text x="227.2" y="299.0" text-anchor="middle" fill="var(--muted,#6a6660)" font-size="13.3" font-weight="400">−1 až 0</text>
+<rect x="273.5" y="50.0" width="84.5" height="228.0" fill="var(--accent,#8c2f27)"/>
+<text x="315.8" y="44.0" text-anchor="middle" fill="var(--text,#1b1a18)" font-size="14.7" font-weight="600">60</text>
+<text x="315.8" y="299.0" text-anchor="middle" fill="var(--muted,#6a6660)" font-size="13.3" font-weight="400">0 až 1</text>
+<rect x="362.0" y="240.0" width="84.5" height="38.0" fill="var(--accent,#8c2f27)"/>
+<text x="404.2" y="234.0" text-anchor="middle" fill="var(--text,#1b1a18)" font-size="14.7" font-weight="600">10</text>
+<text x="404.2" y="299.0" text-anchor="middle" fill="var(--muted,#6a6660)" font-size="13.3" font-weight="400">1 až 2</text>
+<rect x="450.5" y="243.8" width="84.5" height="34.2" fill="var(--muted,#6a6660)" opacity="0.55"/>
+<text x="492.8" y="237.8" text-anchor="middle" fill="var(--text,#1b1a18)" font-size="14.7" font-weight="600">9</text>
+<text x="492.8" y="299.0" text-anchor="middle" fill="var(--muted,#6a6660)" font-size="13.3" font-weight="400">2 až 3</text>
+<rect x="539.0" y="251.4" width="84.5" height="26.6" fill="var(--muted,#6a6660)" opacity="0.55"/>
+<text x="581.2" y="245.4" text-anchor="middle" fill="var(--text,#1b1a18)" font-size="14.7" font-weight="600">7</text>
+<text x="581.2" y="299.0" text-anchor="middle" fill="var(--muted,#6a6660)" font-size="13.3" font-weight="400">3 až 4</text>
+<rect x="627.5" y="240.0" width="84.5" height="38.0" fill="var(--muted,#6a6660)" opacity="0.55"/>
+<text x="669.8" y="234.0" text-anchor="middle" fill="var(--text,#1b1a18)" font-size="14.7" font-weight="600">10</text>
+<text x="669.8" y="299.0" text-anchor="middle" fill="var(--muted,#6a6660)" font-size="13.3" font-weight="400">4 a víc</text>
+<line x1="6.0" y1="278.0" x2="714.0" y2="278.0" stroke="var(--muted,#6a6660)" stroke-width="1"/>
+<line x1="448.5" y1="6.0" x2="448.5" y2="278.0" stroke="var(--text,#1b1a18)" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="440.5" y="20.0" text-anchor="end" fill="var(--accent,#8c2f27)" font-size="16.3" font-weight="600">90 studií pod 2 %</text>
+<text x="456.5" y="20.0" text-anchor="start" fill="var(--muted,#6a6660)" font-size="15.5" font-weight="600">26 na 2 % a výš</text>
+<text x="315.8" y="74.0" text-anchor="middle" fill="var(--surface,#fff)" font-size="13.2" font-weight="400">38 z nich</text>
+<text x="315.8" y="92.0" text-anchor="middle" fill="var(--surface,#fff)" font-size="13.2" font-weight="400">přesně 0</text>
+<text x="360.0" y="321.0" text-anchor="middle" fill="var(--muted,#6a6660)" font-size="13.6" font-weight="400">nejlepší inflace podle hlavního výsledku studie, % ročně</text>
+</svg>
+<svg class="uzky" role="img" aria-label="Rozdělení hlavních výsledků 116 studií. Pod minus dvěma procenty 10 studií, od minus dvou do minus jednoho 2, od minus jednoho do nuly 8, od nuly do jednoho procenta 60, z toho 38 přesně nula, od jednoho do dvou 10, od dvou do tří 9, z toho 5 přesně dvě procenta, od tří do čtyř 7 a čtyři procenta a víc 10. Pod dvěma procenty je jich 90, na dvou procentech a výš 26." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 290">
+<rect x="8.0" y="206.7" width="39.5" height="31.3" fill="var(--accent,#8c2f27)"/>
+<text x="27.8" y="200.7" text-anchor="middle" fill="var(--text,#1b1a18)" font-size="14.2" font-weight="600">10</text>
+<text x="6.0" y="259.0" text-anchor="middle" fill="var(--muted,#6a6660)" font-size="12.9" font-weight="400"></text>
+<rect x="51.5" y="231.7" width="39.5" height="6.3" fill="var(--accent,#8c2f27)"/>
+<text x="71.2" y="225.7" text-anchor="middle" fill="var(--text,#1b1a18)" font-size="14.2" font-weight="600">2</text>
+<text x="49.5" y="259.0" text-anchor="middle" fill="var(--muted,#6a6660)" font-size="12.9" font-weight="400">−2</text>
+<rect x="95.0" y="212.9" width="39.5" height="25.1" fill="var(--accent,#8c2f27)"/>
+<text x="114.8" y="206.9" text-anchor="middle" fill="var(--text,#1b1a18)" font-size="14.2" font-weight="600">8</text>
+<text x="93.0" y="259.0" text-anchor="middle" fill="var(--muted,#6a6660)" font-size="12.9" font-weight="400">−1</text>
+<rect x="138.5" y="50.0" width="39.5" height="188.0" fill="var(--accent,#8c2f27)"/>
+<text x="158.2" y="44.0" text-anchor="middle" fill="var(--text,#1b1a18)" font-size="14.2" font-weight="600">60</text>
+<text x="136.5" y="259.0" text-anchor="middle" fill="var(--muted,#6a6660)" font-size="12.9" font-weight="400">0</text>
+<rect x="182.0" y="206.7" width="39.5" height="31.3" fill="var(--accent,#8c2f27)"/>
+<text x="201.8" y="200.7" text-anchor="middle" fill="var(--text,#1b1a18)" font-size="14.2" font-weight="600">10</text>
+<text x="180.0" y="259.0" text-anchor="middle" fill="var(--muted,#6a6660)" font-size="12.9" font-weight="400">1</text>
+<rect x="225.5" y="209.8" width="39.5" height="28.2" fill="var(--muted,#6a6660)" opacity="0.55"/>
+<text x="245.2" y="203.8" text-anchor="middle" fill="var(--text,#1b1a18)" font-size="14.2" font-weight="600">9</text>
+<text x="223.5" y="259.0" text-anchor="middle" fill="var(--muted,#6a6660)" font-size="12.9" font-weight="400">2</text>
+<rect x="269.0" y="216.1" width="39.5" height="21.9" fill="var(--muted,#6a6660)" opacity="0.55"/>
+<text x="288.8" y="210.1" text-anchor="middle" fill="var(--text,#1b1a18)" font-size="14.2" font-weight="600">7</text>
+<text x="267.0" y="259.0" text-anchor="middle" fill="var(--muted,#6a6660)" font-size="12.9" font-weight="400">3</text>
+<rect x="312.5" y="206.7" width="39.5" height="31.3" fill="var(--muted,#6a6660)" opacity="0.55"/>
+<text x="332.2" y="200.7" text-anchor="middle" fill="var(--text,#1b1a18)" font-size="14.2" font-weight="600">10</text>
+<text x="310.5" y="259.0" text-anchor="middle" fill="var(--muted,#6a6660)" font-size="12.9" font-weight="400">4</text>
+<line x1="6.0" y1="238.0" x2="354.0" y2="238.0" stroke="var(--muted,#6a6660)" stroke-width="1"/>
+<line x1="223.5" y1="6.0" x2="223.5" y2="238.0" stroke="var(--text,#1b1a18)" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="215.5" y="20.0" text-anchor="end" fill="var(--accent,#8c2f27)" font-size="15.8" font-weight="600">90 studií pod 2 %</text>
+<text x="231.5" y="20.0" text-anchor="start" fill="var(--muted,#6a6660)" font-size="15.0" font-weight="600">26 výš</text>
+<text x="180.0" y="281.0" text-anchor="middle" fill="var(--muted,#6a6660)" font-size="13.2" font-weight="400">nejlepší inflace podle studie, % ročně</text>
+</svg>
+<p class="zdroj">Zdroj: Opatrný, Opatrný, Havránek, Iršová a Hampl (2026), z každé studie hlavní odhad. Z 60 studií mezi nulou a jedním procentem má 38 přesně nulu, část z nich proto, že v jejich jednoduchém modelu pro jiné číslo nic nemluví.</p></figure>
+<h3>3. Když banka chyby opravuje, slábne hlavní důvod pro dvojku</h3>
+<p>Dvě procenta mají banku chránit před krizí, ve které už úroky snížit nejde, protože jsou na nule. Jenže slib, že ceny po propadu zase vrátí, pomáhá podobně jako nižší úroky. Kdo ví, že ceny zase porostou, tomu se vyplatí nakoupit nebo si půjčit hned. Několik týmů ekonomů to spočítalo:</p>
+<div class="tab"><table><caption>Nejlepší růst cen za rok, když banka svoje chyby opravuje</caption>
+<thead><tr><th scope="col">Kdo počítal</th><th scope="col">Ekonomika</th><th scope="col">Výsledek</th></tr></thead>
+<tbody>
+<tr><th scope="row"><a href="https://www.brookings.edu/wp-content/uploads/2020/10/Andrade-et-al-final-draft.pdf">Andrade a kol. (2019)</a></th><td>USA</td><td>0,06 % (bez oprav 2,21 %)</td></tr>
+<tr><th scope="row"><a href="https://econ-papers.upf.edu/papers/1767.pdf">Andrade a kol. (2021)</a></th><td>eurozóna</td><td>těsně pod nulou (bez oprav 1,4 %)</td></tr>
+<tr><th scope="row"><a href="https://conference.nber.org/confer/2010/EFGs10/Coibion_Gorodnichenko_Wieland.pdf">Coibion a kol. (2010)</a></th><td>USA</td><td>asi 0,5 %</td></tr>
+<tr><th scope="row"><a href="https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2788~903cc903af.en.pdf">Daudignon a Tristani (2023)</a></th><td>obecný model</td><td>0,1 %</td></tr>
+</tbody></table></div>
+<p>Moc se to nezmění, ani když úroky v ekonomice dlouhodobě klesnou o celý procentní bod, v Americe pak vychází 0,3 % a v eurozóně asi 0,2 %. Všechny tyhle výpočty ale předpokládají, že lidé slibu rozumějí a věří mu. Proto bych ho dal do zákona.</p>
+<h3>4. Inflace ukrajuje z úspor a daň k tomu přidá</h3>
+<p>Na <a href="https://www.cnb.cz/export/sites/cnb/cs/statistika/files/menova_stat_publ/2026/menstat_2026-12_CZ.pdf">běžných účtech</a> mají české domácnosti skoro 1,4 bilionu korun a dostávají za ně 0,15 % ročně. Dvouprocentní zdražování jim z nich ukrojí asi 26 miliard ročně. Na spořicích účtech je úrok vyšší a při stálých cenách by nejspíš klesl, tam by si lidé polepšili hlavně na dani. Stát totiž <a href="https://www.zakonyprolidi.cz/cs/1992-586">daní celý úrok</a>, i tu část, která jen vyrovnává inflaci.</p>
+<p>Uložíte si deset tisíc. Při stálých cenách a úroku jedno procento vyděláte za rok stovku a stát si z ní vezme patnáct korun. Při dvouprocentní inflaci a úroku tři procenta dostanete tři stovky, dvě z nich ale jen dorovnají zdražení. Stát si vezme 45 korun, skoro polovinu toho, o co jste opravdu zbohatli.</p>
+<h3>5. Země se stálými cenami nezchudly</h3>
+<p>Švýcaři měli v roce 2021 stejné ceny jako v roce 2008. Jejich ekonomika mezitím vyrostla o víc než pětinu, v přepočtu na člověka v produktivním věku o 12 %, tedy víc než francouzská nebo rakouská a míň než německá. V Japonsku ceny mezi roky 1998 a 2013 klesly asi o 4 % a výkon na člověka v produktivním věku přesto stoupl o 25 %, v Americe při běžné inflaci o 19 %. <a href="https://www.bis.org/publ/qtrpdf/r_qt1503e.htm">Banka pro mezinárodní platby</a> prošla 140 let dat až z 38 ekonomik. Klesající ceny a slabý růst podle ní souvisejí jen volně, a to hlavně kvůli velké krizi třicátých let. Důkaz, že stálé ceny růstu pomáhají, to není. Je z toho ale vidět, že se s ním nevylučují.</p>
+<h3>6. Nečekané zdražení by bralo míň jedněm a dávalo míň druhým</h3>
+<p>Nečekaná inflace bere těm, kdo šetří, a dává těm, kdo dluží, hlavně státu. Když ceny nečekaně stoupnou o jedno procento, přijdou domácnosti podle <a href="https://oar-rao.bank-banque-canada.ca/record/1488/files/wp08-31.pdf">výpočtu pro kanadskou centrální banku</a> o majetek v hodnotě 0,4 % HDP. Když banka ceny do šesti let vrátí, je to jen 0,15 %. Kdo podepisuje hypotéku, nájem nebo smlouvu na třicet let, by nemusel hádat, jakou cenu budou mít peníze na jejím konci.</p>
+
+<h2 id="slabiny">Co proti tomu opravdu mluví</h2>
+<ul>
+<li><strong>Po velkém zdražení by ceny musely klesat.</strong> To je nejslabší místo. Vrátit pár procent během několika let by šlo. V roce 2022 jsem navrhoval, aby to trvalo nejvýš pět let. Dnešní odchylku by to ale znamenalo vracet asi o čtyři procenta ročně, a to by bolelo. Kdyby lidé s opravou počítali předem, firmy by nejspíš zdražovaly míň a tak velký skok by nevznikl. To ale plyne z modelů, vyzkoušené to není. Jaká lhůta má platit po opravdu velkém šoku, je otevřená otázka a v zákoně by odpověď být musela. Upozorňuje na to i <a href="https://www.brookings.edu/articles/temporary-price-level-targeting-an-alternative-framework-for-monetary-policy/">Ben Bernanke</a>, který opravování chyb sám navrhoval, ale jen dočasně po krizích.</li>
+<li><strong>Kanada to zkoumala a zůstala u dvojky.</strong> Tamní centrální banka <a href="https://www.bankofcanada.ca/2011/11/renewing-canada-monetary-policy-framework/">v roce 2011</a> usoudila, že by lidé vracení cen nemuseli pochopit nebo by bance neuvěřili. Cíl pod dvěma procenty odmítla taky, kvůli úrokům na nule, a <a href="https://www.bankofcanada.ca/2026/11/2027-2031-monetary-policy-framework-governing-councils-statement/">v listopadu 2026</a> si dvojku potvrdila na dalších pět let. <a href="https://oar-rao.bank-banque-canada.ca/record/1523/files/wp09-17.pdf">Výpočet jejích ekonomů</a> přitom vyšel ve prospěch vracení cen, pokud by nedůvěra netrvala víc než třináct let. O žádné zemi, kde by to dnes fungovalo, nevím.</li>
+<li><strong>Mzdy se těžko snižují.</strong> Když firmě klesnou tržby, potřebuje zlevnit práci. Při inflaci stačí platy pár let nezvedat. Při stálých cenách to pomůže míň, někdy by je musela snížit, a to se dělá těžko, takže spíš propouští. V <a href="https://meta-analysis.cz/inflation/paper/">našem modelovém příkladu</a> pak vychází nejlepší inflace na 2,3 % a výpočty z tabulky výš s tím nepočítají. Pomáhá, že u nás platy dlouhodobě rostou i po odečtení inflace. Firmy a kraje v potížích by to ale pocítily.</li>
+<li><strong>Přechod by něco stál.</strong> Mzdy, nájmy a půjčky jsou dnes nastavené na dvouprocentní růst cen. Už v roce 2017 jsem psal, že při přechodu na čas nejspíš stoupne nezaměstnanost a že by se to mělo udělat, když se ekonomice daří. Národní banka by taky míň vydělala na <a href="https://meta-analysis.cz/komentare/rezervy/">rezervách</a>, podle mého hrubého výpočtu asi o 25 miliard ročně.</li>
+<li><strong>Přesná nula je volba.</strong> Studie ukazují pod dvě procenta, přímo na nulu ne. Většina modelů je navíc postavená na Americe a pro malé otevřené země je výpočtů jen pár a rozcházejí se. <a href="https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2575~babd9dfe2c.en.pdf">Jedna studie pro eurozónu</a> vychází na 1,1 až 1,7 %, protože starší výrobky proti novým zlevňují. Nulu volím, protože jen při ní koupí stokoruna za dvacet let totéž co dnes.</li>
+<li><strong>Zákon může narazit.</strong> Ústavní soud <a href="https://nalus.usoud.cz/Search/GetText.aspx?sz=Pl-59-2000">v roce 2001</a> zrušil pravidlo, podle kterého měla ČNB stanovit inflační cíl po dohodě s vládou, a připomněl, že konečné slovo musí mít bankovní rada. Nezávislost centrálních bank chrání i evropské právo. Jestli smí parlament sám zákonem říct, co cenová stabilita znamená, je otevřená právní otázka. Stálé ceny by si ale banka mohla zvolit i sama, stejně jako si zvolila dvojku.</li>
+</ul>
 
 <h2 id="namitky">Co lidé namítají</h2>
+
+<h3>Peníze v peněžence</h3>
 <div class="nam">
-<details id="n-s-cilem-na-nule-dojedou-uroky" open>
-<summary>„S cílem na nule dojedou úroky v&nbsp;každé krizi na dno a&nbsp;banka nebude mít čím pomoct.“</summary>
-<p>Tohle je nejlepší argument pro dvojku, a&nbsp;kdybych chtěl jen snížit cíl na nulu, uznal bych ho. Já ale chci taky, aby banka ceny, které v&nbsp;krizi spadnou, zase zvedla. Kdo s&nbsp;tím počítá, tomu se vyplatí nakoupit nebo si půjčit hned. <a href="https://www.brookings.edu/wp-content/uploads/2020/10/Andrade-et-al-final-draft.pdf">Čtyři ekonomové</a> to v&nbsp;roce 2019 zkusili v&nbsp;jednom modelu americké ekonomiky: bance, která svoje chyby neopravuje, vyšla nejlepší inflace 2,21&nbsp;%, té, která je opravuje, 0,06&nbsp;%. Stojí to na tom, že jí lidé věří, a&nbsp;proto bych ten slib dal rovnou do zákona.</p>
+<details id="n-vracet-ceny-dolu-je-recept-na" open>
+<summary>„Vracet ceny dolů je recept na recesi.“</summary>
+<p>Prudký pokles cen by položil firmy i lidi s dluhem, a proto zdražení z minulých let vracet nechci. Příště by se ceny vracely několik let a nejspíš z menší výšky, protože firmy by s opravou počítaly předem. Švýcarům ceny mezi roky 2008 a 2021 v šesti letech <a href="https://data.snb.ch/en/topics/uvo/cube/plkopr">klesly</a>, v roce 2014 se skoro nehnuly a jejich ekonomika za tu dobu <a href="https://data.worldbank.org/indicator/NY.GDP.MKTP.KD?locations=CH">vyrostla</a> o víc než pětinu. Zadarmo by to nebylo. Dnes ale chyby banky platí ti, kdo mají úspory.</p>
+<p class="kotva"><a href="#n-vracet-ceny-dolu-je-recept-na">Odkaz na tuto otázku</a></p>
+</details>
+<details id="n-a-vyplaty-bez-inflace-mi-nikdo">
+<summary>„A výplaty? Bez inflace mi nikdo nepřidá a v krizi budou firmy propouštět.“</summary>
+<p>Přidává se, když umíme víc vyrobit. Od <a href="https://csu.gov.cz/docs/107508/f37f36dd-9a1c-3bcf-ef42-e1bae04504c7/32018124_1307.pdf?version=1.0">roku 1993</a> u nás průměrná mzda stoupla víc než osmkrát a ceny asi třiapůlkrát, takže i po odečtení zdražování rostly výplaty v průměru přes dvě a půl procenta ročně. Že se plat těžko snižuje, je pravda, a modelům, které s tím počítají, vychází nejlepší inflace vyšší. Když ale platy jinde rostou i bez inflace, může je firma v potížích pár let nezvedat, místo aby propouštěla.</p>
+<p class="kotva"><a href="#n-a-vyplaty-bez-inflace-mi-nikdo">Odkaz na tuto otázku</a></p>
+</details>
+<details id="n-kdo-by-dneska-neco-kupoval-kdyz">
+<summary>„Kdo by dneska něco kupoval, když to za rok nebude dražší?“</summary>
+<p>Většinou by nebylo na co čekat, průměrný nákup by stál pořád stejně. V letech, kdy by banka ceny vracela dolů, by zlevňoval pomalu, a kvůli procentu nikdo nákup ledničky neodloží. Televize, přehrávače a podobná technika u nás <a href="https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=en">podle Eurostatu</a> mezi roky 2000 a 2020 dokonce zlevnily o 87 %, když se započte, že jsou lepší. Čekal někdo dvacet let na nejlevnější televizi?</p>
+<p class="kotva"><a href="#n-kdo-by-dneska-neco-kupoval-kdyz">Odkaz na tuto otázku</a></p>
+</details>
+<details id="n-mne-inflace-pomaha-splacet-hypoteku">
+<summary>„Mně inflace pomáhá splácet hypotéku.“</summary>
+<p>Mně taky pomohla, v letech 2021 až 2023 pořádně. Zrovna tak ale ubrala mým rodičům z úspor. U nové hypotéky na dvojce moc nevyděláte, protože s ní vaše banka počítá a dá ji do úroku hned na začátku. Když ČNB v roce 2007 ohlásila nižší cíl, <a href="https://www.cnb.cz/export/sites/cnb/cs/menova-politika/.galleries/strategicke_dokumenty/inflacni_cil_cnb_2010.pdf">čekala</a>, že s ním budou v průměru nižší i úroky. Kdo už má úrok zafixovaný, ten by na přechodu na stálé ceny do konce fixace trochu prodělal.</p>
+<p class="kotva"><a href="#n-mne-inflace-pomaha-splacet-hypoteku">Odkaz na tuto otázku</a></p>
+</details>
+<details id="n-nizsi-uroky">
+<summary>„Se stálými cenami klesnou i úroky na spoření. Tak co z toho budu mít?“</summary>
+<p>Na spořicím účtu málo, úrok by nejspíš klesl podobně jako zdražování. Na běžném účtu a v hotovosti byste přestali tratit a na dani z úroků byste zaplatili míň. A věděli byste, co si za našetřené peníze za dvacet let koupíte.</p>
+<p class="kotva"><a href="#n-nizsi-uroky">Odkaz na tuto otázku</a></p>
+</details>
+<details id="n-cely-zivot-setrim-a-inflace-mi">
+<summary>„Celý život šetřím a inflace mi úspory sežrala. Vrátíte mi to?“</summary>
+<p>Nevrátím a není to fér. Za tisícovku schovanou doma v lednu 2020 dnes <a href="https://csu.gov.cz/mira_inflace">koupíte</a> to, co tehdy za sedm set korun. Aby se ceny dostaly tam, kde podle dvouprocentního cíle od roku 2010 měly být, musely by spadnout asi o pětinu, a to by vzalo práci spoustě lidí. Chci, aby se to aspoň neopakovalo.</p>
+<p class="kotva"><a href="#n-cely-zivot-setrim-a-inflace-mi">Odkaz na tuto otázku</a></p>
+</details>
+<details id="n-kdo-ma-penize-v-supliku-muze">
+<summary>„Kdo má peníze v šuplíku, může si za to sám.“</summary>
+<p>Kdo je deset let nepotřebuje, ať je investuje. Na běžných účtech ale českým domácnostem leží <a href="https://www.cnb.cz/export/sites/cnb/cs/statistika/files/menova_stat_publ/2026/menstat_2026-12_CZ.pdf">skoro 1,4 bilionu korun</a> za 0,15 % ročně. Někdo šetří na novou střechu, jiný se akcií prostě bojí, a nevidím důvod, aby za opatrnost platili.</p>
+<p class="kotva"><a href="#n-kdo-ma-penize-v-supliku-muze">Odkaz na tuto otázku</a></p>
+</details>
+<details id="n-oficialni-inflaci-neverim">
+<summary>„Oficiální inflaci nevěřím.“</summary>
+<p>Statistika měří průměr a na váš nákup sedět nemusí. Na začátku roku 2023 byla inflace 16,4 %, jenže desetině domácností s nejnižšími výdaji zdražil život <a href="https://www.cnb.cz/cs/o_cnb/cnblog/Individualni-inflace-ceskych-domacnosti-Rust-cen-dopadl-hlavne-na-ty-chudsi">podle ČNB</a> o 21,6 %. Stálé ceny by tohle nespravily, i pak by někomu zdražovalo víc než průměr. Průměr by mu ale neutíkal každý rok o další dvě procenta.</p>
+<p class="kotva"><a href="#n-oficialni-inflaci-neverim">Odkaz na tuto otázku</a></p>
+</details>
+<details id="n-vlada-rozhazuje-plyn-zdrazi-co-s">
+<summary>„Vláda rozhazuje, plyn zdraží. Co s tím má společného národní banka?“</summary>
+<p>Národní banka rozhoduje o tom, jak rychle ceny rostou v dlouhém průměru, a dvě procenta si zvolila i pro úplně klidné roky. Zvolit si může i něco jiného, v březnu 2007 třeba <a href="https://www.cnb.cz/export/sites/cnb/cs/menova-politika/.galleries/strategicke_dokumenty/inflacni_cil_cnb_2010.pdf">oznámila</a>, že od ledna 2010 půjde se svým cílem ze tří procent na dvě. Schodky rozpočtu i drahý plyn ceny na čas zvednou, a co vytlačí nahoru, by podle mě měla banka zase vrátit.</p>
+<p class="kotva"><a href="#n-vlada-rozhazuje-plyn-zdrazi-co-s">Odkaz na tuto otázku</a></p>
+</details>
+<details id="n-stacilo-by-vratit-se-ke-zlatu">
+<summary>„Stačilo by vrátit se ke zlatu. Nebo přejít na bitcoin.“</summary>
+<p>Zlato drželo ceny dlouho, v <a href="https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/cdko/mm23">Británii</a> byly v roce 1914 skoro stejné jako v roce 1821. Rok od roku s nimi ale házelo. Jen za rok 2025 zlato v korunách <a href="https://www.gold.org/goldhub/research/gold-market-commentary-december-2025">podražilo</a> asi o 42 %, a kdyby na něj koruna byla navázaná, tlačilo by to ceny u nás prudce dolů. Bitcoin skáče ještě víc. Proto bych korunu navázal na cenu celého nákupu.</p>
+<p class="kotva"><a href="#n-stacilo-by-vratit-se-ke-zlatu">Odkaz na tuto otázku</a></p>
+</details>
+</div>
+<h3>Zkušenosti odjinud</h3>
+<div class="nam">
+<details id="n-svycari-jsou-vyjimka-maji-frank-a">
+<summary>„Švýcaři jsou výjimka, mají frank. A na hlavu rostli pomaleji než Němci.“</summary>
+<p>Pomaleji než Němci ano, za třináct let <a href="https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=CH-DE-FR-AT-IT">přidali na hlavu 8 %</a>, Němci necelých 14. Francouzi ovšem jen 5 %, Rakušané 3 % a Italové zchudli, a všem čtyřem přitom ceny stouply o 14 až 26 %. Švýcarská centrální banka to neměla lehké, do ledna 2015 bránila franku posílit a pak měla až do září 2022 úroky pod nulou. Za stabilní přitom <a href="https://www.snb.ch/en/the-snb/mandates-goals/monetary-policy/strategy">považuje</a> každou kladnou inflaci pod dvěma procenty. Silný frank vysvětluje, proč Švýcarům ceny nerostly. Jestli jim to pomohlo, z těch čísel nepoznám, ale že by jim to uškodilo, v nich taky vidět není.</p>
+<p class="kotva"><a href="#n-svycari-jsou-vyjimka-maji-frank-a">Odkaz na tuto otázku</a></p>
+</details>
+<details id="n-japonsko">
+<summary>„Podívejte se na Japonsko. Ceny stály a ekonomika taky.“</summary>
+<p>V Japonsku ubývá lidí v produktivním věku a celá ekonomika proto rostla pomalu. Aby to nevypadalo, že si vybírám roky, beru tu jiné než nahoře. Mezi roky 1999 a 2019 stoupl výkon na jednoho člověka v produktivním věku v Japonsku o 38 %, v Americe o 31 %. Japonské ceny se přitom za dvacet let zvedly o pouhá 2 % a americké o víc než polovinu. Je to můj výpočet z <a href="https://data.worldbank.org/indicator/SP.POP.1564.TO?locations=JP-US">dat Světové banky</a>. Samo Japonsko to vidělo jinak a v lednu 2013 si dalo za cíl <a href="https://www.boj.or.jp/en/mopo/outline/target.htm">dvě procenta</a>. Že by mu stálé ceny pomohly, z těch čísel nepoznám. Růst a skoro stálé ceny se ale nevylučovaly.</p>
+<p class="kotva"><a href="#n-japonsko">Odkaz na tuto otázku</a></p>
+</details>
+<details id="n-rasin">
+<summary>„Rašín u nás ceny srazil a přišla krize.“</summary>
+<p>Přišla. V roce 1922 ekonomika <a href="https://www.cnb.cz/export/sites/cnb/en/economic-research/.galleries/research_publications/irpn/download/rpn_1_2011.pdf#page=20">klesla asi o 3 %</a>, přibylo nezaměstnaných a banky se dostaly do potíží. Tehdy se ale schválně srážely ceny, které předtím vyletěly několikanásobně. Právě proto zdražení z minulých let vracet nechci a příští odchylky bych vracel pomalu.</p>
+<p class="kotva"><a href="#n-rasin">Odkaz na tuto otázku</a></p>
+</details>
+<details id="n-nikdo-na-svete-to-nedela-fed">
+<summary>„Nikdo na světě to nedělá. Fed to zkusil a zase toho nechal.“</summary>
+<p>Fed zkusil něco jiného. <a href="https://www.federalreserve.gov/monetarypolicy/monetary-policy-strategy-tools-and-communications-statement-on-longer-run-goals-monetary-policy-strategy-2019-2020.htm">Od roku 2020</a> chtěl po letech příliš nízké inflace na čas připustit vyšší, vracet příliš vysokou nesliboval, a <a href="https://www.federalreserve.gov/newsevents/speech/powell20250822a.htm">v srpnu 2025</a> od toho upustil. O centrální bance, která by dnes vracela ceny oběma směry, nevím. V roce 1931 ale <a href="https://lup.lub.lu.se/search/files/173497339/WP23_3.pdf">Švédsko</a> vyhlásilo za cíl stálou kupní sílu koruny a ceny tam pak zůstaly pozoruhodně stálé. Historici se přitom přou, jestli za to mohl ten cíl, a od roku 1933 byla švédská koruna navázaná na libru.</p>
+<p class="kotva"><a href="#n-nikdo-na-svete-to-nedela-fed">Odkaz na tuto otázku</a></p>
+</details>
+<details id="n-euro">
+<summary>„Až přijmeme euro, bude to stejně jedno.“</summary>
+<p>Pak o cenách rozhodne Evropská centrální banka a ta míří na dvě procenta. Stálé ceny navrhuju pro korunu, dokud ji máme.</p>
+<p class="kotva"><a href="#n-euro">Odkaz na tuto otázku</a></p>
+</details>
+</div>
+<h3>Pro ekonomy</h3>
+<div class="nam">
+<details id="n-s-cilem-na-nule-dojedou-uroky">
+<summary>„S cílem na nule dojedou úroky v každé krizi na dno a banka nebude mít čím pomoct.“</summary>
+<p>Tohle je nejlepší argument pro dvojku, a kdybych chtěl jen snížit cíl na nulu, uznal bych ho. Já ale chci taky, aby banka ceny, které v krizi spadnou, zase zvedla. Kdo s tím počítá, tomu se vyplatí nakoupit nebo si půjčit hned. V <a href="https://www.brookings.edu/wp-content/uploads/2020/10/Andrade-et-al-final-draft.pdf">jednom modelu</a> americké ekonomiky vyšla bance, která svoje chyby neopravuje, nejlepší inflace 2,21 %, té, která je opravuje, 0,06 %. Podobně to dopadlo i dalším týmům, taky pro eurozónu (<a href="#argumenty">tabulka výš</a>). Stojí to na tom, že bance lidé věří, a proto bych ten slib dal rovnou do zákona.</p>
 <p class="kotva"><a href="#n-s-cilem-na-nule-dojedou-uroky">Odkaz na tuto otázku</a></p>
 </details>
-<details id="n-studie-ktere-s-nulovymi-uroky-pocitaji" open>
-<summary>„Studie, které s&nbsp;nulovými úroky počítají, vycházejí výš než vaše půl procenta.“</summary>
-<p>S&nbsp;nulovými úroky počítá v&nbsp;našich datech hlavní výsledek <a href="https://meta-analysis.cz/inflation/">devatenácti studií</a>. Opravdu jim vychází vyšší inflace, v&nbsp;průměru 1,4 procenta, dvanáct z&nbsp;nich je ale taky pod dvojkou. Jiné započítávají, že zdražování ukrajuje z&nbsp;hotovosti, a&nbsp;těm vychází nižší. Kdybych si bral jen jedny nebo jen druhé, vyjde mi, co budu chtít. S&nbsp;kolegy proto bereme zhruba stovku studií jako celek: asi čtyři z&nbsp;pěti jsou pod dvěma procenty a&nbsp;celkově to vychází kolem půl procenta.</p>
+<details id="n-dvojka-s-opravami">
+<summary>„Stačilo by nechat dvojku a jen opravovat chyby.“</summary>
+<p>I to by bylo lepší než dnešek. V květnu 2023 jsem <a href="https://meta-analysis.cz/komentare/inflacni-cil-cnb-facelift/">psal</a>, že opravování chyb je důležitější než volba mezi nulou a dvojkou, a má to výhodu, že po menším zdražení by ceny nemusely klesat, stačilo by, aby pár let skoro nerostly. Proč přesto chci nulu? I při přesně dodržené dvojce by dnešní nákup za tisícovku stál za dvacet let skoro patnáct set. Při nule pořád tisíc.</p>
+<p class="kotva"><a href="#n-dvojka-s-opravami">Odkaz na tuto otázku</a></p>
+</details>
+<details id="n-netrefila">
+<summary>„Banka se netrefila ani do dvojky. Jak by se trefila do nuly?“</summary>
+<p>Netrefila by se pokaždé. Jde o to, co se stane potom. Dnes se na chybu zapomene a ceny zůstanou výš. Podle mého návrhu by ji banka musela během několika let opravit.</p>
+<p class="kotva"><a href="#n-netrefila">Odkaz na tuto otázku</a></p>
+</details>
+<details id="n-singer">
+<summary>„Miroslav Singer jako guvernér vysvětloval, že nula je moc málo.“</summary>
+<p>V roce 2013 <a href="https://www.cnb.cz/cs/verejnost/servis-pro-media/autorske-clanky-rozhovory-s-predstaviteli-cnb/Necinnost-CNB-by-se-prodrazila-00001">uvedl dva důvody</a>. Statistika podle něj růst cen nadsazuje, takže aspoň jednoprocentní inflace jsou vlastně stálé ceny, a s klesajícími cenami si banka poradí mnohem hůř než s rostoucími. K prvnímu bych řekl, že nikdo přesně neví, jak velká ta chyba u nás je a kterým směrem jde. A ani nadsazená inflace podle <a href="http://www.columbia.edu/~mu2166/Handbook/paper.pdf">příručky měnové ekonomie</a> sama nestačí k tomu, aby se cíl zvedl. Druhý důvod je vážnější. Se stálými cenami by banka v klidných časech začínala snižovat úroky asi z jednoho procenta místo ze tří. Pomohl by jí ale slib, že ceny po propadu zase zvedne, a malá země má k tomu ještě kurz. Že oslabení koruny ceny zvedne, ukázala právě ČNB pod jeho vedením.</p>
+<p class="kotva"><a href="#n-singer">Odkaz na tuto otázku</a></p>
+</details>
+<details id="n-studie-ktere-s-nulovymi-uroky-pocitaji">
+<summary>„Studie, které s nulovými úroky počítají, vycházejí výš.“</summary>
+<p>S nulovými úroky počítá <a href="https://meta-analysis.cz/inflation/">v našich datech</a> hlavní výsledek devatenácti studií. Opravdu jim vychází vyšší inflace, v průměru 1,4 procenta, dvanáct z nich je ale taky pod dvojkou. Jiné započítávají, že zdražování ukrajuje z hotovosti, a těm vychází nižší. Kdybych si bral jen jedny nebo jen druhé, vyjde mi, co budu chtít. S kolegy proto bereme všech 116 studií jako celek a v průměru to vychází asi na 0,6 procenta.</p>
 <p class="kotva"><a href="#n-studie-ktere-s-nulovymi-uroky-pocitaji">Odkaz na tuto otázku</a></p>
 </details>
 <details id="n-ve-vlastni-studii-pisete-ze-to">
 <summary>„Ve vlastní studii píšete, že to není verdikt proti dvojce.“</summary>
-<p>Píšeme, že se to tak nemá brát automaticky, protože se inflace měří nepřesně a&nbsp;modely se liší. V&nbsp;<a href="https://meta-analysis.cz/inflation/">té samé studii</a> ale stojí i&nbsp;závěr: dvojka není číslo, ke kterému literatura ukazuje. Kolem ní to vychází, teprve když se spojí mzdy, které nejdou snížit, a&nbsp;úroky, které nejdou pod nulu. I&nbsp;ze 42 studií, které počítají s&nbsp;pomalými mzdami nebo s&nbsp;hranicí úroků, vychází pod dvěma procenty 28. A&nbsp;když banka svoje chyby opravuje, vychází v&nbsp;<a href="https://www.brookings.edu/wp-content/uploads/2020/10/Andrade-et-al-final-draft.pdf">americkém modelu</a> i&nbsp;s&nbsp;hranicí úroků skoro nula.</p>
+<p>Píšeme, že se to tak nemá brát automaticky, protože se inflace měří nepřesně a modely se liší. V <a href="https://meta-analysis.cz/inflation/paper/">té samé studii</a> ale stojí i závěr, že dvojka není číslo, ke kterému literatura ukazuje. Kolem dvou procent to v našem modelovém příkladu vychází, když se počítá s tím, že mzdy skoro nejdou snížit. Ani na tom se ale studie neshodnou, <a href="https://conference.nber.org/confer/2010/EFGs10/Coibion_Gorodnichenko_Wieland.pdf#page=26">Coibion a kol.</a> s takovými mzdami dostali skoro nulu. Ze 42 studií, které počítají s pomalými mzdami nebo s hranicí úroků, vychází přesto 28 pod dvěma procenty. A když banka svoje chyby opravuje, vychází v <a href="https://www.brookings.edu/wp-content/uploads/2020/10/Andrade-et-al-final-draft.pdf">americkém modelu</a> i s hranicí úroků skoro nula.</p>
 <p class="kotva"><a href="#n-ve-vlastni-studii-pisete-ze-to">Odkaz na tuto otázku</a></p>
-</details>
-<details id="n-vracet-ceny-dolu-je-recept-na">
-<summary>„Vracet ceny dolů je recept na recesi.“</summary>
-<p>Prudký pokles cen by položil firmy i&nbsp;lidi s&nbsp;dluhem, a&nbsp;proto zdražení z&nbsp;minulých let vracet nechci. Příště by se ceny vracely několik let. Švýcarům ceny mezi roky 2008 a&nbsp;2021 v&nbsp;šesti letech <a href="https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=CH">klesly</a>, v&nbsp;roce 2014 se skoro nehnuly a&nbsp;jejich ekonomika za tu dobu <a href="https://data.worldbank.org/indicator/NY.GDP.MKTP.KD?locations=CH">vyrostla</a> o&nbsp;víc než pětinu. Zadarmo by to nebylo, jenže dneska to platí lidé, kteří mají úspory.</p>
-<p class="kotva"><a href="#n-vracet-ceny-dolu-je-recept-na">Odkaz na tuto otázku</a></p>
-</details>
-<details id="n-a-vyplaty-bez-inflace-mi-nikdo">
-<summary>„A výplaty? Bez inflace mi nikdo nepřidá a&nbsp;v&nbsp;krizi budou firmy propouštět.“</summary>
-<p>Přidává se, když umíme víc vyrobit. Od <a href="https://csu.gov.cz/docs/107508/f37f36dd-9a1c-3bcf-ef42-e1bae04504c7/32018124_1307.pdf?version=1.0">roku 1993</a> u&nbsp;nás průměrná mzda stoupla víc než osmkrát a&nbsp;ceny necelé čtyřikrát, takže i&nbsp;po odečtení zdražování rostly výplaty v&nbsp;průměru přes dvě a&nbsp;půl procenta ročně. Že se plat těžko snižuje, je pravda, a&nbsp;modelům, které s&nbsp;tím počítají, vychází nejlepší inflace vyšší. Když ale platy rostou i&nbsp;bez inflace, může je firma v&nbsp;potížích pár let nezvedat, místo aby propouštěla.</p>
-<p class="kotva"><a href="#n-a-vyplaty-bez-inflace-mi-nikdo">Odkaz na tuto otázku</a></p>
-</details>
-<details id="n-nikdo-na-svete-to-nedela-fed">
-<summary>„Nikdo na světě to nedělá. Fed to zkusil a&nbsp;zase toho nechal.“</summary>
-<p>Fed zkusil něco jiného. <a href="https://www.federalreserve.gov/monetarypolicy/monetary-policy-strategy-tools-and-communications-statement-on-longer-run-goals-monetary-policy-strategy-2019-2020.htm">Od roku 2020</a> chtěl po letech příliš nízké inflace na čas připustit vyšší, vracet příliš vysokou nesliboval, a&nbsp;<a href="https://www.federalreserve.gov/newsevents/speech/powell20250822a.htm">v&nbsp;srpnu 2025</a> od toho upustil. O&nbsp;centrální bance, která by dnes vracela ceny oběma směry, nevím. V&nbsp;roce 1931 ale <a href="https://lup.lub.lu.se/search/files/173497339/WP23_3.pdf">Švédsko</a> vyhlásilo za cíl stálou kupní sílu koruny a&nbsp;ceny tam pak zůstaly pozoruhodně stálé, i&nbsp;když se historici přou, jestli za to mohl ten cíl.</p>
-<p class="kotva"><a href="#n-nikdo-na-svete-to-nedela-fed">Odkaz na tuto otázku</a></p>
-</details>
-<details id="n-oficialni-inflaci-neverim">
-<summary>„Oficiální inflaci nevěřím.“</summary>
-<p>Statistika měří průměr a&nbsp;na váš nákup sedět nemusí. Na začátku roku 2023 byla inflace 16,4&nbsp;%, jenže desetině domácností s&nbsp;nejnižšími výdaji zdražil život <a href="https://www.cnb.cz/cs/o_cnb/cnblog/Individualni-inflace-ceskych-domacnosti-Rust-cen-dopadl-hlavne-na-ty-chudsi">podle ČNB</a> o&nbsp;21,6&nbsp;%. O&nbsp;důvod víc dvojku nechtít.</p>
-<p class="kotva"><a href="#n-oficialni-inflaci-neverim">Odkaz na tuto otázku</a></p>
 </details>
 <details id="n-inflace-se-meri-spatne-nula-ve">
 <summary>„Inflace se měří špatně. Nula ve statistice by ve skutečnosti znamenala pokles cen.“</summary>
-<p>Měří se nepřesně, jenže chyba jde na obě strany. Statistici těžko zachytí, že je nové zboží lepší než staré, a&nbsp;růst cen tím nadsadí. <a href="https://www.brookings.edu/articles/the-measurement-of-output-prices-and-productivity">V&nbsp;Americe</a> vycházejí všechny takové chyby dohromady asi na 0,85 procentního bodu ročně. V&nbsp;našem indexu zase chybějí starší byty a&nbsp;domy, které dlouhodobě zdražují rychleji než zbytek nákupu. Když je <a href="https://www.cnb.cz/export/sites/cnb/cs/menova-politika/.galleries/zpravy_o_menove_politice/2024/podzim_2024/download/zomp_2024_podzim.pdf#page=39">ČNB</a> zkusmo přidala, vyšla inflace v&nbsp;letech 2015 až 2020 v&nbsp;průměru asi o&nbsp;jeden bod vyšší. Lepší měřítko nemáme, a&nbsp;tak bych používal tohle. Nepřesný metr taky nikdo každý rok schválně nezkracuje.</p>
+<p>Měří se nepřesně, jenže není jasné, kterým směrem u nás chyba jde. Statistici těžko zachytí, že je nové zboží lepší než staré, a růst cen tím nadsadí. V Americe vycházejí všechny takové chyby dohromady <a href="https://www.brookings.edu/articles/the-measurement-of-output-prices-and-productivity">asi na 0,85 procentního bodu</a> ročně. V našem indexu zase chybějí starší byty a domy, které dlouhodobě zdražují rychleji než zbytek nákupu. Když je ČNB zkusmo <a href="https://www.cnb.cz/export/sites/cnb/cs/menova-politika/.galleries/zpravy_o_menove_politice/2024/podzim_2024/download/zomp_2024_podzim.pdf#page=39">přidala</a>, vyšla inflace v letech 2015 až 2020 v průměru asi o jeden bod vyšší. Tím ale změnila i to, co se měří, takže velikost chyby z toho přesně nepoznáme. Lepší měřítko nemáme, a tak bych používal tohle.</p>
 <p class="kotva"><a href="#n-inflace-se-meri-spatne-nula-ve">Odkaz na tuto otázku</a></p>
 </details>
-<details id="n-svycari-jsou-vyjimka-maji-frank-a">
-<summary>„Švýcaři jsou výjimka, mají frank. A&nbsp;na hlavu rostli pomaleji než Němci.“</summary>
-<p>Pomaleji než Němci ano: za třináct let přidali na hlavu <a href="https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=CH-DE-FR-AT-IT">8&nbsp;%</a>, Němci necelých 14. Francouzi ovšem jen 5&nbsp;%, Rakušané 3&nbsp;% a&nbsp;Italové zchudli, a&nbsp;všem čtyřem přitom ceny <a href="https://data.worldbank.org/indicator/FP.CPI.TOTL?locations=CH-DE-FR-AT-IT">stouply</a> o&nbsp;14 až 26&nbsp;%. Jejich banka to neměla lehké, do ledna 2015 <a href="https://www.snb.ch/en/publications/communication/press-releases/2015/pre_20150115">bránila franku posílit</a> a&nbsp;pak měla <a href="https://www.snb.ch/en/publications/communication/press-releases/2022/pre_20220922">až do září 2022</a> úroky pod nulou. Silný frank vysvětluje, proč Švýcarům ceny nerostly. Jestli jim to pomohlo, z&nbsp;těch čísel nepoznám, ale že by jim to uškodilo, v&nbsp;nich taky vidět není.</p>
-<p class="kotva"><a href="#n-svycari-jsou-vyjimka-maji-frank-a">Odkaz na tuto otázku</a></p>
+<details id="n-dane">
+<summary>„A co když stát zvedne DPH nebo zavede vaši uhlíkovou daň?“</summary>
+<p>Ceny jednou povyskočí. ČNB takový skok už dnes při plnění cíle <a href="https://www.cnb.cz/cs/menova-politika/inflacni-cil/">vynechává</a> a se stálými cenami by to mohlo zůstat stejné. O takový skok by se posunula i cílová cena a odpovídala by za něj vláda, ne banka. Pravidlo by to muselo říct předem, aby si banka nemohla vybírat, co se počítá. <a href="https://meta-analysis.cz/komentare/stromy/">Uhlíkovou daň</a> navíc navrhuju místo dnešních příkazů, které ceny zvedají taky.</p>
+<p class="kotva"><a href="#n-dane">Odkaz na tuto otázku</a></p>
 </details>
 <details id="n-dohanime-zapad-ceny-u-nas-rust">
-<summary>„Doháníme Západ, ceny u&nbsp;nás růst musí.“</summary>
-<p>Dohánět jde i&nbsp;přes silnější korunu. V&nbsp;eurech by české ceny a&nbsp;platy rostly dál, jen by se nepřepisovaly cenovky v&nbsp;obchodě. Koruna by ovšem musela posilovat asi o&nbsp;dvě procenta ročně rychleji než při dvouprocentním cíli. Vývozcům se to líbit nebude, i&nbsp;když by jim o&nbsp;ta dvě procenta pomaleji rostly mzdy a&nbsp;ceny od českých dodavatelů.</p>
+<summary>„Doháníme Západ, ceny u nás růst musí.“</summary>
+<p>Dohánět jde i přes silnější korunu. V eurech by české ceny a platy rostly dál, jen by se nepřepisovaly cenovky v obchodě. Koruna by ovšem musela posilovat asi o dvě procenta ročně rychleji než při dvouprocentním cíli. Vývozcům se to líbit nebude, i když by jim o ta dvě procenta pomaleji rostly mzdy a ceny od českých dodavatelů.</p>
 <p class="kotva"><a href="#n-dohanime-zapad-ceny-u-nas-rust">Odkaz na tuto otázku</a></p>
 </details>
 <details id="n-cenova-stabilita-znamena-nizkou-a-stabilni">
-<summary>„Cenová stabilita znamená nízkou a&nbsp;stabilní inflaci. ČNB Ústavu plní.“</summary>
-<p>Banka to tak opravdu vykládá, cenová stabilita je podle ní <a href="https://www.cnb.cz/cs/menova-politika/uloha-menove-politiky">„nikoliv nulová, ale mírně kladná a&nbsp;stabilní inflace“</a>. O&nbsp;to, jestli tím Ústavu porušuje, se přít nechci. V&nbsp;<a href="https://www.zakonyprolidi.cz/cs/1993-1#cl98">článku 98</a> ale slovo inflace není, a&nbsp;kdo ho čte bez ekonomické školy, představí si ceny, které drží. Číslo nenajdete ani v&nbsp;<a href="https://www.zakonyprolidi.cz/cs/1993-6">zákoně o&nbsp;ČNB</a>, dvojku si banka zvolila sama.</p>
+<summary>„Cenová stabilita znamená nízkou a stabilní inflaci. ČNB Ústavu plní.“</summary>
+<p>Banka to tak opravdu vykládá, cenová stabilita je podle ní <a href="https://www.cnb.cz/cs/menova-politika/uloha-menove-politiky">„nikoliv nulová, ale mírně kladná a stabilní inflace“</a>. O to, jestli tím Ústavu porušuje, se přít nechci. V <a href="https://www.zakonyprolidi.cz/cs/1993-1#cl98">článku 98</a> ale slovo inflace není, a kdo ho čte bez ekonomické školy, představí si ceny, které drží. Číslo nenajdete ani v <a href="https://www.zakonyprolidi.cz/cs/1993-6">zákoně o ČNB</a>, dvojku si banka zvolila sama.</p>
 <p class="kotva"><a href="#n-cenova-stabilita-znamena-nizkou-a-stabilni">Odkaz na tuto otázku</a></p>
 </details>
-<details id="n-kdo-by-dneska-neco-kupoval-kdyz">
-<summary>„Kdo by dneska něco kupoval, když to za rok nebude dražší?“</summary>
-<p>Nebylo by na co čekat, průměrný nákup by stál pořád stejně. Televize, přehrávače a&nbsp;podobná technika u&nbsp;nás podle <a href="https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=en">Eurostatu</a> mezi roky 2000 a&nbsp;2020 dokonce zlevnily o&nbsp;87&nbsp;%, když se započte, že jsou lepší. Čekal někdo dvacet let na nejlevnější televizi?</p>
-<p class="kotva"><a href="#n-kdo-by-dneska-neco-kupoval-kdyz">Odkaz na tuto otázku</a></p>
-</details>
-<details id="n-vlada-rozhazuje-plyn-zdrazi-co-s">
-<summary>„Vláda rozhazuje, plyn zdraží. Co s&nbsp;tím má společného národní banka?“</summary>
-<p>Národní banka rozhoduje o&nbsp;tom, jak rychle ceny rostou v&nbsp;dlouhém průměru, a&nbsp;dvě procenta si zvolila i&nbsp;pro úplně klidné roky. Zvolit si může i&nbsp;něco jiného, v&nbsp;březnu 2007 třeba <a href="https://www.cnb.cz/export/sites/cnb/cs/menova-politika/.galleries/strategicke_dokumenty/inflacni_cil_cnb_2010.pdf">oznámila</a>, že od ledna 2010 půjde se svým cílem ze tří procent na dvě. Schodky rozpočtu i&nbsp;drahý plyn ceny na čas zvednou, a&nbsp;co vytlačí nahoru, by podle mě měla banka zase vrátit.</p>
-<p class="kotva"><a href="#n-vlada-rozhazuje-plyn-zdrazi-co-s">Odkaz na tuto otázku</a></p>
-</details>
-<details id="n-mne-inflace-pomaha-splacet-hypoteku">
-<summary>„Mně inflace pomáhá splácet hypotéku.“</summary>
-<p>Mně taky pomohla, v&nbsp;letech 2021 až 2023 pořádně. Zrovna tak ale ubrala mým rodičům z&nbsp;úspor. Na dvojce navíc moc nevyděláte, protože s&nbsp;ní vaše banka počítá a&nbsp;dá ji do úroku hned na začátku. Když ČNB v&nbsp;roce 2007 ohlásila nižší cíl, <a href="https://www.cnb.cz/export/sites/cnb/cs/menova-politika/.galleries/strategicke_dokumenty/inflacni_cil_cnb_2010.pdf">čekala</a>, že s&nbsp;ním budou v&nbsp;průměru nižší i&nbsp;úroky.</p>
-<p class="kotva"><a href="#n-mne-inflace-pomaha-splacet-hypoteku">Odkaz na tuto otázku</a></p>
-</details>
-<details id="n-cely-zivot-setrim-a-inflace-mi">
-<summary>„Celý život šetřím a&nbsp;inflace mi úspory sežrala. Vrátíte mi to?“</summary>
-<p>Nevrátím a&nbsp;není to fér. Za tisícovku schovanou doma v&nbsp;lednu 2020 dnes <a href="https://csu.gov.cz/mira_inflace">koupíte</a> to, co tehdy za sedm set korun. Aby se ceny dostaly tam, kde podle dvouprocentního cíle od roku 2010 měly být, musely by spadnout asi o&nbsp;pětinu, a&nbsp;to by vzalo práci spoustě lidí. Chci, aby se to aspoň neopakovalo.</p>
-<p class="kotva"><a href="#n-cely-zivot-setrim-a-inflace-mi">Odkaz na tuto otázku</a></p>
-</details>
-<details id="n-kdo-ma-penize-v-supliku-muze">
-<summary>„Kdo má peníze v&nbsp;šuplíku, může si za to sám.“</summary>
-<p>Kdo je deset let nepotřebuje, ať je investuje. Na <a href="https://www.cnb.cz/export/sites/cnb/cs/statistika/files/menova_stat_publ/2026/menstat_2026-12_CZ.pdf">běžných účtech</a> ale českým domácnostem leží skoro 1,4&nbsp;bilionu korun za 0,15&nbsp;% ročně a&nbsp;všechny jejich vklady dohromady nesou v&nbsp;průměru 1,83&nbsp;%, tedy míň než dvouprocentní zdražování. Někdo šetří na novou střechu, jiný se akcií prostě bojí, a&nbsp;nevidím důvod, aby za opatrnost platili.</p>
-<p class="kotva"><a href="#n-kdo-ma-penize-v-supliku-muze">Odkaz na tuto otázku</a></p>
-</details>
-<details id="n-stacilo-by-vratit-se-ke-zlatu">
-<summary>„Stačilo by vrátit se ke zlatu. Nebo přejít na bitcoin.“</summary>
-<p>Zlato drželo ceny dlouho, v&nbsp;<a href="https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/cdko/mm23">Británii</a> byly v&nbsp;roce 1914 skoro stejné jako v&nbsp;roce 1821. Rok od roku s&nbsp;nimi ale házelo. Kdyby byla koruna navázaná na zlato dnes, musely by u&nbsp;nás ceny jen za rok 2025, kdy zlato prudce <a href="https://www.gold.org/goldhub/research/gold-market-commentary-december-2025">podražilo</a>, klesnout víc než o&nbsp;čtvrtinu. Bitcoin skáče ještě víc. Proto bych korunu navázal na cenu celého nákupu.</p>
-<p class="kotva"><a href="#n-stacilo-by-vratit-se-ke-zlatu">Odkaz na tuto otázku</a></p>
-</details>
 <details id="n-driv-jste-psal-ze-studie-vychazeji">
-<summary>„Dřív jste psal, že studie vycházejí na nulu. Teď půl procenta. Tak proč chcete nulu?“</summary>
-<p>Protože rozdíl mezi půl procentem a&nbsp;nulou je malý a&nbsp;jen při nule koupí stokoruna za dvacet let totéž co dnes. A&nbsp;když banka svoje chyby opravuje, vychází skoro nula i&nbsp;v&nbsp;americkém modelu, kterému jinak vychází dvojka. Starší číslo jsem bral z&nbsp;databáze amerického Fedu a&nbsp;už ho nepoužívám. Studie jsme teď s&nbsp;kolegy posbírali a&nbsp;prošli sami a&nbsp;celkově to vychází kolem půl procenta.</p>
+<summary>„Dřív jste psal, že studie vycházejí na nulu. Teď 0,6 procenta. Tak proč chcete nulu?“</summary>
+<p>Protože rozdíl mezi 0,6 procenta a nulou je malý a nula se dá slíbit jednou větou, za stovku koupíte za dvacet let totéž co dnes. A když banka svoje chyby opravuje, vychází <a href="https://www.brookings.edu/wp-content/uploads/2020/10/Andrade-et-al-final-draft.pdf">skoro nula</a> i v americkém modelu, kterému jinak vychází dvojka. Starší číslo jsem bral z přehledu, který sestavili dva ekonomové z amerického Fedu, a už ho nepoužívám. Studie jsme teď s kolegy posbírali a prošli sami.</p>
 <p class="kotva"><a href="#n-driv-jste-psal-ze-studie-vychazeji">Odkaz na tuto otázku</a></p>
 </details>
 </div>
 
-<h2>Zdroje</h2>
+<h2 id="vyvoj">Co o tom píšu od roku 2017</h2>
+<p>O stálých cenách píšu od roku 2017, nejdřív jako poradce v České národní bance a od roku 2020 i v novinách.</p>
 <ul>
-<li>Ceny v&nbsp;Česku: <a href="https://csu.gov.cz/mira_inflace">ČSÚ</a>, pro starší roky řada OECD převzatá z&nbsp;ČSÚ (<a href="https://fred.stlouisfed.org/series/CZECPIALLMINMEI">FRED</a>). Tisícovka z&nbsp;ledna 2020 a&nbsp;návrat cen na dvouprocentní dráhu (−19&nbsp;%) jsou můj výpočet k&nbsp;listopadu 2026.</li>
-<li>Mzdy: ČSÚ, <a href="https://csu.gov.cz/docs/107508/f37f36dd-9a1c-3bcf-ef42-e1bae04504c7/32018124_1307.pdf?version=1.0">rok 1993</a> (5&nbsp;817&nbsp;Kč) a&nbsp;<a href="https://csu.gov.cz/rychle-informace/prumerne-mzdy-4-ctvrtleti-2025">rok 2025</a> (49&nbsp;215&nbsp;Kč). Růst po odečtení zdražování, 2,7&nbsp;% ročně, je můj výpočet s&nbsp;průměrnými <a href="https://data.worldbank.org/indicator/FP.CPI.TOTL?locations=CZ">cenami obou let</a>.</li>
-<li>ČNB: <a href="https://www.cnb.cz/cs/menova-politika/inflacni-cil/">inflační cíl</a>, <a href="https://www.cnb.cz/export/sites/cnb/cs/menova-politika/.galleries/strategicke_dokumenty/inflacni_cil_cnb_2010.pdf">snížení cíle, 8. března 2007</a>, <a href="https://www.cnb.cz/cs/menova-politika/uloha-menove-politiky">výklad cenové stability</a>, <a href="https://www.cnb.cz/cs/menova-politika/zpravy-o-menove-politice/boxy-a-clanky/Vyhodnoceni-naplneni-prognoz-z-roku-2022/">inflace roku 2022</a>, <a href="https://www.cnb.cz/cs/o_cnb/cnblog/Individualni-inflace-ceskych-domacnosti-Rust-cen-dopadl-hlavne-na-ty-chudsi">inflace podle domácností, 1. čtvrtletí 2023</a>, <a href="https://www.cnb.cz/export/sites/cnb/cs/statistika/files/menova_stat_publ/2026/menstat_2026-12_CZ.pdf">běžné účty domácností, tab. 10</a></li>
-<li><a href="https://www.zakonyprolidi.cz/cs/1993-1#cl98">Ústava</a>, čl. 98, a&nbsp;<a href="https://www.zakonyprolidi.cz/cs/1993-6">zákon o&nbsp;ČNB</a>, §&nbsp;2</li>
-<li>Nejlepší inflace: <a href="https://meta-analysis.cz/inflation/">vlastní shrnutí 116 studií s&nbsp;kolegy</a>, z&nbsp;každé hlavní odhad. Pod dvěma procenty jich je 90. S&nbsp;pomalými mzdami jich počítá 26, s&nbsp;hranicí úroků 19, s&nbsp;jedním z&nbsp;toho 42.</li>
-<li>Vracení chyb a&nbsp;nejlepší inflace: Andrade, Galí, Le Bihan a&nbsp;Matheron, <a href="https://www.brookings.edu/wp-content/uploads/2020/10/Andrade-et-al-final-draft.pdf">Brookings Papers 2019</a>, tab. 2 a&nbsp;s.&nbsp;224</li>
-<li>Fed: <a href="https://www.federalreserve.gov/monetarypolicy/monetary-policy-strategy-tools-and-communications-statement-on-longer-run-goals-monetary-policy-strategy-2019-2020.htm">strategie z&nbsp;roku 2020</a>, <a href="https://www.federalreserve.gov/newsevents/speech/powell20250822a.htm">projev Jeroma Powella z&nbsp;22. srpna 2025</a></li>
-<li>Švédsko 1931: <a href="https://lup.lub.lu.se/search/files/173497339/WP23_3.pdf">Jonung (2023)</a>, s.&nbsp;34. Nový Zéland 1988: <a href="https://www.bis.org/speeches/19990707-mr-sherwin-discusses-origins-new-zealands-inflation-targeting-regime-and-its-evolution-over-past-decade-central.pdf">Sherwin (1999)</a>, s.&nbsp;2 a&nbsp;4</li>
-<li>Švýcarsko a&nbsp;sousedé 2008 až 2021: ceny <a href="https://data.snb.ch/en/topics/uvo/cube/plkopr">SNB</a> a&nbsp;<a href="https://data.worldbank.org/indicator/FP.CPI.TOTL?locations=CH-DE-FR-AT-IT">Světová banka</a>, HDP <a href="https://data.worldbank.org/indicator/NY.GDP.MKTP.KD?locations=CH">Světová banka</a>, mzdy <a href="https://www.bfs.admin.ch/asset/en/22304328">švýcarský statistický úřad, tab. T1.10</a>, do roku 2010 <a href="https://dam-api.bfs.admin.ch/hub/api/dam/assets/348364/master">jeho starší řada</a></li>
-<li>Klesající ceny a&nbsp;růst: <a href="https://www.bis.org/publ/qtrpdf/r_qt1503e.htm">Banka pro mezinárodní platby, čtvrtletní přehled, březen 2015</a></li>
-<li>Chyba měření v&nbsp;USA: <a href="https://www.brookings.edu/articles/the-measurement-of-output-prices-and-productivity">Moulton (2018)</a></li>
-<li>Britské ceny 1821 až 1914: <a href="https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/cdko/mm23">britský statistický úřad</a>. Koruna navázaná na zlato v&nbsp;roce 2025 je můj hrubý výpočet z&nbsp;<a href="https://www.gold.org/goldhub/research/gold-market-commentary-december-2025">ceny zlata</a> a&nbsp;kurzu ČNB (v&nbsp;korunách zlato podražilo asi o&nbsp;42&nbsp;%).</li>
-<li>Eurostat: <a href="https://ec.europa.eu/eurostat/databrowser/view/prc_ppp_ind_1/default/table?lang=en">cenové hladiny</a> (spotřeba domácností, 2025), <a href="https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=en">ceny audiovizuální techniky</a> (CP0911)</li>
+<li>V září 2017 jsem ve <a href="https://meta-analysis.cz/komentare/cnb-stanovisko-poradce-6sz-2017/">stanovisku poradce pro Českou národní banku</a> napsal, že by koruna mohla mít za deset let stejnou kupní sílu jako dnes. Podmínkou podle mě bylo, aby banku v krizi nebrzdily nulové úroky, a počítal jsem s tím, že při přechodu na čas stoupne nezaměstnanost.</li>
+<li>V září 2020 jsem se v Hospodářských novinách ptal, <a href="https://meta-analysis.cz/komentare/proc-cenova-stabilita-neznamena-stabilitu-prumernych/">proč cenová stabilita neznamená stálé průměrné ceny</a>. Chtěl jsem, aby ČNB po krizi vracela ceny na předchozí úroveň, a ne jen na stejné tempo růstu.</li>
+<li>V únoru 2021 jsem v Hospodářských novinách psal o tom, <a href="https://meta-analysis.cz/komentare/je-inflace-neustavni-aneb-budoucnost-menove/">jestli je inflace neústavní</a>, a navrhl jsem doplnit do zákona o ČNB, že cenová stabilita znamená stabilitu indexu spotřebitelských cen. O to, jestli banka porušuje Ústavu, se dnes přít nechci, do zákona bych ale stálé ceny dal pořád.</li>
+<li>V červenci 2022 jsem na webu své iniciativy Zrušme inflaci v <a href="https://meta-analysis.cz/komentare/zi-caste-dotazy/">odpovědích na časté dotazy</a> popsal celý návrh: v průměru nulová inflace, odchylky opravené nejpozději do pěti let a platy bankovní rady podle toho, jak se jí to daří. Opíral jsem se o 222 studií, kterým nejlepší inflace vycházela v průměru na minus 0,09 procenta.</li>
+<li>V říjnu 2023 jsem v Seznam Zprávách napsal, že bych <a href="https://meta-analysis.cz/komentare/jak-cnb-udelala-z-triumfu-debakl/">korunu kvůli hrozbě mírné deflace dnes neoslaboval</a>. Jako poradce v ČNB jsem přitom o pár let dřív považoval oslabení koruny za vhodný nástroj.</li>
+<li>V prosinci 2023 jsem v <a href="https://meta-analysis.cz/komentare/iv-sz-rozbita/">rozhovoru pro Seznam Zprávy</a> chtěl, aby ceny po zdražení o třetinu mírně klesly a penězům se vrátila část ztracené hodnoty. Dnes už zdražení z minulých let vracet nechci, ceny by se vracely až po příštích chybách.</li>
+<li>V prosinci 2024 jsem v Seznam Zprávách připustil <a href="https://meta-analysis.cz/komentare/nadeje-na-cenovou-stabilitu-cnb-vyzkum/">i dvouprocentní cíl</a>, pokud bude v zákoně i s tím, co vedení ČNB čeká, když ho nesplní. Sám bych ale dal přednost stálým cenám.</li>
+<li>V listopadu 2026 napsala Zuzana Havránková na LinkedIn o <a href="https://meta-analysis.cz/komentare/posts/2026-11-12-what-is-the-optimal-inflation-rate/">naší společné studii s dalšími kolegy</a>, ve které nám ze 116 prací vyšla nejlepší inflace asi na 0,6 procenta. Starší průměr kolem nuly, o který jsem se dřív opíral, už proto nepoužívám, stálé ceny ale navrhuju dál.</li>
 </ul>
 
-<p>Na námitky odpovídám i&nbsp;u&nbsp;<a href="/komentare/stromy/">sázení stromů</a>.</p>
+<h2 id="zdroje">Zdroje</h2>
+<div class="zdroje"><ul>
+<li>Ceny v Česku: <a href="https://csu.gov.cz/mira_inflace">ČSÚ</a>, pro starší roky řada OECD převzatá z ČSÚ (<a href="https://fred.stlouisfed.org/series/CZECPIALLMINMEI">FRED</a>). Tisícovka z ledna 2020 a návrat cen na dvouprocentní dráhu (−19 %) jsou můj výpočet k listopadu 2026.</li>
+<li>Mzdy: ČSÚ, <a href="https://csu.gov.cz/docs/107508/f37f36dd-9a1c-3bcf-ef42-e1bae04504c7/32018124_1307.pdf?version=1.0">rok 1993</a> (5 817 Kč) a <a href="https://csu.gov.cz/rychle-informace/prumerne-mzdy-4-ctvrtleti-2025">rok 2025</a> (49 215 Kč). Růst po odečtení zdražování, 2,7 % ročně, je můj výpočet s průměrnými <a href="https://data.worldbank.org/indicator/FP.CPI.TOTL?locations=CZ">cenami obou let</a>.</li>
+<li>ČNB: <a href="https://www.cnb.cz/cs/menova-politika/inflacni-cil/">inflační cíl</a>, <a href="https://www.cnb.cz/export/sites/cnb/cs/menova-politika/.galleries/strategicke_dokumenty/inflacni_cil_cnb_2010.pdf">snížení cíle, 8. března 2007</a>, <a href="https://www.cnb.cz/cs/menova-politika/uloha-menove-politiky">výklad cenové stability</a>, <a href="https://www.cnb.cz/cs/menova-politika/zpravy-o-menove-politice/boxy-a-clanky/Vyhodnoceni-naplneni-prognoz-z-roku-2022/">inflace roku 2022</a>, <a href="https://www.cnb.cz/cs/o_cnb/cnblog/Individualni-inflace-ceskych-domacnosti-Rust-cen-dopadl-hlavne-na-ty-chudsi">inflace podle domácností, 1. čtvrtletí 2023</a>, <a href="https://www.cnb.cz/export/sites/cnb/cs/statistika/files/menova_stat_publ/2026/menstat_2026-12_CZ.pdf">běžné účty domácností, tab. 10</a></li>
+<li><a href="https://www.zakonyprolidi.cz/cs/1993-1#cl98">Ústava</a>, čl. 98, a <a href="https://www.zakonyprolidi.cz/cs/1993-6">zákon o ČNB</a>, § 2</li>
+<li>Nejlepší inflace: <a href="https://meta-analysis.cz/inflation/">vlastní shrnutí 116 studií s kolegy</a>, z každé hlavní odhad. Pod dvěma procenty jich je 90. S pomalými mzdami jich počítá 26, s hranicí úroků 19, aspoň s jedním z toho 42. Průměr hlavních odhadů po omezení krajních hodnot je 0,61 % s intervalem 0,25 až 0,97 %. S mzdami, které skoro nejdou snížit, vychází v modelovém příkladu 2,3 %.</li>
+<li>Vracení chyb a nejlepší inflace: Andrade, Galí, Le Bihan a Matheron, <a href="https://www.brookings.edu/wp-content/uploads/2020/10/Andrade-et-al-final-draft.pdf">Brookings Papers 2019</a>, tab. 2 a s. 224</li>
+<li>Fed: <a href="https://www.federalreserve.gov/monetarypolicy/monetary-policy-strategy-tools-and-communications-statement-on-longer-run-goals-monetary-policy-strategy-2019-2020.htm">strategie z roku 2020</a>, <a href="https://www.federalreserve.gov/newsevents/speech/powell20250822a.htm">projev Jeroma Powella z 22. srpna 2025</a></li>
+<li>Švédsko 1931: <a href="https://lup.lub.lu.se/search/files/173497339/WP23_3.pdf">Jonung (2023)</a>, s. 34. Nový Zéland 1988: <a href="https://www.bis.org/speeches/19990707-mr-sherwin-discusses-origins-new-zealands-inflation-targeting-regime-and-its-evolution-over-past-decade-central.pdf">Sherwin (1999)</a>, s. 2 a 4</li>
+<li>Švýcarsko a sousedé 2008 až 2021: ceny <a href="https://data.snb.ch/en/topics/uvo/cube/plkopr">SNB</a> a <a href="https://data.worldbank.org/indicator/FP.CPI.TOTL?locations=CH-DE-FR-AT-IT">Světová banka</a>, HDP <a href="https://data.worldbank.org/indicator/NY.GDP.MKTP.KD?locations=CH">Světová banka</a>, mzdy <a href="https://www.bfs.admin.ch/asset/en/22304328">švýcarský statistický úřad, tab. T1.10</a>, do roku 2010 <a href="https://dam-api.bfs.admin.ch/hub/api/dam/assets/348364/master">jeho starší řada</a></li>
+<li>Klesající ceny a růst: <a href="https://www.bis.org/publ/qtrpdf/r_qt1503e.htm">Banka pro mezinárodní platby, čtvrtletní přehled, březen 2015</a></li>
+<li>Chyba měření v USA: <a href="https://www.brookings.edu/articles/the-measurement-of-output-prices-and-productivity">Moulton (2018)</a></li>
+<li>Britské ceny 1821 až 1914: <a href="https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/cdko/mm23">britský statistický úřad</a>. Koruna navázaná na zlato v roce 2025 je můj hrubý výpočet z <a href="https://www.gold.org/goldhub/research/gold-market-commentary-december-2025">ceny zlata</a> a kurzu ČNB (v korunách zlato podražilo asi o 42 %).</li>
+<li>Eurostat: <a href="https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=en">ceny audiovizuální techniky</a> (CP0911)</li>
+<li>Kupní síla stokoruny: index od ledna 1993 do listopadu 2026 stoupl 3,81krát (26,3 koruny). Od průměru roku 1993 by to bylo 27,3 koruny. Ceny proti dvouprocentní dráze počítám od ledna 2010 do listopadu 2026.</li>
+<li>Japonsko, USA: Světová banka, <a href="https://data.worldbank.org/indicator/NY.GDP.MKTP.KD?locations=JP-US">HDP ve stálých cenách</a>, <a href="https://data.worldbank.org/indicator/FP.CPI.TOTL?locations=JP-US">ceny</a> a <a href="https://data.worldbank.org/indicator/SP.POP.1564.TO?locations=JP-US">obyvatelé od 15 do 64 let</a>. Mezi roky 1998 a 2013 Japonsko ceny −3,6 % a výkon na člověka v produktivním věku +24,8 %, USA +42,9 % a +18,9 %. Na každého obyvatele rostlo Japonsko v těch letech pomaleji než USA (11,5 proti 20 %), protože stárne. Švýcarsko 2008 až 2021 na člověka v produktivním věku +11,9 %, Německo +17,0 %, Francie +10,4 %, Rakousko +5,0 %.</li>
+<li>Daň z úroku: 15 % z celého úroku podle <a href="https://www.zakonyprolidi.cz/cs/1992-586">zákona o daních z příjmů</a>, § 36. Úrok je v obou příkladech o jeden procentní bod vyšší než inflace. Ztráta na běžných účtech: 1 396 miliard × 1,85 %. Výpočty jsou moje.</li>
+<li>Přerozdělování: Meh, Ríos-Rull a Terajima, <a href="https://oar-rao.bank-banque-canada.ca/record/1488/files/wp08-31.pdf">Bank of Canada 2008</a>, tab. 4. Rašín a Švédsko: Böhm a kol., <a href="https://www.cnb.cz/export/sites/cnb/en/economic-research/.galleries/research_publications/irpn/download/rpn_1_2011.pdf">ČNB 2011</a>, s. 13 až 17.</li>
+<li>Neutrální úroková sazba 3 %: <a href="https://www.cnb.cz/cs/menova-politika/zpravy-o-menove-politice/boxy-a-clanky/Vyhodnoceni-plneni-inflacniho-cile-vposlednich-dvou-letech">ČNB, zima 2026</a>. Bez dvouprocentní inflace by jinak zbývalo asi 1 %.</li>
+<li>Přehled teorií: Schmitt-Grohé a Uribe, <a href="http://www.columbia.edu/~mu2166/Handbook/paper.pdf">The Optimal Rate of Inflation (2010)</a></li>
+</ul></div></div>
+<script>
+(function(){function o(){var e=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1)));
+if(e&&e.tagName==="DETAILS"){e.open=true;e.scrollIntoView();}}
+addEventListener("hashchange",o);o();})();
+</script>
       </div>
+      <div class="provenance"><p>Poprvé vyšlo na meta-analysis.cz 29. prosince 2026.</p></div>
+      <div class="provenance related"><p>Související: <a href="/komentare/rezervy/">Proč by ČNB měla mít 70 % rezerv v akciích</a>, <a href="/komentare/stromy/">Proč by Česko mělo sázet mnohem víc stromů</a>.</p></div>
       <nav class="pager">
         <a href="/komentare/celostatni/">← Celostátní komentáře</a>
         <a href="/komentare/">Všechny texty</a>
@@ -421,9 +795,5 @@
       meta-analysis.cz. Není třeba se ptát.</p>
   </div>
 </footer>
-<script>
-(function(){function o(){var e=location.hash&&document.getElementById(location.hash.slice(1));if(e&&e.tagName==="DETAILS"){e.open=true;e.scrollIntoView();}}
-addEventListener("hashchange",o);o();})();
-</script>
 </body>
 </html>

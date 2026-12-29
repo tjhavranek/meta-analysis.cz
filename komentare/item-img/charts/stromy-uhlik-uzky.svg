@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 330">
+<line x1="8.0" y1="280.0" x2="276.0" y2="280.0" stroke="var(--muted,#6a6660)" stroke-width="1"/>
+<text x="8.0" y="275.0" text-anchor="start" fill="var(--muted,#6a6660)" font-size="12.3" font-weight="400">0</text>
+<line x1="8.0" y1="218.8" x2="276.0" y2="218.8" stroke="var(--rule,#d8d3cb)" stroke-width="1"/>
+<text x="8.0" y="213.8" text-anchor="start" fill="var(--muted,#6a6660)" font-size="12.3" font-weight="400">100</text>
+<line x1="8.0" y1="157.6" x2="276.0" y2="157.6" stroke="var(--rule,#d8d3cb)" stroke-width="1"/>
+<text x="8.0" y="152.6" text-anchor="start" fill="var(--muted,#6a6660)" font-size="12.3" font-weight="400">200</text>
+<line x1="8.0" y1="96.5" x2="276.0" y2="96.5" stroke="var(--rule,#d8d3cb)" stroke-width="1"/>
+<text x="8.0" y="91.5" text-anchor="start" fill="var(--muted,#6a6660)" font-size="12.3" font-weight="400">300</text>
+<line x1="8.0" y1="35.3" x2="276.0" y2="35.3" stroke="var(--rule,#d8d3cb)" stroke-width="1"/>
+<text x="8.0" y="30.3" text-anchor="start" fill="var(--muted,#6a6660)" font-size="12.3" font-weight="400">400 tun</text>
+<path d="M8.0,280.0L24.8,278.0L41.5,271.0L58.2,246.9L75.0,185.2L91.8,154.3L108.5,137.3L125.2,120.7L142.0,99.6L158.8,83.1L175.5,73.2L192.2,70.6L209.0,66.6L225.8,64.7L242.5,53.4L259.2,40.8L276.0,29.7L276.0,63.9L259.2,65.1L242.5,72.3L225.8,80.4L209.0,88.3L192.2,96.5L175.5,106.1L158.8,121.1L142.0,143.7L125.2,164.9L108.5,212.3L91.8,258.7L75.0,272.8L58.2,277.3L41.5,279.0L24.8,279.7L8.0,280.0Z" fill="var(--accent,#8c2f27)" opacity="0.13"/>
+<path d="M8.0,280.0L24.8,278.8L41.5,275.1L58.2,263.6L75.0,233.1L91.8,198.7L108.5,175.4L125.2,141.9L142.0,122.1L158.8,106.7L175.5,94.9L192.2,85.5L209.0,77.5L225.8,70.5L242.5,63.7L259.2,56.6L276.0,50.7" fill="none" stroke="var(--accent,#8c2f27)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M8.0,280.0L276.0,167.4" fill="none" stroke="var(--muted,#6a6660)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="175.5" cy="94.6" r="4.5" fill="var(--accent,#8c2f27)"/>
+<circle cx="175.5" cy="209.6" r="4.5" fill="var(--muted,#6a6660)"/>
+<text x="286.0" y="56.6" text-anchor="start" fill="var(--accent,#8c2f27)" font-size="15.0" font-weight="600">les</text>
+<text x="286.0" y="75.6" text-anchor="start" fill="var(--muted,#6a6660)" font-size="12.3" font-weight="400">pásmo:</text>
+<text x="286.0" y="92.6" text-anchor="start" fill="var(--muted,#6a6660)" font-size="12.3" font-weight="400">dřeviny</text>
+<text x="286.0" y="172.4" text-anchor="start" fill="var(--text,#1b1a18)" font-size="15.0" font-weight="600">řepka</text>
+<text x="175.5" y="118.6" text-anchor="start" fill="var(--accent,#8c2f27)" font-size="15.8" font-weight="600">303</text>
+<text x="175.5" y="231.6" text-anchor="start" fill="var(--text,#1b1a18)" font-size="15.8" font-weight="600">115</text>
+<line x1="61.6" y1="280.0" x2="61.6" y2="200.5" stroke="var(--text,#1b1a18)" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="13.0" y="170.2" text-anchor="start" fill="var(--text,#1b1a18)" font-size="12.9" font-weight="400">kolem 16. roku</text>
+<text x="13.0" y="187.2" text-anchor="start" fill="var(--text,#1b1a18)" font-size="12.9" font-weight="400">les vede</text>
+<text x="8.0" y="301.0" text-anchor="start" fill="var(--muted,#6a6660)" font-size="13.2" font-weight="400">0</text>
+<text x="75.0" y="301.0" text-anchor="middle" fill="var(--muted,#6a6660)" font-size="13.2" font-weight="400">20</text>
+<text x="142.0" y="301.0" text-anchor="middle" fill="var(--muted,#6a6660)" font-size="13.2" font-weight="400">40</text>
+<text x="209.0" y="301.0" text-anchor="middle" fill="var(--muted,#6a6660)" font-size="13.2" font-weight="400">60</text>
+<text x="276.0" y="301.0" text-anchor="middle" fill="var(--muted,#6a6660)" font-size="13.2" font-weight="400">80</text>
+<text x="142.0" y="321.0" text-anchor="middle" fill="var(--muted,#6a6660)" font-size="13.2" font-weight="400">roky od výsadby</text>
+</svg>

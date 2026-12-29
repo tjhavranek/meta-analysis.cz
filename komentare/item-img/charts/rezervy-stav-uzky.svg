@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 340">
+<line x1="8.0" y1="292.3" x2="286.0" y2="292.3" stroke="var(--rule,#d8d3cb)" stroke-width="1"/>
+<text x="8.0" y="287.3" text-anchor="start" fill="var(--muted,#6a6660)" font-size="12.3" font-weight="400">−500</text>
+<line x1="8.0" y1="213.9" x2="286.0" y2="213.9" stroke="var(--muted,#6a6660)" stroke-width="1"/>
+<text x="8.0" y="208.9" text-anchor="start" fill="var(--muted,#6a6660)" font-size="12.3" font-weight="400">0</text>
+<line x1="8.0" y1="135.6" x2="286.0" y2="135.6" stroke="var(--rule,#d8d3cb)" stroke-width="1"/>
+<text x="8.0" y="130.6" text-anchor="start" fill="var(--muted,#6a6660)" font-size="12.3" font-weight="400">500</text>
+<line x1="8.0" y1="57.2" x2="286.0" y2="57.2" stroke="var(--rule,#d8d3cb)" stroke-width="1"/>
+<text x="8.0" y="52.2" text-anchor="start" fill="var(--muted,#6a6660)" font-size="12.3" font-weight="400">1 000 mld. Kč</text>
+<path d="M22.0,212.4L66.0,171.5L110.0,95.0L154.0,204.5L198.0,146.2L242.0,35.2L286.0,35.1L286.0,268.8L242.0,257.4L198.0,281.2L154.0,289.8L110.0,225.2L66.0,219.3L22.0,233.7Z" fill="var(--accent,#8c2f27)" opacity="0.1"/>
+<path d="M22.0,233.7L66.0,219.3L110.0,225.2L154.0,289.8L198.0,281.2L242.0,257.4L286.0,268.8" fill="none" stroke="var(--muted,#6a6660)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M22.0,212.4L66.0,171.5L110.0,95.0L154.0,204.5L198.0,146.2L242.0,35.2L286.0,35.1" fill="none" stroke="var(--accent,#8c2f27)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="22.0" cy="233.7" r="4.5" fill="var(--muted,#6a6660)"/>
+<circle cx="66.0" cy="219.3" r="4.5" fill="var(--muted,#6a6660)"/>
+<circle cx="110.0" cy="225.2" r="4.5" fill="var(--muted,#6a6660)"/>
+<circle cx="154.0" cy="289.8" r="4.5" fill="var(--muted,#6a6660)"/>
+<circle cx="198.0" cy="281.2" r="4.5" fill="var(--muted,#6a6660)"/>
+<circle cx="242.0" cy="257.4" r="4.5" fill="var(--muted,#6a6660)"/>
+<circle cx="286.0" cy="268.8" r="4.5" fill="var(--muted,#6a6660)"/>
+<circle cx="22.0" cy="212.4" r="4.5" fill="var(--accent,#8c2f27)"/>
+<circle cx="66.0" cy="171.5" r="4.5" fill="var(--accent,#8c2f27)"/>
+<circle cx="110.0" cy="95.0" r="4.5" fill="var(--accent,#8c2f27)"/>
+<circle cx="154.0" cy="204.5" r="4.5" fill="var(--accent,#8c2f27)"/>
+<circle cx="198.0" cy="146.2" r="4.5" fill="var(--accent,#8c2f27)"/>
+<circle cx="242.0" cy="35.2" r="4.5" fill="var(--accent,#8c2f27)"/>
+<circle cx="286.0" cy="35.1" r="4.5" fill="var(--accent,#8c2f27)"/>
+<text x="298.0" y="40.1" text-anchor="start" fill="var(--accent,#8c2f27)" font-size="18.0" font-weight="600">+1 141</text>
+<text x="298.0" y="59.1" text-anchor="start" fill="var(--accent,#8c2f27)" font-size="13.5" font-weight="400">se 70 %</text>
+<text x="298.0" y="273.8" text-anchor="start" fill="var(--text,#1b1a18)" font-size="18.0" font-weight="600">−350</text>
+<text x="298.0" y="292.8" text-anchor="start" fill="var(--muted,#6a6660)" font-size="13.5" font-weight="400">skuteč.</text>
+<text x="298.0" y="151.9" text-anchor="start" fill="var(--text,#1b1a18)" font-size="13.5" font-weight="400">rozdíl</text>
+<text x="298.0" y="171.9" text-anchor="start" fill="var(--text,#1b1a18)" font-size="15.8" font-weight="600">1,49 bil.</text>
+<text x="22.0" y="331.0" text-anchor="middle" fill="var(--muted,#6a6660)" font-size="13.2" font-weight="400">2019</text>
+<text x="110.0" y="331.0" text-anchor="middle" fill="var(--muted,#6a6660)" font-size="13.2" font-weight="400">2021</text>
+<text x="198.0" y="331.0" text-anchor="middle" fill="var(--muted,#6a6660)" font-size="13.2" font-weight="400">2023</text>
+<text x="286.0" y="331.0" text-anchor="middle" fill="var(--muted,#6a6660)" font-size="13.2" font-weight="400">2025</text>
+</svg>

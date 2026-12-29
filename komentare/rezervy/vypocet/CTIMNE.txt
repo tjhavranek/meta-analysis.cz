@@ -31,6 +31,9 @@ CO JE ODHAD (tyhle údaje ČNB v potřebné podobě nezveřejňuje)
 - Výnos akcií ČNB v letech 2020 až 2025: zisk z akcií dělený jejich průměrným stavem.
 - Druhý přepočet: stav k 30. 9. 2019 leží mezi zveřejněnými stavy z konce let 2018 a 2019.
 - Poplatky za nákup akcií a vliv nákupů na ceny ve výpočtu nejsou.
+- Varianta s obvyklým náskokem: akcie, i ty, které banka opravdu měla, vynášejí jen o 3 nebo
+  4 procentní body ročně víc než zbytek rezerv. Ukazuje, kolik z výsledku jsou mimořádně
+  dobré roky.
 
 DATA (složka data, desetinná tečka, oddělovač čárka, kódování UTF-8)
 

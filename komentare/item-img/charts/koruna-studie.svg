@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330">
+<rect x="8.0" y="240.0" width="84.5" height="38.0" fill="var(--accent,#8c2f27)"/>
+<text x="50.2" y="234.0" text-anchor="middle" fill="var(--text,#1b1a18)" font-size="14.7" font-weight="600">10</text>
+<text x="50.2" y="299.0" text-anchor="middle" fill="var(--muted,#6a6660)" font-size="13.3" font-weight="400">pod −2</text>
+<rect x="96.5" y="270.4" width="84.5" height="7.6" fill="var(--accent,#8c2f27)"/>
+<text x="138.8" y="264.4" text-anchor="middle" fill="var(--text,#1b1a18)" font-size="14.7" font-weight="600">2</text>
+<text x="138.8" y="299.0" text-anchor="middle" fill="var(--muted,#6a6660)" font-size="13.3" font-weight="400">−2 až −1</text>
+<rect x="185.0" y="247.6" width="84.5" height="30.4" fill="var(--accent,#8c2f27)"/>
+<text x="227.2" y="241.6" text-anchor="middle" fill="var(--text,#1b1a18)" font-size="14.7" font-weight="600">8</text>
+<text x="227.2" y="299.0" text-anchor="middle" fill="var(--muted,#6a6660)" font-size="13.3" font-weight="400">−1 až 0</text>
+<rect x="273.5" y="50.0" width="84.5" height="228.0" fill="var(--accent,#8c2f27)"/>
+<text x="315.8" y="44.0" text-anchor="middle" fill="var(--text,#1b1a18)" font-size="14.7" font-weight="600">60</text>
+<text x="315.8" y="299.0" text-anchor="middle" fill="var(--muted,#6a6660)" font-size="13.3" font-weight="400">0 až 1</text>
+<rect x="362.0" y="240.0" width="84.5" height="38.0" fill="var(--accent,#8c2f27)"/>
+<text x="404.2" y="234.0" text-anchor="middle" fill="var(--text,#1b1a18)" font-size="14.7" font-weight="600">10</text>
+<text x="404.2" y="299.0" text-anchor="middle" fill="var(--muted,#6a6660)" font-size="13.3" font-weight="400">1 až 2</text>
+<rect x="450.5" y="243.8" width="84.5" height="34.2" fill="var(--muted,#6a6660)" opacity="0.55"/>
+<text x="492.8" y="237.8" text-anchor="middle" fill="var(--text,#1b1a18)" font-size="14.7" font-weight="600">9</text>
+<text x="492.8" y="299.0" text-anchor="middle" fill="var(--muted,#6a6660)" font-size="13.3" font-weight="400">2 až 3</text>
+<rect x="539.0" y="251.4" width="84.5" height="26.6" fill="var(--muted,#6a6660)" opacity="0.55"/>
+<text x="581.2" y="245.4" text-anchor="middle" fill="var(--text,#1b1a18)" font-size="14.7" font-weight="600">7</text>
+<text x="581.2" y="299.0" text-anchor="middle" fill="var(--muted,#6a6660)" font-size="13.3" font-weight="400">3 až 4</text>
+<rect x="627.5" y="240.0" width="84.5" height="38.0" fill="var(--muted,#6a6660)" opacity="0.55"/>
+<text x="669.8" y="234.0" text-anchor="middle" fill="var(--text,#1b1a18)" font-size="14.7" font-weight="600">10</text>
+<text x="669.8" y="299.0" text-anchor="middle" fill="var(--muted,#6a6660)" font-size="13.3" font-weight="400">4 a víc</text>
+<line x1="6.0" y1="278.0" x2="714.0" y2="278.0" stroke="var(--muted,#6a6660)" stroke-width="1"/>
+<line x1="448.5" y1="6.0" x2="448.5" y2="278.0" stroke="var(--text,#1b1a18)" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="440.5" y="20.0" text-anchor="end" fill="var(--accent,#8c2f27)" font-size="16.3" font-weight="600">90 studií pod 2 %</text>
+<text x="456.5" y="20.0" text-anchor="start" fill="var(--muted,#6a6660)" font-size="15.5" font-weight="600">26 na 2 % a výš</text>
+<text x="315.8" y="74.0" text-anchor="middle" fill="var(--surface,#fff)" font-size="13.2" font-weight="400">38 z nich</text>
+<text x="315.8" y="92.0" text-anchor="middle" fill="var(--surface,#fff)" font-size="13.2" font-weight="400">přesně 0</text>
+<text x="360.0" y="321.0" text-anchor="middle" fill="var(--muted,#6a6660)" font-size="13.6" font-weight="400">nejlepší inflace podle hlavního výsledku studie, % ročně</text>
+</svg>

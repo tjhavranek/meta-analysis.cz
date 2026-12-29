@@ -102,6 +102,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import quote
 
+import argument
+
 KDIR = Path(__file__).resolve().parent
 ROOT = KDIR.parent
 SITE = "https://meta-analysis.cz"
@@ -280,13 +282,6 @@ MEDIA_EXTRA = [
      "media": "audio", "url": "/teaching/osaka-2026/",
      "id": f"{SITE}/teaching/osaka-2026/#recording", "thumb": "osaka-2026", "spoken": "en",
      "row_note": "kurz, čtyři přednášky (3 h 31 min)"},
-    # A video commentary whose page (answers to objections, sources) is built by the YouTube
-    # project, not from src/. The next ones of the series get an entry like this.
-    {"slug": "", "headline": "Sázejme stromy: odpovědi na námitky", "date": "2026-12-24",
-     "outlet": "meta-analysis.cz", "byline": AUTHOR, "category": "celostatni",
-     "media": "video", "url": "/komentare/stromy/", "schema": "Article",
-     "id": f"{SITE}/komentare/stromy/#article", "thumb": "stromy",
-     "card_title": "Proč by Česko mělo sázet mnohem víc stromů", "card_meta": "videokomentář"},
     # A clip from an interview he leads; it plays inside that interview's page.
     {"slug": "", "headline": "Litomyšl 1945: od zničení ji možná dělily dva dny", "date": "2026-12-28",
      "outlet": "Doma v Litomyšli", "byline": AUTHOR, "category": "rozhovory",
@@ -299,7 +294,7 @@ MEDIA_EXTRA = [
 # both, and a retrieval corpus should be able to tell them apart: an HN op-ed passed an
 # editor, a manifesto on the author's own site did not.
 SELF_PUBLISHED = re.compile(
-    r"(?i)^(LinkedIn|MAER\-Net|Zrušme inflaci|zrusme\-inflaci|SYRI|KdoVyhrajeVolby\.cz|vylet09\.blogspot\.com|Doma v Litomyšli)$")
+    r"(?i)^(LinkedIn|MAER\-Net|Zrušme inflaci|zrusme\-inflaci|SYRI|KdoVyhrajeVolby\.cz|meta\-analysis\.cz|vylet09\.blogspot\.com|Doma v Litomyšli)$")
 
 # headlines carried by more than one item; filled in main(). Such items always show
 # their byline so that two rows never render as the same link text.
@@ -880,7 +875,7 @@ def item_row(a, show_cat, search=False):
     tag = ""
     if a["media"] in MEDIA_LABEL:
         tag = f'<span class="tag tag-av">{MEDIA_LABEL[a["media"]]}</span>'
-    elif a.get("video_url"):
+    elif a.get("video_url") or a.get("genre") == "argument":
         tag = f'<span class="tag tag-av">{MEDIA_LABEL["video"]}</span>'
     elif show_cat:
         tag = f'<span class="tag">{esc(SECTIONS[a["category"]]["short"])}</span>'
@@ -1321,7 +1316,8 @@ def write_item(a):
     is_speech_transcript = is_speech and a["media"] in MEDIA_LABEL
 
     node = {
-        "@type": ("Article" if (is_iv or is_host or is_pr or unpub or is_report or is_speech)
+        "@type": ("Article" if (is_iv or is_host or is_pr or unpub or is_report or is_speech
+                                or a.get("genre") == "argument")
                   else "OpinionNewsArticle"),
         "@id": canonical + "#article",
         # A mirrored post's master copy lives at /notes/. The canonical link and og:url
@@ -1427,6 +1423,11 @@ def write_item(a):
 
     _vids = inline_players(a, lang == "en")
     body_html = fix_quotes(md_to_html(a["body"], item_figures(a), _vids))
+    # genre "argument": everything he says on one question, on one page (see argument.py)
+    is_arg = a.get("genre") == "argument"
+    faq = []
+    if is_arg:
+        body_html, faq = argument.render(a, lambda m: fix_quotes(md_to_html(m)), lambda s: fix_quotes(_inline(s)))
     for _yid, _h in _vids.items():
         body_html = body_html.replace(f"<!--inline-yt:{_yid}-->", _h)
     plain = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", body_html)).strip()
@@ -1642,7 +1643,7 @@ def write_item(a):
               f'{"Speech from" if en else "Projev od"} {yt_dur(int(a["video_start"]))} · ')
         # an upright file (video_shape) narrows the whole item, so the line under it lines up
         tall = "" if yt or not a.get("video_shape") else " yt-tall"
-        cred = ("" if yt or not a.get("video_credit") else
+        cred = ("" if not a.get("video_credit") else
                 f'<p class="yt-cred">{_inline(a["video_credit"])}</p>')
         player = (f'      <div class="yt-item{tall}">{facade}<p class="yt-alt">{at}'
                   f'<a href="{esc(out)}" rel="external">{out_label}</a></p>{cred}</div>\n')
@@ -1696,10 +1697,10 @@ def write_item(a):
 
     body = f"""    <article>
       <div class="article-head">
-        <h1>{esc(no_orphans(a["headline"]) if a.get("genre") == "host" else a["headline"])}</h1>
+        <h1>{esc(no_orphans(a["headline"]) if a.get("genre") in ("host", "argument") else a["headline"])}</h1>
         <div class="byline">{"".join(meta)}</div>
       </div>
-{flag}{player}{note}{perex}      <div class="prose reading">
+{flag}{player}{note}{perex}      <div class="{"prose" if is_arg else "prose reading"}">
 {body_html}
 {figs}      </div>
       <div class="provenance"><p>{prov}</p>{after}</div>
@@ -1745,6 +1746,10 @@ def write_item(a):
     if a.get("title_suffix"):
         tt += f' ({a["title_suffix"]})'
     graph = [node]
+    if faq:
+        graph.append({"@type": "FAQPage", "@id": canonical + "#faq", "url": canonical, "inLanguage": lang,
+                      "isPartOf": {"@id": node["@id"]},
+                      "mainEntity": [{**q, "url": canonical + q["url"]} for q in faq]})
     side = KDIR / "src" / (Path(a["file"]).stem + ".jsonld.json")
     if side.exists():
         extra = json.loads(side.read_text(encoding="utf-8"))
@@ -1752,7 +1757,7 @@ def write_item(a):
         graph += extra.get("graph", [])
     page = shell(f'{tt} — {", ".join(names)}', desc, canonical,
                  {"@context": "https://schema.org", "@graph": graph},
-                 body, a["category"], head + og_head, lang, canonical_link)
+                 body, a["category"], head + og_head + (argument.CSS if is_arg else ""), lang, canonical_link)
     d = KDIR / a["slug"]
     d.mkdir(exist_ok=True)
     put(d / "index.html", page)
@@ -2084,7 +2089,8 @@ def write_feed(items, social=()):
     it = []
     for a in items:
         url = f"{BASE}/{a['slug']}/" if has_page(a) else (a.get("url") or BASE)
-        body = fix_quotes(md_to_html(a["body"]))
+        body = (fix_quotes(argument.feed_html(a, md_to_html, _inline)) if a.get("genre") == "argument"
+                else fix_quotes(md_to_html(a["body"])))
         # A reader who only ever sees the feed must not be told this ran in Lilie.
         if a.get("genre") == "correspondence":
             _en = (a.get("lang") or SECTIONS[a["category"]]["lang"]) == "en"
@@ -3349,12 +3355,10 @@ def main():
     # "files" holds hosted documents (the CNB advisor-opinion PDFs); static, not
     # slug-backed, so the sweep must spare it like the other generated directories.
     # "ask" is the hand-written "Zeptejte se AI" question page; web_meta/ask_worker answers it.
-    # "stromy" (later "koruna", "rezervy") are the hand-built answer pages to the YouTube videos.
     # "video" is the recordings page from write_media_page; unnamed, it was swept and rebuilt
     # on every run.
     live = ({a["slug"] for a in items if has_page(a)} | set(SECTIONS)
-            | {"data", "posts", "ze-siti", "social-img", "item-img", "files", "ask", "video",
-               "rezervy", "koruna", "stromy"}
+            | {"data", "posts", "ze-siti", "social-img", "item-img", "files", "ask", "video"}
             | set(SHORT))
     orphans = [d for d in KDIR.iterdir()
                if d.is_dir() and d.name not in live and d.name not in ("src", "__pycache__")]

@@ -23,7 +23,7 @@ SPRAVOVANA_CAST = 0.987      # do roku 2020: jakou část rezerv banka aktivně 
 ZBYTEK_4Q2019 = -0.003       # výnos dluhopisů a hotovosti v říjnu až prosinci 2019, v cizích měnách
 MENY_2019 = {"EUR": .58, "USD": .24, "CAD": .06, "AUD": .04, "GBP": .03, "JPY": .03, "SEK": .02}
 REZERVY_START = 3408.855       # 30. 9. 2019, ČNB
-REZERVY_DNES = 3889.0        # 30. 11. 2026, ČNB
+REZERVY_DNES = 3595.2        # aktivně spravované, 30. 9. 2026: 147,104 mld. EUR po 24,44 Kč, ČNB
 ZTRATA_2025 = 350.135        # neuhrazená ztráta ČNB na konci roku 2025
 INTERVENCE_2022 = 25.5       # prodej eur na obranu koruny v roce 2022, mld. EUR
 
@@ -83,8 +83,10 @@ def rozklad(rok):
             "podil": podil}
 
 
-def prvni_vypocet(podil=0.70, nazev="acwi", kosik_cnb=False, od_roku=2019, kroky=1, reinvestice=True):
-    """O kolik víc by banka měla. Rozdíl z minulých let se znovu investuje."""
+def prvni_vypocet(podil=0.70, nazev="acwi", kosik_cnb=False, od_roku=2019, kroky=1, reinvestice=True,
+                  naskok=None):
+    """O kolik víc by banka měla. Rozdíl z minulých let se znovu investuje. S argumentem naskok
+    vynášejí akcie (i ty, které banka opravdu měla) jen o tolik procentních bodů ročně víc než zbytek."""
     navic, vystup = 0.0, []
     for n, (o, rok, od, do) in enumerate(x for x in obdobi() if x[1] >= od_roku):
         akcie = index(nazev, o, od, do)
@@ -99,6 +101,9 @@ def prvni_vypocet(podil=0.70, nazev="acwi", kosik_cnb=False, od_roku=2019, kroky
             zbytek, skutecny, dnes = r["zbytek"], r["celkem"], r["podil"]
             if kosik_cnb:
                 akcie = r["akcie"]
+        if naskok is not None:
+            akcie = zbytek + naskok / 100 * (0.25 if rok == 2019 else 1)
+            skutecny = dnes * akcie + (1 - dnes) * zbytek
         cil = min(podil, max(dnes, podil * (n + 1) / kroky))
         celkem = zaklad + (navic if reinvestice else 0)
         rozdil = celkem * (cil * akcie + (1 - cil) * zbytek) - zaklad * skutecny
@@ -250,6 +255,9 @@ def main():
         print(f"  {nazev:50}{cislo(castka):>6}")
     print(f"  {'Celé rezervy s výnosem norského fondu od r. 2020':50}{cislo(norsky_fond()):>6}")
 
+    maly, velky = (prvni_vypocet(podil, naskok=x)[-1]["navic"] for x in (3, 4))
+    print(f"  {'Kdyby akcie (i skutečné) vynesly jen o 3 až 4 body víc':50}{cislo(maly):>6} až {cislo(velky)}")
+
     print("\nJINÝ PODÍL AKCIÍ: navíc na konci roku 2025 (hlavní výpočet)")
     for p in (30, 50, 60, 70):
         print(f"  {p} % {cislo(prvni_vypocet(p / 100)[-1]['navic']):>6}")
@@ -264,9 +272,9 @@ def main():
     r08 = rok_jako_2008()
     print(f"  Světové akcie v roce 2008: {cislo(100 * r08, 1)} % v Kč; {cislo(pct)} % dnešních rezerv"
           f" ({cislo(REZERVY_DNES)}) by ztratilo {cislo(-podil * REZERVY_DNES * r08)}")
-    print("\nVÝHLED: průměrný přínos za rok, kdyby se podíl akcií zvedl ze 30 % na 70 %")
+    print("\nVÝHLED: průměrný přínos za rok, kdyby se podíl akcií zvedl z 29,8 % na 70 %")
     print(f"  akcie vynášejí o 3 až 4 procentní body víc než zbytek: "
-          f"{cislo(REZERVY_DNES * .4 * .03)} až {cislo(REZERVY_DNES * .4 * .04)}")
+          f"{cislo(REZERVY_DNES * .402 * .03)} až {cislo(REZERVY_DNES * .402 * .04)}")
 
 
 if __name__ == "__main__":

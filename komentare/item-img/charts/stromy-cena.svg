@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 226">
+<text x="258.0" y="27.0" text-anchor="end" fill="var(--text,#1b1a18)" font-size="14.7" font-weight="400">řepková nafta</text>
+<rect x="488.3" y="14.0" width="120.9" height="16.0" fill="var(--muted,#6a6660)" opacity="0.6"/>
+<text x="618.2" y="27.0" text-anchor="start" fill="var(--text,#1b1a18)" font-size="14.7" font-weight="600">370 až 575</text>
+<text x="258.0" y="67.0" text-anchor="end" fill="var(--text,#1b1a18)" font-size="14.7" font-weight="400">les na poli v Německu</text>
+<rect x="291.8" y="54.0" width="116.8" height="16.0" fill="var(--accent,#8c2f27)"/>
+<text x="417.6" y="67.0" text-anchor="start" fill="var(--text,#1b1a18)" font-size="14.7" font-weight="600">37 až 235</text>
+<text x="258.0" y="107.0" text-anchor="end" fill="var(--text,#1b1a18)" font-size="14.7" font-weight="400">totéž s pomalejším růstem</text>
+<rect x="323.1" y="94.0" width="271.4" height="16.0" fill="var(--accent,#8c2f27)" opacity="0.4"/>
+<text x="603.5" y="107.0" text-anchor="start" fill="var(--text,#1b1a18)" font-size="14.7" font-weight="600">90 až 550</text>
+<text x="258.0" y="147.0" text-anchor="end" fill="var(--text,#1b1a18)" font-size="14.7" font-weight="400">les v Česku z veřejných peněz</text>
+<rect x="313.2" y="134.0" width="8.0" height="16.0" fill="var(--accent,#8c2f27)"/>
+<text x="326.2" y="147.0" text-anchor="start" fill="var(--text,#1b1a18)" font-size="14.7" font-weight="600">80 eur</text>
+<text x="258.0" y="187.0" text-anchor="end" fill="var(--text,#1b1a18)" font-size="14.7" font-weight="400">evropská povolenka, pro srovnání</text>
+<rect x="315.6" y="174.0" width="8.0" height="16.0" fill="var(--muted,#6a6660)" opacity="0.6"/>
+<text x="328.6" y="187.0" text-anchor="start" fill="var(--text,#1b1a18)" font-size="14.7" font-weight="600">84 eur</text>
+<line x1="270.0" y1="4.0" x2="270.0" y2="204.0" stroke="var(--muted,#6a6660)" stroke-width="1"/>
+<text x="704.0" y="218.0" text-anchor="end" fill="var(--muted,#6a6660)" font-size="13.6" font-weight="400">eur za tunu CO₂</text>
+</svg>

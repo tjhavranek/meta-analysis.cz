@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 132">
+<rect x="8.0" y="34.0" width="260.4" height="26.0" fill="var(--muted,#6a6660)" opacity="0.6"/>
+<text x="274.4" y="52.0" text-anchor="start" fill="var(--text,#1b1a18)" font-size="14.7" font-weight="400">dluhopisy</text>
+<text x="16.0" y="52.0" text-anchor="start" fill="var(--surface,#fff)" font-size="15.5" font-weight="600">−108 mld.</text>
+<rect x="268.4" y="88.0" width="443.6" height="26.0" fill="var(--accent,#8c2f27)"/>
+<text x="262.4" y="106.0" text-anchor="end" fill="var(--text,#1b1a18)" font-size="14.7" font-weight="400">akcie</text>
+<text x="704.0" y="106.0" text-anchor="end" fill="var(--surface,#fff)" font-size="15.5" font-weight="600">+184 mld.</text>
+<line x1="268.4" y1="14.0" x2="268.4" y2="126.0" stroke="var(--muted,#6a6660)" stroke-width="1"/>
+</svg>
