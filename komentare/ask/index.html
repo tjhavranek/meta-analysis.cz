@@ -95,10 +95,12 @@
   var T = {
     cs: { who: "AI", src: "Zdroje", foot: "Odpověď AI podle publikovaných textů, ne osobní vyjádření autorů.",
           id: "ID odpovědi", report: "Nahlásit odpověď", wait: "AI hledá odpověď…",
+          tick: "Zaškrtněte prosím políčko nad tímto textem. Otázka se pak odešle sama.",
           err: "Něco se pokazilo. Zkuste to prosím znovu.", rate: "Příliš mnoho otázek, zkuste to za minutu.",
           verify: "Nepodařilo se ověřit, že nejste robot. Obnovte prosím stránku a zkuste to znovu." },
     en: { who: "AI", src: "Sources", foot: "AI answer based on published texts, not a personal statement by the authors.",
           id: "Answer ID", report: "Report this answer", wait: "The AI is looking for an answer…",
+          tick: "Please tick the box above this text. Your question will then be sent.",
           err: "Something went wrong. Please try again.", rate: "Too many questions, try again in a minute.",
           verify: "We couldn't verify that you're not a bot. Please reload the page and try again." }
   };
@@ -186,21 +188,26 @@
       '<p class="foot">' + t.foot + (d.id ? " " + t.id + ": " + esc(d.id) : "") + mail + "</p></div>";
   }
   // Turnstile: invisible unless Cloudflare needs an interaction; one fresh token per question
-  var SITEKEY = "0x4AAAAAAEwJOeDGxyaqRFVt", tsId = null;
+  var SITEKEY = "0x4AAAAAAEwJOeDGxyaqRFVt", tsId = null, tsAsks = false;
   var tsTimer = setInterval(function () {
     if (!window.turnstile) return;
     clearInterval(tsTimer);
-    try { tsId = turnstile.render("#ts", { sitekey: SITEKEY, appearance: "interaction-only", action: "ask" }); }
+    try { tsId = turnstile.render("#ts", { sitekey: SITEKEY, appearance: "interaction-only", action: "ask",
+      "before-interactive-callback": function () { tsAsks = true; },
+      "after-interactive-callback": function () { tsAsks = false; } }); }
     catch (e) { tsId = null; }
   }, 200);
   function tsToken() { try { return tsId !== null ? (turnstile.getResponse(tsId) || "") : ""; } catch (e) { return ""; } }
   function tsReset() { try { if (tsId !== null) turnstile.reset(tsId); } catch (e) {} }
-  // wait up to eight seconds for a token, then send whatever there is
-  function withToken(cb) {
-    var waited = 0;
+  // wait up to eight seconds for a token, then send whatever there is; a visitor who is shown the box
+  // to tick is told so and gets two minutes (31 Dec 2026: the page gave up while the box still waited)
+  function withToken(lang, cb) {
+    var waited = 0, told = false;
     (function poll() {
       var tok = tsToken();
-      if (tok || waited >= 8000) return cb(tok);
+      if (!tok && tsAsks && !told) { told = true; out.innerHTML = '<p class="waiting">' + T[lang].tick + "</p>"; }
+      if (tok && told) out.innerHTML = '<p class="waiting">' + T[lang].wait + "</p>";
+      if (tok || waited >= (told ? 120000 : 8000)) return cb(tok);
       waited += 250; setTimeout(poll, 250);
     })();
   }
@@ -225,7 +232,7 @@
     // taller screen it starts higher and the page does not move
     var r = out.getBoundingClientRect();
     if (r.top > window.innerHeight * 0.6) window.scrollBy({ top: r.top - window.innerHeight * 0.3, behavior: "smooth" });
-    withToken(function (tok) {
+    withToken(lang, function (tok) {
     var ctl = window.AbortController ? new AbortController() : null;
     var timer = setTimeout(function () { if (ctl) ctl.abort(); }, 60000);
     fetch(API, { method: "POST", headers: { "Content-Type": "application/json" },
