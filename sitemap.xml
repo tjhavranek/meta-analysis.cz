@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://meta-analysis.cz/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://meta-analysis.cz/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://meta-analysis.cz/activism/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://meta-analysis.cz/ai-productivity/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://meta-analysis.cz/alphas/</loc><lastmod>2026-12-29</lastmod></url>
@@ -47,7 +47,7 @@
   <url><loc>https://meta-analysis.cz/learning/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://meta-analysis.cz/maive/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://meta-analysis.cz/migrant/</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://meta-analysis.cz/outliers/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://meta-analysis.cz/outliers/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://meta-analysis.cz/passthrough/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://meta-analysis.cz/pcc/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://meta-analysis.cz/pcc_survey/</loc><lastmod>2026-12-29</lastmod></url>
@@ -124,7 +124,7 @@
   <url><loc>https://meta-analysis.cz/maive/paper/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://meta-analysis.cz/maive/supplement/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://meta-analysis.cz/migrant/paper/</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://meta-analysis.cz/outliers/paper/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://meta-analysis.cz/outliers/paper/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://meta-analysis.cz/passthrough/paper/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://meta-analysis.cz/pcc/paper/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://meta-analysis.cz/pcc_survey/paper/</loc><lastmod>2026-12-29</lastmod></url>
@@ -265,8 +265,8 @@
   <url><loc>https://meta-analysis.cz/maive/skill2.pdf</loc><lastmod>2026-06-25</lastmod></url>
   <url><loc>https://meta-analysis.cz/maive/supplement.pdf</loc><lastmod>2026-06-25</lastmod></url>
   <url><loc>https://meta-analysis.cz/migrant/migrant.pdf</loc><lastmod>2026-11-10</lastmod></url>
-  <url><loc>https://meta-analysis.cz/outliers/appendix.pdf</loc><lastmod>2026-07-25</lastmod></url>
-  <url><loc>https://meta-analysis.cz/outliers/outliers.pdf</loc><lastmod>2026-07-25</lastmod></url>
+  <url><loc>https://meta-analysis.cz/outliers/appendix.pdf</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://meta-analysis.cz/outliers/outliers.pdf</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://meta-analysis.cz/passthrough/passthrough.pdf</loc><lastmod>2026-08-28</lastmod></url>
   <url><loc>https://meta-analysis.cz/passthrough/passthrough2.pdf</loc><lastmod>2026-09-04</lastmod></url>
   <url><loc>https://meta-analysis.cz/pcc/appendix.pdf</loc><lastmod>2026-06-25</lastmod></url>
@@ -651,13 +651,13 @@
   <url><loc>https://meta-analysis.cz/notes/voxeu-daylight-saving/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://meta-analysis.cz/notes/voxeu-home-ownership/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://meta-analysis.cz/notes/voxeu-incentives/</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://meta-analysis.cz/papers/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://meta-analysis.cz/papers/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://meta-analysis.cz/publications/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://meta-analysis.cz/publications/irsova/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://meta-analysis.cz/replications/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://meta-analysis.cz/replications/plaza-florido2021/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://meta-analysis.cz/replications/tsai2026/</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://meta-analysis.cz/results/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://meta-analysis.cz/results/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://meta-analysis.cz/search/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://meta-analysis.cz/teaching/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://meta-analysis.cz/teaching/christchurch-2025/</loc><lastmod>2026-12-29</lastmod></url>
@@ -667,7 +667,7 @@
   <url><loc>https://meta-analysis.cz/teaching/christchurch-2025/transcripts/lecture-11/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://meta-analysis.cz/teaching/christchurch-2025/transcripts/lecture-2/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://meta-analysis.cz/teaching/christchurch-2025/transcripts/lecture-3/</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://meta-analysis.cz/teaching/christchurch-2025/transcripts/lecture-4/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://meta-analysis.cz/teaching/christchurch-2025/transcripts/lecture-4/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://meta-analysis.cz/teaching/christchurch-2025/transcripts/lecture-5/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://meta-analysis.cz/teaching/christchurch-2025/transcripts/lecture-7/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://meta-analysis.cz/teaching/christchurch-2025/transcripts/lecture-8/</loc><lastmod>2026-12-29</lastmod></url>
@@ -678,15 +678,15 @@
   <url><loc>https://meta-analysis.cz/teaching/stockholm-2025/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://meta-analysis.cz/teaching/stockholm-2025/slides/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://meta-analysis.cz/api/v1/datasets.json</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://meta-analysis.cz/api/v1/papers.json</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://meta-analysis.cz/api/v1/search-index.json</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://meta-analysis.cz/api/v1/papers.json</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://meta-analysis.cz/api/v1/search-index.json</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://meta-analysis.cz/api/v1/datapackage.json</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://meta-analysis.cz/api/v1/croissant.json</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://meta-analysis.cz/data/v1/estimates_harmonised.csv</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://meta-analysis.cz/data/v1/estimates_harmonised.parquet</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://meta-analysis.cz/estimates.csv</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://meta-analysis.cz/llms.txt</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://meta-analysis.cz/llms-full.txt</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://meta-analysis.cz/estimates.csv</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://meta-analysis.cz/llms.txt</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://meta-analysis.cz/llms-full.txt</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://meta-analysis.cz/api/v1/codebooks/activism.json</loc><lastmod>2026-09-07</lastmod></url>
   <url><loc>https://meta-analysis.cz/api/v1/codebooks/alphas.json</loc><lastmod>2026-09-04</lastmod></url>
   <url><loc>https://meta-analysis.cz/api/v1/codebooks/armington.json</loc><lastmod>2026-09-07</lastmod></url>

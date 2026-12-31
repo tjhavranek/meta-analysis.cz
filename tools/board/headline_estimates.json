@@ -496,9 +496,9 @@
  {
   "project": "outliers",
   "parameter": "Sensitivity of meta-analysis results to outlier handling",
-  "headline": "median shift at most 0.047 (Cohen's d); significance flips in 11.5% of cases",
-  "evidence": "Alternative outlier handling treatments have little effect on the meta-analysis mean as the median absolute change in Cohen's d is at most 0.047 and often much less. Yet, at least one of these four treatments in combination with one of these estimators reverses the statistical significance of 11.5% of meta-analyses and the smallest-effect-of-interest assessment in 15.9%.",
-  "basis": "358 behavioral science meta-analyses",
+  "headline": "median shift at most 0.043 (Cohen's d); significance flips in 10.8% of cases",
+  "evidence": "Alternative outlier handling treatments have little effect on the meta-analysis mean as the median absolute change in Cohen's d is at most 0.043 and often much less. Yet, at least one of these four treatments in combination with one of these estimators reverses the statistical significance of 10.8% of meta-analyses and the smallest-effect-of-interest assessment in 16.7%.",
+  "basis": "353 behavioral science meta-analyses",
   "caveat": "across four pre-registered outlier treatments and two estimators",
   "kind": "methodological finding",
   "field": "Meta-research methods"

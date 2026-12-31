@@ -205,7 +205,7 @@
    "zero": false
   },
   "outliers": {
-   "value": "median shift at most 0.047 Cohen's d; 11.5% flip significance",
+   "value": "median shift at most 0.043 Cohen's d; 10.8% flip significance",
    "zero": false
   },
   "maive": {
