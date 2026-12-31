@@ -12,6 +12,7 @@ written_by: "Michele Vojáček"
 written_by_type: "Person"
 source: "image"
 body_note: "Redakční text založený na rozhovoru; v Lilii vyšel podepsaný značkou „-mv-“, tedy odpovědným redaktorem Michele Vojáčkem (podle tiráže vydání). Přepsáno ze str. 11 vydání 2018/6."
+after_note: "S lidmi z Litomyšle si dnes Tomáš Havránek povídá v podcastu [Doma v Litomyšli](https://domavlitomysli.cz/)."
 ---
 
 # Proč se stěhovat právě do Litomyšle?
