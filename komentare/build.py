@@ -1100,6 +1100,60 @@ def yt_facade(a, en=False, eager=False):
             f'referrerpolicy="strict-origin-when-cross-origin"{lazy}></iframe>')
 
 
+# A card for another website that a text points to: `site_card: "<url>"`, and in the body a
+# paragraph "Label: [Title](<url>)" followed by a list. On the page the two become one card with
+# the picture item-img/<slug>-site.jpg (1200 x 630); the title's link covers the whole card. On a
+# wide screen the card stands in the empty column beside the head of the text, on a narrow one it
+# stays where it is in the body. Everywhere else (feed, corpus, llms.txt) it is a link and a list.
+SITE_CARD_CSS = """<style>
+  .sc { position: relative; margin: 1.75rem 0 2rem; border: 1px solid var(--rule); border-radius: 6px;
+        background: var(--surface); overflow: hidden; transition: border-color .15s; }
+  .sc:hover { border-color: var(--control); }
+  .sc img { display: block; width: 100%; height: auto; aspect-ratio: 1200 / 630; }
+  .sc-b { padding: 0.9rem 1.1rem 1rem; }
+  .prose .sc p { margin: 0; }
+  .prose .sc .sc-k { font-size: 0.83rem; line-height: 1.4; color: var(--muted); }
+  .prose .sc .sc-t { margin-top: 0.1rem; font-size: 1.2rem; line-height: 1.3; font-weight: 600; text-wrap: balance; }
+  .sc-t a { color: var(--text); text-decoration: none; }
+  .sc-t a::after { content: ""; position: absolute; inset: 0; border-radius: 6px; }
+  .sc:hover .sc-t a { color: var(--accent); text-decoration: underline; }
+  .sc-t a:focus-visible { outline: none; }
+  .sc-t a:focus-visible::after { outline: 3px solid var(--focus); outline-offset: -3px; }
+  .prose .sc ul { list-style: none; margin: 0.6rem 0 0; padding: 0; font-size: 0.95rem; line-height: 1.45; }
+  .prose .sc li { margin: 0; padding: 0.5rem 0; border-top: 1px solid var(--rule); }
+  .sc li a { position: relative; z-index: 1; }
+  .prose .sc .sc-go { margin-top: 0.5rem; padding: 0.5rem 0.9rem; border-radius: 4px; background: var(--accent);
+           color: var(--surface); font-weight: 600; font-size: 0.95rem; line-height: 1.35; text-align: center; }
+  @media (min-width: 62rem) {
+    article { position: relative; }
+    .sc { position: absolute; top: 0.4rem; right: 0; width: 20.5rem; margin: 0; }
+  }
+  @media (prefers-reduced-motion: reduce) { .sc { transition: none; } }
+</style>
+"""
+
+
+def site_card(a, html):
+    url = a.get("site_card")
+    if not url:
+        return html
+    m = re.findall(r'<p>([^<]+): <a href="' + re.escape(esc(url)) + r'"[^>]*>([^<]+)</a></p>\n(<ul>.*?</ul>)', html, re.S)
+    img = f'{a["slug"]}-site.jpg'
+    size = _img_size(KDIR / "item-img" / img)
+    if len(m) != 1 or not size:
+        sys.exit(f'{a["file"]}: site_card needs one "Label: [Title]({url})" paragraph with a list after it, '
+                 f'and item-img/{img}')
+    label, title, ul = m[0]
+    ul = re.sub(r"(?<=[ >])([ksvzouaiKSVZOUAI]) (?=\w)", "\\1\u00a0", ul)
+    host = url.split("//", 1)[1].strip("/")
+    card = (f'<aside class="sc" aria-labelledby="sc-t"><img src="{PATH}/item-img/{img}" alt="" '
+            f'width="{size[0]}" height="{size[1]}" decoding="async"><div class="sc-b"><p class="sc-k">{label}</p>'
+            f'<p class="sc-t"><a href="{esc(url)}" id="sc-t" aria-labelledby="sc-t sc-go">{title}</a></p>\n{ul}\n'
+            f'<p class="sc-go" aria-hidden="true"><span id="sc-go">{esc(host)}</span>&nbsp;↗</p></div></aside>')
+    return re.sub(r'<p>[^<]+: <a href="' + re.escape(esc(url)) + r'"[^>]*>[^<]+</a></p>\n<ul>.*?</ul>',
+                  lambda _: card, html, count=1, flags=re.S)
+
+
 # A second video inside the text, where it belongs to one passage rather than to the whole
 # page (the page's own recording stays at the top): `inline_youtube: "<id>"` with
 # inline_youtube_seconds, inline_youtube_upload, optionally inline_youtube_play_at, and in the
@@ -1455,7 +1509,7 @@ def write_item(a):
                          "name": a["headline"]}
 
     _vids = inline_players(a, lang == "en")
-    body_html = fix_quotes(md_to_html(a["body"], item_figures(a), _vids))
+    body_html = site_card(a, fix_quotes(md_to_html(a["body"], item_figures(a), _vids)))
     # genre "argument": everything he says on one question, on one page (see argument.py)
     is_arg = a.get("genre") == "argument"
     faq = []
@@ -1792,7 +1846,7 @@ def write_item(a):
         graph += extra.get("graph", [])
     page = shell(f'{tt} — {", ".join(names)}', desc, canonical,
                  {"@context": "https://schema.org", "@graph": graph},
-                 body, a["category"], head + og_head + (argument.CSS if is_arg else ""), lang, canonical_link)
+                 body, a["category"], head + og_head + (argument.CSS if is_arg else "") + (SITE_CARD_CSS if a.get("site_card") else ""), lang, canonical_link)
     d = KDIR / a["slug"]
     d.mkdir(exist_ok=True)
     put(d / "index.html", page)

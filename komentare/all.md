@@ -1549,6 +1549,14 @@ Zdroj: https://meta-analysis.cz/komentare/litomysl-proc-vsechny-ctyri-deti-na-gy
 
 Všechny čtyři naše děti chtějí na [Gymnázium Aloise Jiráska v Litomyšli](https://www.glit.cz/). Dan už chodí do sekundy (sedmé třídy), se dvěma dalšími se na jaře chystáme na přijímačky. Proč to dává smysl mně, manželce Zuzaně i dětem? Jasně, gympl není pro každého a ne každý na něj chce hned po páté třídě (starší dcera se rozhodla na základce zůstat a hlásí se až na čtyřletý program), ale třeba bude pro někoho vysvětlení užitečné.
 
+Neoficiální stránka o gymnáziu: [Co je na litomyšlském gymplu zajímavého](https://gympl-litomysl.cz/)
+
+- **Hra s balónky.** Tipněte si na mapě, kam z Litomyšle doletěly, a zkuste porazit umělou inteligenci.
+- **Je to těžké?** Ze začátku ano. Ze 179 primánů a prváků, kteří v letech 2024 až 2026 dokončili školní rok, ale prospěli všichni.
+- **Čtyři planetky** nesou jména zdejších studentů, kteří uspěli na světové vědecké soutěži v Americe.
+- **Cesty do světa.** Na podzim 2026 strávilo deset studentů dva týdny na Tchaj-wanu.
+- **[Přijímačky 2027](https://gympl-litomysl.cz/#prijd):** termíny a k tomu přípravný kurz i zkoušky nanečisto zdarma.
+
 Náš Dan přešel ze ZŠ Zámecká, kde mu bylo dobře. První dva měsíce v primě se sice pral s vyšším tempem, ale pak si zvykl, je spokojený v kolektivu, škola ho moc baví. Myslím, že nakonec i kvůli té náročnosti. I díky tomu se naučil používat umělou inteligenci užitečně: ze školních poznámek si dělá výuková videa na svém kanálu [Školní Speedrun](https://www.youtube.com/channel/UCQC2rKj-zD9-J8x_64g-Jjw), třeba „Starověký Řím za 21 minut“, aby se látku lépe naučil a pomohl spolužákům.
 
 Proč gymnázium? V éře umělé inteligence potřebují děti víc než dřív nezlenivět a mít kritické myšlení, přehled, trénovanou paměť a schopnost strukturovaně mluvit o složitých problémech bez internetu. My i naše děti máme zkušenost se [školami na Novém Zélandu](https://meta-analysis.cz/komentare/litomysl-srovnani-skol-litomysl-novy-zeland/), jež jsou v mnoha ohledech příjemnější a určitě jednodušší. Přesto jsem přesvědčen, že gymnázium děti do dnešního světa připraví lépe.

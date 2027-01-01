@@ -5,7 +5,7 @@ date: "2026-10-01"
 updated: "2027-01-01"
 headline: "Proč chceme mít všechny čtyři děti na litomyšlském gymnáziu"
 byline: "Tomáš Havránek"
-word_count: "1311"
+word_count: "1404"
 title_tag: "Proč chceme mít všechny čtyři děti na Gymnáziu Aloise Jiráska v Litomyšli"
 description: "Zkušenost rodiče a absolventa: fakta o Gymnáziu Aloise Jiráska v Litomyšli, přijímačky 2027, den otevřených dveří."
 og_image: "2026-10-01_litomysl-gymnazium-foto.jpg"
@@ -15,6 +15,7 @@ og_image_credit: "Foto: Tadeáš Bednarz, Wikimedia Commons, CC BY-SA 4.0 (oří
 og_image_license: "https://creativecommons.org/licenses/by-sa/4.0/"
 og_image_source: "https://commons.wikimedia.org/wiki/File:Litomy%C5%A1l,_Gymn%C3%A1zium_Aloise_Jir%C3%A1ska_%282019%29_03.jpg"
 related: "litomysl-ai-za-me-udela-vetsinu-prace | litomysl-glitcast-skola-a-umela-inteligence | litomysl-kdo-lip-odhadne-kam-doleti-balonky"
+site_card: "https://gympl-litomysl.cz/"
 youtube: "ddieq949l2Y"
 youtube_seconds: "2817"
 youtube_upload: "2026-11-21T13:57:04+01:00"
@@ -24,7 +25,7 @@ youtube_description: "Přednáška pro studenty Gymnázia Aloise Jiráska v Lito
 youtube_heading: "Záznam přednášky o umělé inteligenci (19. 11. 2026)"
 youtube_lead: "Přednáška pro studenty litomyšlského gymnázia: „Umělá inteligence za mě udělá většinu práce. Mám se bát o místo?“ Video má české a anglické titulky, kapitoly a zdroje jsou v popisu na YouTube. Celý [český přepis přednášky](/komentare/litomysl-ai-za-me-udela-vetsinu-prace/) je na samostatné stránce."
 youtube_anchor: "zaznam-prednasky"
-llms_summary: "Komentář Tomáše Havránka (1. 10. 2026, aktualizováno 4. 12. 2026) o Gymnáziu Aloise Jiráska v Litomyšli (glit.cz) z pohledu rodiče a absolventa; nahoře záznam jeho přednášky pro studenty školy o umělé inteligenci z 19. 11. 2026 (YouTube, české a anglické titulky) a odkaz na jeho rozhovor pro školní podcast GLITCAST (5. díl, říjen 2026); fakta se zdroji: přijímačky 2026 (83 uchazečů na 30 míst v primě, 107 na 30 míst v prvním ročníku), maturita 2026 (42 % maturantů školy volilo matematiku, o čtvrtinu víc než na gymnáziích v ČR), úspěšnost přijetí na VŠ 100 % (2024) a 95 % (2025) podle výročních zpráv, den otevřených dveří 20. 1. 2027, přihlášky od 1. do 22. 2. 2027."
+llms_summary: "Komentář Tomáše Havránka (1. 10. 2026, aktualizováno 1. 1. 2027) o Gymnáziu Aloise Jiráska v Litomyšli (glit.cz) z pohledu rodiče a absolventa; nahoře záznam jeho přednášky pro studenty školy o umělé inteligenci z 19. 11. 2026 (YouTube, české a anglické titulky) a odkaz na jeho rozhovor pro školní podcast GLITCAST (5. díl, říjen 2026); fakta se zdroji: přijímačky 2026 (83 uchazečů na 30 míst v primě, 107 na 30 míst v prvním ročníku), maturita 2026 (42 % maturantů školy volilo matematiku, o čtvrtinu víc než na gymnáziích v ČR), úspěšnost přijetí na VŠ 100 % (2024) a 95 % (2025) podle výročních zpráv, den otevřených dveří 20. 1. 2027, přihlášky od 1. do 22. 2. 2027; odkaz na neoficiální stránku o gymnáziu gympl-litomysl.cz."
 inline_youtube: "g6YxDz-zYNs"
 inline_youtube_seconds: "237"
 inline_youtube_upload: "2026-12-17T05:22:43-08:00"
@@ -36,6 +37,14 @@ inline_youtube_play_at: "72% 82%"
 *(Kratší verze vyšla v listopadové Lilii.)*
 
 Všechny čtyři naše děti chtějí na [Gymnázium Aloise Jiráska v Litomyšli](https://www.glit.cz/). Dan už chodí do sekundy (sedmé třídy), se dvěma dalšími se na jaře chystáme na přijímačky. Proč to dává smysl mně, manželce Zuzaně i dětem? Jasně, gympl není pro každého a ne každý na něj chce hned po páté třídě (starší dcera se rozhodla na základce zůstat a hlásí se až na čtyřletý program), ale třeba bude pro někoho vysvětlení užitečné.
+
+Neoficiální stránka o gymnáziu: [Co je na litomyšlském gymplu zajímavého](https://gympl-litomysl.cz/)
+
+- **Hra s balónky.** Tipněte si na mapě, kam z Litomyšle doletěly, a zkuste porazit umělou inteligenci.
+- **Je to těžké?** Ze začátku ano. Ze 179 primánů a prváků, kteří v letech 2024 až 2026 dokončili školní rok, ale prospěli všichni.
+- **Čtyři planetky** nesou jména zdejších studentů, kteří uspěli na světové vědecké soutěži v Americe.
+- **Cesty do světa.** Na podzim 2026 strávilo deset studentů dva týdny na Tchaj-wanu.
+- **[Přijímačky 2027](https://gympl-litomysl.cz/#prijd):** termíny a k tomu přípravný kurz i zkoušky nanečisto zdarma.
 
 Náš Dan přešel ze ZŠ Zámecká, kde mu bylo dobře. První dva měsíce v primě se sice pral s vyšším tempem, ale pak si zvykl, je spokojený v kolektivu, škola ho moc baví. Myslím, že nakonec i kvůli té náročnosti. I díky tomu se naučil používat umělou inteligenci užitečně: ze školních poznámek si dělá výuková videa na svém kanálu [Školní Speedrun](https://www.youtube.com/channel/UCQC2rKj-zD9-J8x_64g-Jjw), třeba „Starověký Řím za 21 minut“, aby se látku lépe naučil a pomohl spolužákům.
 
