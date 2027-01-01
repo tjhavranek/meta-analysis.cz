@@ -1575,7 +1575,7 @@ Pro zájemce o osmileté i čtyřleté studium je den otevřených dveří ve 
 
 ## Co děti na gymnáziu dělají {#balonky}
 
-Třeba ročníkový projekt v sekundě: Dan zkoumal, kam doletí balónky s GPS hodinkami, a soutěžil přitom s umělou inteligencí. Jak to celé probíhalo, popsala Zuzana v článku [Syn proti umělé inteligenci: kam doletí balónky s GPS?](/komentare/litomysl-kdo-lip-odhadne-kam-doleti-balonky/)
+Třeba ročníkový projekt v sekundě: Dan zkoumal, kam doletí balónky s GPS hodinkami, a soutěžil přitom s umělou inteligencí. Jak to celé probíhalo, popsala Zuzana v článku [Syn proti umělé inteligenci: kam doletí balónky s GPS?](/komentare/litomysl-kdo-lip-odhadne-kam-doleti-balonky/) Tipnout si to může každý ve hře na neoficiální stránce o gymnáziu [gympl-litomysl.cz](https://gympl-litomysl.cz/).
 
 [Je mi 13. Odhadnu líp než AI, kam doletí balónky?](https://www.youtube.com/watch?v=g6YxDz-zYNs)
 
