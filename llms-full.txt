@@ -28730,7 +28730,7 @@ This study was pre-registered on the Open Science Framework (https://doi.org/10.
 
 ###### Artificial intelligence use.
 
-Claude Opus 4.8 and Fable by Anthropic, through Claude Code, and GPT 5.6 Sol by OpenAI, through Codex CLI assisted in implementing the pre-registered analysis code, cross-checking the findings, producing results tables, and editing the text. All registered results were produced by running the registered code once on the frozen dataset and can be reproduced from the public replication package. The authors are responsible for all of the paper's content.
+Claude Opus 4.8 and Fable by Anthropic, through Claude Code, and GPT 5.6 Sol by OpenAI, through Codex CLI assisted in implementing the pre-registered analysis code, cross-checking the findings, producing results tables, and editing the text. In the revision, newer versions of these tools (Claude Opus 5.5 and 5.6, Claude Fable 5.2, GPT 6.2 Sol, and GPT 6.2 and 6.3 Astra) also helped find and correct the data errors and draft new text, and Gemini 4 Neon by Google helped check the paper. All registered results were produced by running the registered code once on the frozen dataset and can be reproduced from the public replication package. The authors are responsible for all of the paper's content.
 
 ###### Funding statement.
 
