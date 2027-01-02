@@ -1179,6 +1179,8 @@ AI za mě udělá část práce a já toho můžu dělat mnohem víc než kdy p�
 
 Teď těžkou práci udělá agent, ale intelektuálních rozhodnutí je pořád hodně a musím je dělat já. Člověk tak tráví hodně času přemýšlením o tom, co by se mělo dělat a jakým směrem se vydat.
 
+[AI mi šetří čas. Proč pracuji víc hodin než dřív?](https://www.youtube.com/watch?v=L2trYGdf-XM)
+
 ## Příklad obsluhy výtahu
 
 Vraťme se k asi 300 kategoriím povolání z amerického sčítání v roce 1950. Které z nich do roku 2010 zanikly kvůli automatizaci, která začala už před umělou inteligencí? V Bessenově srovnání je jediným takovým případem obsluha výtahu.
@@ -1238,6 +1240,8 @@ Kdybych vám měl poradit obecně, řekl bych, ať se učíte pracovat s lidmi. 
 Druhá věc je pořád matematika. Její význam sahá dál než k dokazování vět. Jde o logické uvažování, o to, jak se chováte a jak reagujete. Používat rozum je velmi důležité a čekal bych, že to tak zůstane.
 
 Kombinace matematiky a sociálních dovedností vám určitě neuškodí. Přihřeju si svou polévku a doporučím vám ekonomii, kde máte matematiku i práci s lidmi. Je ale na vás, co si nakonec vyberete. Většinou se vám v životě nejvíc vyplatí to, co vás baví.
+
+[Jak bych si vybral obor v době AI](https://www.youtube.com/watch?v=ibZbPakC2k8)
 
 ## S čím začít
 

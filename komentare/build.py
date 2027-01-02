@@ -1164,24 +1164,30 @@ INLINE_YT_LINE = re.compile(r"\[([^\]]+)\]\(https://www\.youtube\.com/watch\?v=(
 
 
 def inline_players(a, en=False):
-    yid = a.get("inline_youtube")
-    if not yid:
-        return {}
-    m = [x for x in INLINE_YT_LINE.finditer(a["body"] or "") if x.group(2) == yid]
-    if not m:
-        sys.exit(f'{a["file"]}: inline_youtube {yid}: the body has no paragraph linking it')
-    b = {"file": a["file"], "slug": f'{a["slug"]}-{yid}', "youtube": yid,
-         "youtube_seconds": a.get("inline_youtube_seconds", ""),
-         "youtube_upload": a.get("inline_youtube_upload", ""),
-         "youtube_play_at": a.get("inline_youtube_play_at", ""),
-         "youtube_title": m[0].group(1), "headline": m[0].group(1)}
-    watch = yt_watch(b)
-    # `inline_youtube_shape: "portrait"` for a Short: an upright 9:16 player, narrow and centred
-    tall = " yt-tall" if a.get("inline_youtube_shape") == "portrait" else ""
-    html = (f'<div class="yt-item yt-inline{tall}" id="video-{yid}" style="scroll-margin-top:6rem">{yt_facade(b, en)}<p class="yt-alt">'
-            f'<a href="{esc(watch)}" rel="external">'
-            f'{"Open on YouTube" if en else "Otevřít na YouTube"}</a></p></div>')
-    return {yid: html}
+    ids = _split(a.get("inline_youtube", ""))
+    out = {}
+    for n, yid in enumerate(ids):
+        # several videos: every inline_youtube_* value is a list in the same order, "a | b"
+        def val(key):
+            v = _split(a.get(key, ""))
+            if v and len(v) != len(ids):
+                sys.exit(f'{a["file"]}: {key} must have {len(ids)} value(s), one per inline_youtube')
+            return v[n] if v else ""
+        m = [x for x in INLINE_YT_LINE.finditer(a["body"] or "") if x.group(2) == yid]
+        if not m:
+            sys.exit(f'{a["file"]}: inline_youtube {yid}: the body has no paragraph linking it')
+        b = {"file": a["file"], "slug": f'{a["slug"]}-{yid}', "youtube": yid,
+             "youtube_seconds": val("inline_youtube_seconds"),
+             "youtube_upload": val("inline_youtube_upload"),
+             "youtube_play_at": val("inline_youtube_play_at"),
+             "youtube_title": m[0].group(1), "headline": m[0].group(1)}
+        watch = yt_watch(b)
+        # `inline_youtube_shape: "portrait"` for a Short: an upright 9:16 player, narrow and centred
+        tall = " yt-tall" if val("inline_youtube_shape") == "portrait" else ""
+        out[yid] = (f'<div class="yt-item yt-inline{tall}" id="video-{yid}" style="scroll-margin-top:6rem">{yt_facade(b, en)}<p class="yt-alt">'
+                    f'<a href="{esc(watch)}" rel="external">'
+                    f'{"Open on YouTube" if en else "Otevřít na YouTube"}</a></p></div>')
+    return out
 
 
 # A video hosted as a plain file (`video_file:`, an .mp4) is a native <video>: a crawler finds it

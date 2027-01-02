@@ -12,7 +12,7 @@ body_note: "Přednáška pro studenty Gymnázia Aloise Jiráska v Litomyšli z 1
 description: "Přepis přednášky Tomáše Havránka pro litomyšlské gymnázium o tom, jak umělá inteligence mění práci, a o tom, co dnes stojí za to studovat."
 llms_summary: "Přepis přednášky Tomáše Havránka pro Gymnázium Aloise Jiráska v Litomyšli z 19. listopadu 2026. Na příkladech radiologie, bankomatů a šachu ukazuje, jak se s automatizací mění náplň práce. Mluví o první práci, volbě studia a o tom, jak sám používá agenty umělé inteligence. Součástí jsou odpovědi na dotazy a odkazy na zdroje."
 related: "litomysl-proc-vsechny-ctyri-deti-na-gymnazium"
-word_count: "5050"
+word_count: "5068"
 youtube: "ddieq949l2Y"
 youtube_seconds: "2817"
 youtube_upload: "2026-11-21T13:57:04+01:00"
@@ -21,7 +21,11 @@ youtube_title: "AI za mě udělá většinu práce. Mám se bát o místo? | Tom
 youtube_description: "Přednáška pro studenty Gymnázia Aloise Jiráska v Litomyšli z 19. listopadu 2026."
 youtube_anchor: "zaznam-prednasky"
 youtube_heading: "Záznam přednášky"
-youtube_lead: "Video má české a anglické titulky. Kapitoly a zdroje najdete v popisu na YouTube."
+youtube_lead: "Video má české a anglické titulky. Kapitoly a zdroje najdete v popisu na YouTube. Dva tříminutové klipy z přednášky jsou níž v přepisu: [proč pracuji víc hodin než dřív](#video-L2trYGdf-XM) a [jak bych si vybral obor](#video-ibZbPakC2k8)."
+inline_youtube: "L2trYGdf-XM | ibZbPakC2k8"
+inline_youtube_seconds: "190 | 181"
+inline_youtube_upload: "2026-11-27T07:30:15+01:00 | 2026-11-27T09:02:58+01:00"
+inline_youtube_play_at: "54.5% 45% | 54.5% 45%"
 ---
 
 # AI za mě udělá většinu práce. Mám se bát o místo?
@@ -88,6 +92,8 @@ AI za mě udělá část práce a já toho můžu dělat mnohem víc než kdy p�
 
 Teď těžkou práci udělá agent, ale intelektuálních rozhodnutí je pořád hodně a musím je dělat já. Člověk tak tráví hodně času přemýšlením o tom, co by se mělo dělat a jakým směrem se vydat.
 
+[AI mi šetří čas. Proč pracuji víc hodin než dřív?](https://www.youtube.com/watch?v=L2trYGdf-XM)
+
 ## Příklad obsluhy výtahu
 
 Vraťme se k asi 300 kategoriím povolání z amerického sčítání v roce 1950. Které z nich do roku 2010 zanikly kvůli automatizaci, která začala už před umělou inteligencí? V Bessenově srovnání je jediným takovým případem obsluha výtahu.
@@ -147,6 +153,8 @@ Kdybych vám měl poradit obecně, řekl bych, ať se učíte pracovat s lidmi. 
 Druhá věc je pořád matematika. Její význam sahá dál než k dokazování vět. Jde o logické uvažování, o to, jak se chováte a jak reagujete. Používat rozum je velmi důležité a čekal bych, že to tak zůstane.
 
 Kombinace matematiky a sociálních dovedností vám určitě neuškodí. Přihřeju si svou polévku a doporučím vám ekonomii, kde máte matematiku i práci s lidmi. Je ale na vás, co si nakonec vyberete. Většinou se vám v životě nejvíc vyplatí to, co vás baví.
+
+[Jak bych si vybral obor v době AI](https://www.youtube.com/watch?v=ibZbPakC2k8)
 
 ## S čím začít
 
