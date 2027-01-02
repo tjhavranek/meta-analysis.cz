@@ -2156,15 +2156,26 @@ def write_media_page(items):
                + f'<meta name="twitter:image" content="{og_url}" />\n')
     # the channel: one card under the lede, quiet like .xa; YouTube's red mark says where it
     # leads, the line under the title says what is there that this page does not have
-    ytch = (f'      <a class="ytch" href="{YT_CHANNEL}" rel="me external">'
+    # "Odebírat" is a plain link to YouTube's own confirmation (?sub_confirmation=1), not Google's
+    # button script, so nothing from YouTube loads here; the title's link covers the rest of the card
+    ytch = (f'      <div class="ytch">'
             '<svg class="ytch-logo" viewBox="0 0 28 20" width="34" height="24" aria-hidden="true" '
             'focusable="false"><rect width="28" height="20" rx="5" fill="#f00"/>'
             '<path d="M11.2 5.6v8.8l7.6-4.4z" fill="#fff"/></svg>'
-            '<span class="ytch-txt"><span class="ytch-t">Kanál Tomáše Havránka na&nbsp;YouTube</span>'
+            f'<span class="ytch-txt"><a class="ytch-t" href="{YT_CHANNEL}" rel="me external">Kanál Tomáše Havránka na&nbsp;YouTube</a>'
             f'<span class="ytch-m">Další klipy a krátká videa · {YT_HANDLE}</span></span>'
-            '<svg class="ytch-go" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" '
-            'focusable="false"><path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" '
-            'stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>\n')
+            f'<a class="ytch-sub" href="{YT_CHANNEL}?sub_confirmation=1" rel="external" '
+            f'aria-label="Odebírat kanál Tomáše Havránka na YouTube">Odebírat</a></div>\n')
+    og_head += ('<style>.ytch{position:relative}.ytch-t{text-decoration:none}'
+                '.ytch-t::after{content:"";position:absolute;inset:0;border-radius:6px}'
+                '.ytch-t:focus-visible{outline:none}'
+                '.ytch-t:focus-visible::after{outline:2px solid var(--focus);outline-offset:2px}'
+                '.ytch-sub{position:relative;z-index:1;flex:none;padding:.5rem .95rem;border-radius:999px;'
+                'background:#c00;color:#fff;font:600 .9rem/1.25 system-ui,-apple-system,"Segoe UI",sans-serif;'
+                'text-decoration:none}.ytch-sub:hover{background:#a00000}'
+                # a phone: the button under the text, on its left edge, so neither is squeezed
+                '@media (max-width:32rem){.ytch{flex-wrap:wrap}.ytch-txt{flex:1 1 calc(100% - 4rem)}'
+                '.ytch-sub{margin-left:calc(34px + .9rem)}}</style>\n')
     # no lone preposition, number or first name at the end of a line
     lede = no_orphans(desc)
     body = (f'    <div class="lede">\n      <h1>{title}</h1>\n      <p>{esc(lede)}</p>\n'
